@@ -1,0 +1,779 @@
+{
+ "V1_succ_integer_feasibility": {
+  "n_values": 43,
+  "smallest_joint_n_all_succ_values": [
+   8000,
+   9116,
+   9135,
+   9158,
+   9202,
+   9256,
+   9275,
+   9312,
+   9325,
+   9328,
+   9331,
+   9383
+  ],
+  "smallest_joint_n_table1_std": [
+   4862,
+   5138,
+   5808,
+   6268,
+   6298,
+   6419,
+   6735,
+   6738,
+   6762,
+   6790,
+   6841,
+   6852
+  ],
+  "n10000_all_ok": true,
+  "note": "소수 둘째 자리 퍼센트 값 전부가 k/n으로 반올림되는 n. 공동 최소 n이 크다는 것은 표본이 큼을 뜻한다."
+ },
+ "V2_table2_overall_succ_grid": {
+  "GraspTTA": {
+   "succ": 3.2,
+   "on_0.2_grid": true
+  },
+  "AffordDexGrasp": {
+   "succ": 22.41,
+   "on_0.2_grid": false
+  },
+  "Text2Grasp": {
+   "succ": 17.85,
+   "on_0.2_grid": false
+  },
+  "Ours[T2G]": {
+   "succ": 20.41,
+   "on_0.2_grid": false
+  },
+  "DexGYS": {
+   "succ": 23.87,
+   "on_0.2_grid": false
+  },
+  "Ours[DexGYS]": {
+   "succ": 26.53,
+   "on_0.2_grid": false
+  },
+  "DexTOG": {
+   "succ": 28.6,
+   "on_0.2_grid": true
+  },
+  "Ours[DexTOG]": {
+   "succ": 31.92,
+   "on_0.2_grid": false
+  }
+ },
+ "V3_succ_significance_assumed_n": {
+  "n=1000": [
+   {
+    "split": "std",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.84,
+    "z": -1.31,
+    "p": 0.191
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.27,
+    "z": -1.53,
+    "p": 0.127
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.74,
+    "z": -1.76,
+    "p": 0.0792
+   },
+   {
+    "split": "open",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.82,
+    "z": -1.27,
+    "p": 0.203
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.26,
+    "z": -1.48,
+    "p": 0.138
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.47,
+    "z": -1.58,
+    "p": 0.113
+   }
+  ],
+  "n=5000": [
+   {
+    "split": "std",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.84,
+    "z": -2.92,
+    "p": 0.00346
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.27,
+    "z": -3.41,
+    "p": 0.000643
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.74,
+    "z": -3.93,
+    "p": 8.66e-05
+   },
+   {
+    "split": "open",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.82,
+    "z": -2.85,
+    "p": 0.00442
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.26,
+    "z": -3.32,
+    "p": 0.000901
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.47,
+    "z": -3.54,
+    "p": 0.000394
+   }
+  ],
+  "n=8000": [
+   {
+    "split": "std",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.84,
+    "z": -3.7,
+    "p": 0.000218
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.27,
+    "z": -4.32,
+    "p": 1.58e-05
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.74,
+    "z": -4.97,
+    "p": 6.87e-07
+   },
+   {
+    "split": "open",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.82,
+    "z": -3.6,
+    "p": 0.000318
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.26,
+    "z": -4.2,
+    "p": 2.68e-05
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.47,
+    "z": -4.48,
+    "p": 7.37e-06
+   }
+  ],
+  "n=10000": [
+   {
+    "split": "std",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.84,
+    "z": -4.13,
+    "p": 3.56e-05
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.27,
+    "z": -4.83,
+    "p": 1.39e-06
+   },
+   {
+    "split": "std",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.74,
+    "z": -5.55,
+    "p": 2.84e-08
+   },
+   {
+    "split": "open",
+    "pair": "Ours[T2G] vs Text2Grasp",
+    "diff_pp": 2.82,
+    "z": -4.03,
+    "p": 5.69e-05
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexTOG] vs DexTOG",
+    "diff_pp": 3.26,
+    "z": -4.69,
+    "p": 2.67e-06
+   },
+   {
+    "split": "open",
+    "pair": "Ours[DexGYS] vs DexGYS",
+    "diff_pp": 3.47,
+    "z": -5.01,
+    "p": 5.39e-07
+   }
+  ]
+ },
+ "V3_n_needed_80pct_power": {
+  "std:Ours[T2G] vs Text2Grasp": 4592,
+  "std:Ours[DexTOG] vs DexTOG": 3369,
+  "std:Ours[DexGYS] vs DexGYS": 2546,
+  "open:Ours[T2G] vs Text2Grasp": 4844,
+  "open:Ours[DexTOG] vs DexTOG": 3560,
+  "open:Ours[DexGYS] vs DexGYS": 3124
+ },
+ "V3_one_grasp_equals_pp": {
+  "n=1000": 0.1,
+  "n=5000": 0.02,
+  "n=8000": 0.0125,
+  "n=10000": 0.01,
+  "n=20000": 0.005
+ },
+ "V4_table1_direction_counts": {
+  "std:Ours[T2G]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 2.84,
+   "pen_delta": -0.034,
+   "pen_rel_pct": -17.3
+  },
+  "std:Ours[DexTOG]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 3.27,
+   "pen_delta": -0.042,
+   "pen_rel_pct": -17.9
+  },
+  "std:Ours[DexGYS]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 3.74,
+   "pen_delta": -0.041,
+   "pen_rel_pct": -18.4
+  },
+  "open:Ours[T2G]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 2.82,
+   "pen_delta": -0.048,
+   "pen_rel_pct": -17.6
+  },
+  "open:Ours[DexTOG]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 3.26,
+   "pen_delta": -0.04,
+   "pen_rel_pct": -15.8
+  },
+  "open:Ours[DexGYS]": {
+   "n_better": 9,
+   "of": 9,
+   "not_better": [],
+   "succ_delta": 3.47,
+   "pen_delta": -0.052,
+   "pen_rel_pct": -17.9
+  }
+ },
+ "V4_table1_best_per_column": {
+  "std:Succ": {
+   "best": "Ours[DexGYS]",
+   "value": 67.05,
+   "ours_dexgys": 67.05
+  },
+  "std:Q1": {
+   "best": "Ours[DexGYS]",
+   "value": 0.088,
+   "ours_dexgys": 0.088
+  },
+  "std:Pen": {
+   "best": "DGTR",
+   "value": 0.163,
+   "ours_dexgys": 0.182
+  },
+  "std:FID": {
+   "best": "Ours[DexGYS]",
+   "value": 6.487,
+   "ours_dexgys": 6.487
+  },
+  "std:CD": {
+   "best": "Ours[DexGYS]",
+   "value": 1.184,
+   "ours_dexgys": 1.184
+  },
+  "std:Con": {
+   "best": "Ours[DexGYS]",
+   "value": 0.035,
+   "ours_dexgys": 0.035
+  },
+  "std:dt": {
+   "best": "Ours[DexGYS]",
+   "value": 6.132,
+   "ours_dexgys": 6.132
+  },
+  "std:dr": {
+   "best": "Ours[DexGYS]",
+   "value": 55.74,
+   "ours_dexgys": 55.74
+  },
+  "std:dq": {
+   "best": "Ours[DexGYS]",
+   "value": 6.127,
+   "ours_dexgys": 6.127
+  },
+  "open:Succ": {
+   "best": "Ours[DexGYS]",
+   "value": 61.89,
+   "ours_dexgys": 61.89
+  },
+  "open:Q1": {
+   "best": "Ours[DexGYS]",
+   "value": 0.081,
+   "ours_dexgys": 0.081
+  },
+  "open:Pen": {
+   "best": "Ours[DexTOG]",
+   "value": 0.213,
+   "ours_dexgys": 0.239
+  },
+  "open:FID": {
+   "best": "Ours[DexGYS]",
+   "value": 8.683,
+   "ours_dexgys": 8.683
+  },
+  "open:CD": {
+   "best": "Ours[DexGYS]",
+   "value": 1.519,
+   "ours_dexgys": 1.519
+  },
+  "open:Con": {
+   "best": "AffordDexGrasp",
+   "value": 0.047,
+   "ours_dexgys": 0.047
+  },
+  "open:dt": {
+   "best": "Ours[DexGYS]",
+   "value": 5.391,
+   "ours_dexgys": 5.391
+  },
+  "open:dr": {
+   "best": "Ours[DexGYS]",
+   "value": 49.12,
+   "ours_dexgys": 49.12
+  },
+  "open:dq": {
+   "best": "Ours[DexGYS]",
+   "value": 5.401,
+   "ours_dexgys": 5.401
+  }
+ },
+ "V5_table1_equal_values": {
+  "std FID/CD AffordDexGrasp == DexGYS": [
+   [
+    6.538,
+    1.198
+   ],
+   [
+    6.538,
+    1.198
+   ]
+  ],
+  "open FID/CD AffordDexGrasp vs DexGYS": [
+   [
+    8.712,
+    1.523
+   ],
+   [
+    8.724,
+    1.526
+   ]
+  ]
+ },
+ "V5_dexgys_paper_table1_match": {
+  "GraspCVAE": true,
+  "GraspTTA": true,
+  "SceneDiffuser": true,
+  "DGTR": true,
+  "DexGYS": true
+ },
+ "V6_time_model": {
+  "H_linear_fit_slope_ms_per_H": 5.383,
+  "H_linear_fit_intercept_ms": 4.15,
+  "H_equiv_of_complete_261.4ms": 47.8,
+  "M_linear_fit_slope_ms_per_M": 0.39,
+  "M_linear_fit_intercept_ms": 8.5,
+  "ratio_complete_over_H20": 2.38,
+  "ratio_H20_over_ours": 9.5,
+  "ratio_complete_over_ours": 22.5,
+  "table11_H50_vs_table4_complete_time": [
+   274.5,
+   261.4
+  ]
+ },
+ "V6_time_ratios": {
+  "T1 DexGYS/Ours": [
+   23.2,
+   11.6,
+   2.0
+  ],
+  "T2 DexGYS/Ours": [
+   23.6,
+   11.8,
+   2.0
+  ],
+  "T1 DexTOG/Ours": [
+   389.6,
+   17.5,
+   22.3
+  ],
+  "T1 Text2Grasp/Ours": [
+   287.4,
+   20.5,
+   14.0
+  ]
+ },
+ "V6_ours_time_vs_dexgys_guidance_overhead": {
+  "M1_time_ms": 8.9,
+  "M8_time_ms": 11.6,
+  "extrapolated_M0_ms": 8.5,
+  "note": "표 9에서 M=1이 8.9 ms, M=8이 11.6 ms. DexGYS 기준선 23.2 ms는 후처리 포함 총 시간으로 보이며 분해는 논문에 없다."
+ },
+ "V7_table6_vs_table11_rows": {
+  "H=1": {
+   "identical_all_9": true,
+   "max_abs_diff": 0.0
+  },
+  "H=10": {
+   "identical_all_9": true,
+   "max_abs_diff": 0.0
+  },
+  "H=20": {
+   "identical_all_9": false,
+   "max_abs_diff": 0.01
+  },
+  "H=30": {
+   "identical_all_9": false,
+   "max_abs_diff": 0.01
+  },
+  "H=50": {
+   "identical_all_9": false,
+   "max_abs_diff": 0.01
+  }
+ },
+ "V7_table9_M8_vs_M16_identical": false,
+ "V7_saturation_spread_succ_pp": {
+  "H20_30_50 (table6)": [
+   67.05,
+   67.06,
+   67.07
+  ],
+  "M8_16_32 (table9)": [
+   67.05,
+   67.05,
+   67.07
+  ],
+  "binomial_se_pp_n8000_assumed": 0.526,
+  "binomial_se_pp_n10000_assumed": 0.47,
+  "binomial_se_pp_n1000_assumed": 1.486,
+  "note": "독립 난수라면 이 정도 n에서 성공률이 ±0.47 pp(n=10^4 가정) 흔들린다. 보고된 변동은 0.02 pp 이내라서 같은 난수열을 공유했을 가능성이 있다(논문에 시드 서술 없음)."
+ },
+ "V8_table7_gain_by_K": {
+  "K=3": {
+   "base": 63.31,
+   "ours": 67.05,
+   "gain_pp": 3.74
+  },
+  "K=4": {
+   "base": 63.28,
+   "ours": 67.42,
+   "gain_pp": 4.14
+  },
+  "K=5": {
+   "base": 63.25,
+   "ours": 67.71,
+   "gain_pp": 4.46
+  },
+  "K=6": {
+   "base": 63.26,
+   "ours": 67.96,
+   "gain_pp": 4.7
+  }
+ },
+ "V9_table5_best_per_col": {
+  "Succ": "Ours",
+  "Q1": "Ours",
+  "Pen": "Ours",
+  "FID": "Ours",
+  "CD": "Ours",
+  "Con": "Ours",
+  "dt": "Ours",
+  "dr": "Ours",
+  "dq": "Ours"
+ },
+ "V9_variantB_vs_ours": {
+  "succ_gap_pp": 4.14,
+  "variantG_gap_pp": 2.31
+ },
+ "V9_reuse_without_correction": {
+  "succ": 51.43,
+  "baseline_dexgys_succ": 63.31,
+  "below_baseline_by_pp": 11.88,
+  "below_variantA_by_pp": 2.84
+ },
+ "V10_realworld": {
+  "total": "44/60",
+  "rate_pct": 73.3,
+  "wilson95": [
+   61.0,
+   82.9
+  ],
+  "per_object_wilson95": {
+   "Lotion pump": [
+    39.7,
+    89.2
+   ],
+   "Cup": [
+    31.3,
+    83.2
+   ],
+   "Apple": [
+    59.6,
+    98.2
+   ],
+   "Banana": [
+    49.0,
+    94.3
+   ],
+   "Trigger sprayer": [
+    31.3,
+    83.2
+   ],
+   "Mug": [
+    49.0,
+    94.3
+   ]
+  },
+  "appendix_H_mug_claim": "Appendix H: mug 60% (DexGYS 20%) vs Table 14 Mug 8/10, Cup 6/10",
+  "mug_8of10_wilson95": [
+   49.0,
+   94.3
+  ],
+  "dexgys_paper_realworld_total": {
+   "counts": [
+    9,
+    4,
+    3,
+    8,
+    5,
+    3,
+    6
+   ],
+   "sum": 38,
+   "of": 70,
+   "rate_pct": 54.3,
+   "note": "DexGYS 원 논문 부록 표 5. 물체 집합이 달라 직접 비교 불가"
+  },
+  "fisher_ours_vs_dexgys_mug_if_60_vs_20_n10": 0.17,
+  "fisher_ours_8of10_vs_20pct_n10": 0.023
+ },
+ "V11_user_study_assumed": {
+  "평가 단위 100 파지 (평균)|SD=1.0|physical": {
+   "diff": 1.0,
+   "z": 7.07,
+   "p": 1.54e-12
+  },
+  "평가 단위 100 파지 (평균)|SD=1.0|task": {
+   "diff": 0.2,
+   "z": 1.41,
+   "p": 0.157
+  },
+  "평가 단위 100 파지 (평균)|SD=1.5|physical": {
+   "diff": 1.0,
+   "z": 4.71,
+   "p": 2.43e-06
+  },
+  "평가 단위 100 파지 (평균)|SD=1.5|task": {
+   "diff": 0.2,
+   "z": 0.94,
+   "p": 0.346
+  },
+  "평가 1000건 (파지x참가자, 독립 가정)|SD=1.0|physical": {
+   "diff": 1.0,
+   "z": 22.36,
+   "p": 0.0
+  },
+  "평가 1000건 (파지x참가자, 독립 가정)|SD=1.0|task": {
+   "diff": 0.2,
+   "z": 4.47,
+   "p": 7.74e-06
+  },
+  "평가 1000건 (파지x참가자, 독립 가정)|SD=1.5|physical": {
+   "diff": 1.0,
+   "z": 14.91,
+   "p": 0.0
+  },
+  "평가 1000건 (파지x참가자, 독립 가정)|SD=1.5|task": {
+   "diff": 0.2,
+   "z": 2.98,
+   "p": 0.00287
+  }
+ },
+ "V12_table10_deltas": {
+  "SceneDiffuser": [
+   4.8,
+   3.2,
+   -8.3,
+   0.01
+  ],
+  "DexDiffuser": [
+   3.5,
+   3.6,
+   -7.4,
+   0.01
+  ],
+  "pen_unit_note": "표 10 Pen은 mm(31.0, 22.7 등), 표 1은 cm(0.182 등). DexGraspNet과 DexGYSNet의 정의 차이는 논문에 설명 없음"
+ },
+ "V12_table8_delta": {
+  "succ_pp": 2.53,
+  "time_ms": [
+   493.1,
+   28.4
+  ]
+ },
+ "V13_table2_rank": [
+  [
+   "Ours[DexTOG]",
+   31.92
+  ],
+  [
+   "DexTOG",
+   28.6
+  ],
+  [
+   "Ours[DexGYS]",
+   26.53
+  ],
+  [
+   "DexGYS",
+   23.87
+  ],
+  [
+   "AffordDexGrasp",
+   22.41
+  ],
+  [
+   "Ours[T2G]",
+   20.41
+  ],
+  [
+   "Text2Grasp",
+   17.85
+  ],
+  [
+   "GraspTTA",
+   3.2
+  ]
+ ],
+ "V13_table2_ours_below_other_baseline": {
+  "Ours[T2G] 20.41 < AffordDexGrasp 22.41 and DexGYS 23.87 and DexTOG 28.60": true,
+  "Ours[DexGYS] 26.53 < DexTOG 28.60": true
+ },
+ "V13_table1_std_rank_succ": [
+  [
+   "Ours[DexGYS]",
+   67.05
+  ],
+  [
+   "Ours[DexTOG]",
+   65.94
+  ],
+  [
+   "DexGYS",
+   63.31
+  ],
+  [
+   "Ours[T2G]",
+   63.27
+  ],
+  [
+   "AffordDexGrasp",
+   62.81
+  ],
+  [
+   "DexTOG",
+   62.67
+  ],
+  [
+   "SceneDiffuser",
+   62.24
+  ],
+  [
+   "Text2Grasp",
+   60.43
+  ],
+  [
+   "DGTR",
+   51.91
+  ],
+  [
+   "GraspTTA",
+   43.46
+  ],
+  [
+   "GraspCVAE",
+   29.12
+  ]
+ ],
+ "V14_dextog_paper_match": {
+  "DexTOG unseen task rates mean": 28.6,
+  "GraspTTA* unseen task rates mean": 3.2,
+  "NDPP table2 DexTOG/GraspTTA overall": [
+   28.6,
+   3.2
+  ],
+  "DexTOG paper table III unseen (Q1, pen, eta_f)": [
+   0.093,
+   0.385,
+   50.5
+  ],
+  "NDPP table2 DexTOG (Q1, Pen, eta_f)": [
+   0.093,
+   0.385,
+   50.5
+  ]
+ }
+}
