@@ -1,0 +1,266 @@
+{
+ "config": {
+  "H": 16,
+  "N": 10,
+  "alpha": 0.6,
+  "u0": 0.9,
+  "train_steps": 4000,
+  "batch": 512,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "data": "합성(관측 의존 사인 + 뒤로 갈수록 벌어지는 두 모드)"
+ },
+ "straightness_const_model(mean_of_seeds)": [
+  0.0055,
+  0.0058,
+  0.0053,
+  0.0114,
+  0.0283,
+  0.0557,
+  0.093,
+  0.1424,
+  0.2011,
+  0.2741,
+  0.3554,
+  0.3562,
+  0.3567,
+  0.359,
+  0.361,
+  0.3631
+ ],
+ "straightness_mean_by_group": {
+  "early(0-2)": 0.0055,
+  "mid(3-8)": 0.0886,
+  "late(9-15)": 0.3465
+ },
+ "samples": [
+  {
+   "model": "const_p0",
+   "schedule": "const",
+   "steps": 10,
+   "desc": "상수 일정 10 단계 (기준)",
+   "nearest_mode_mse_early(0-2)": [
+    0.00033,
+    4e-05
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.00083,
+    0.00012
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.00268,
+    0.00047
+   ],
+   "late_mode_plus_fraction": [
+    0.49383,
+    0.00488
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.00292,
+    0.00101
+   ],
+   "first_action_abs_err_final": [
+    0.0104,
+    0.00107
+   ]
+  },
+  {
+   "model": "const_p0",
+   "schedule": "const",
+   "steps": 1,
+   "desc": "상수 일정 1 단계",
+   "nearest_mode_mse_early(0-2)": [
+    0.00754,
+    0.00024
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.17372,
+    0.00103
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.77041,
+    0.00408
+   ],
+   "late_mode_plus_fraction": [
+    0.544,
+    0.15373
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.984,
+    0.00075
+   ],
+   "first_action_abs_err_final": [
+    0.06553,
+    0.00097
+   ]
+  },
+  {
+   "model": "const_p0",
+   "schedule": "const",
+   "steps": 2,
+   "desc": "상수 일정 2 단계",
+   "nearest_mode_mse_early(0-2)": [
+    0.00095,
+    8e-05
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.05668,
+    0.00098
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.23091,
+    0.00394
+   ],
+   "late_mode_plus_fraction": [
+    0.4965,
+    0.02989
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.35525,
+    0.00498
+   ],
+   "first_action_abs_err_final": [
+    0.02333,
+    0.00157
+   ]
+  },
+  {
+   "model": "mixed_p0.5",
+   "schedule": "const",
+   "steps": 10,
+   "desc": "혼합 학습 모델, 상수 일정 10 단계",
+   "nearest_mode_mse_early(0-2)": [
+    0.00136,
+    7e-05
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.00196,
+    0.00012
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.00565,
+    0.00101
+   ],
+   "late_mode_plus_fraction": [
+    0.5,
+    0.00704
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.00475,
+    0.00156
+   ],
+   "first_action_abs_err_final": [
+    0.02738,
+    0.00099
+   ]
+  },
+  {
+   "model": "mixed_p0.5",
+   "schedule": "has",
+   "steps": 10,
+   "desc": "혼합 학습 모델, HAS 10 단계 (FASTER)",
+   "nearest_mode_mse_early(0-2)": [
+    0.01747,
+    0.00068
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.01063,
+    0.00047
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.00586,
+    0.00053
+   ],
+   "late_mode_plus_fraction": [
+    0.501,
+    0.01172
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.00333,
+    0.00095
+   ],
+   "first_action_abs_err_final": [
+    0.09845,
+    0.0044
+   ],
+   "first_action_abs_err_after_1_step": [
+    0.09845,
+    0.0044
+   ]
+  },
+  {
+   "model": "has_only_p1",
+   "schedule": "has",
+   "steps": 10,
+   "desc": "HAS만 학습(p = 1), HAS 10 단계",
+   "nearest_mode_mse_early(0-2)": [
+    0.07193,
+    0.00253
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.02162,
+    0.00131
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.04085,
+    0.00222
+   ],
+   "late_mode_plus_fraction": [
+    0.499,
+    0.01191
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.00483,
+    0.00153
+   ],
+   "first_action_abs_err_final": [
+    0.34726,
+    0.00705
+   ],
+   "first_action_abs_err_after_1_step": [
+    0.34726,
+    0.00705
+   ]
+  },
+  {
+   "model": "mixed_p0.5_beta",
+   "schedule": "has",
+   "steps": 10,
+   "desc": "혼합 학습(rho ~ Beta(1.5,1)), HAS 10 단계",
+   "nearest_mode_mse_early(0-2)": [
+    0.01172,
+    0.00076
+   ],
+   "nearest_mode_mse_mid(3-8)": [
+    0.00906,
+    0.00015
+   ],
+   "nearest_mode_mse_late(9-15)": [
+    0.00647,
+    0.00041
+   ],
+   "late_mode_plus_fraction": [
+    0.495,
+    0.00854
+   ],
+   "late_far_from_both_modes_fraction": [
+    0.0035,
+    0.00075
+   ],
+   "first_action_abs_err_final": [
+    0.08754,
+    0.00687
+   ],
+   "first_action_abs_err_after_1_step": [
+    0.08754,
+    0.00687
+   ]
+  }
+ ],
+ "note": "각 지표는 [시드 3개 평균, 표준편차]. 시험 표본 4000개.",
+ "first_action_noise_floor_abs": 0.01595,
+ "total_seconds": 79.3
+}
