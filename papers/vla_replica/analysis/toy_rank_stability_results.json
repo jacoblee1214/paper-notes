@@ -1,0 +1,184 @@
+{
+ "note": "장면 확률 = 3라운드 평균(plug-in). 낙관적 쪽 값",
+ "K": 20000,
+ "ID": {
+  "truth_order": [
+   "pi0.5",
+   "GR00T",
+   "MolmoAct2",
+   "pi0",
+   "SmolVLA",
+   "ACT",
+   "X-VLA",
+   "DiT-D",
+   "DiT-F"
+  ],
+  "truth_means": {
+   "pi0.5": 0.533,
+   "GR00T": 0.413,
+   "MolmoAct2": 0.387,
+   "pi0": 0.32,
+   "SmolVLA": 0.293,
+   "ACT": 0.213,
+   "X-VLA": 0.127,
+   "DiT-D": 0.107,
+   "DiT-F": 0.067
+  },
+  "by_rounds": {
+   "1": {
+    "p_top1_same": 0.988,
+    "p_top2_same_set": 0.604,
+    "kendall_tau_mean": 0.923,
+    "p_adjacent_order_kept": {
+     "pi0.5>GR00T": 0.977,
+     "GR00T>MolmoAct2": 0.628,
+     "MolmoAct2>pi0": 0.84,
+     "pi0>SmolVLA": 0.623,
+     "SmolVLA>ACT": 0.917,
+     "ACT>X-VLA": 0.957,
+     "X-VLA>DiT-D": 0.589,
+     "DiT-D>DiT-F": 0.758
+    },
+    "mean_adjacent_order_kept": 0.786
+   },
+   "3": {
+    "p_top1_same": 1.0,
+    "p_top2_same_set": 0.771,
+    "kendall_tau_mean": 0.965,
+    "p_adjacent_order_kept": {
+     "pi0.5>GR00T": 1.0,
+     "GR00T>MolmoAct2": 0.775,
+     "MolmoAct2>pi0": 0.975,
+     "pi0>SmolVLA": 0.777,
+     "SmolVLA>ACT": 0.996,
+     "ACT>X-VLA": 1.0,
+     "X-VLA>DiT-D": 0.743,
+     "DiT-D>DiT-F": 0.924
+    },
+    "mean_adjacent_order_kept": 0.899
+   },
+   "10": {
+    "p_top1_same": 1.0,
+    "p_top2_same_set": 0.933,
+    "kendall_tau_mean": 0.989,
+    "p_adjacent_order_kept": {
+     "pi0.5>GR00T": 1.0,
+     "GR00T>MolmoAct2": 0.935,
+     "MolmoAct2>pi0": 1.0,
+     "pi0>SmolVLA": 0.934,
+     "SmolVLA>ACT": 1.0,
+     "ACT>X-VLA": 1.0,
+     "X-VLA>DiT-D": 0.913,
+     "DiT-D>DiT-F": 0.998
+    },
+    "mean_adjacent_order_kept": 0.973
+   },
+   "30": {
+    "p_top1_same": 1.0,
+    "p_top2_same_set": 0.996,
+    "kendall_tau_mean": 0.999,
+    "p_adjacent_order_kept": {
+     "pi0.5>GR00T": 1.0,
+     "GR00T>MolmoAct2": 0.996,
+     "MolmoAct2>pi0": 1.0,
+     "pi0>SmolVLA": 0.997,
+     "SmolVLA>ACT": 1.0,
+     "ACT>X-VLA": 1.0,
+     "X-VLA>DiT-D": 0.993,
+     "DiT-D>DiT-F": 1.0
+    },
+    "mean_adjacent_order_kept": 0.998
+   }
+  }
+ },
+ "OOD": {
+  "truth_order": [
+   "MolmoAct2",
+   "pi0.5",
+   "GR00T",
+   "pi0",
+   "SmolVLA",
+   "ACT",
+   "DiT-D",
+   "X-VLA",
+   "DiT-F"
+  ],
+  "truth_means": {
+   "MolmoAct2": 0.467,
+   "pi0.5": 0.392,
+   "GR00T": 0.35,
+   "pi0": 0.292,
+   "SmolVLA": 0.267,
+   "ACT": 0.083,
+   "DiT-D": 0.075,
+   "X-VLA": 0.05,
+   "DiT-F": 0.042
+  },
+  "by_rounds": {
+   "1": {
+    "p_top1_same": 0.867,
+    "p_top2_same_set": 0.852,
+    "kendall_tau_mean": 0.886,
+    "p_adjacent_order_kept": {
+     "MolmoAct2>pi0.5": 0.868,
+     "pi0.5>GR00T": 0.743,
+     "GR00T>pi0": 0.855,
+     "pi0>SmolVLA": 0.594,
+     "SmolVLA>ACT": 1.0,
+     "ACT>DiT-D": 0.456,
+     "DiT-D>X-VLA": 0.628,
+     "X-VLA>DiT-F": 0.464
+    },
+    "mean_adjacent_order_kept": 0.701
+   },
+   "3": {
+    "p_top1_same": 0.986,
+    "p_top2_same_set": 0.962,
+    "kendall_tau_mean": 0.938,
+    "p_adjacent_order_kept": {
+     "MolmoAct2>pi0.5": 0.986,
+     "pi0.5>GR00T": 0.923,
+     "GR00T>pi0": 0.984,
+     "pi0>SmolVLA": 0.748,
+     "SmolVLA>ACT": 1.0,
+     "ACT>DiT-D": 0.568,
+     "DiT-D>X-VLA": 0.833,
+     "X-VLA>DiT-F": 0.585
+    },
+    "mean_adjacent_order_kept": 0.828
+   },
+   "10": {
+    "p_top1_same": 1.0,
+    "p_top2_same_set": 0.999,
+    "kendall_tau_mean": 0.969,
+    "p_adjacent_order_kept": {
+     "MolmoAct2>pi0.5": 1.0,
+     "pi0.5>GR00T": 0.998,
+     "GR00T>pi0": 1.0,
+     "pi0>SmolVLA": 0.913,
+     "SmolVLA>ACT": 1.0,
+     "ACT>DiT-D": 0.709,
+     "DiT-D>X-VLA": 0.978,
+     "X-VLA>DiT-F": 0.736
+    },
+    "mean_adjacent_order_kept": 0.917
+   },
+   "30": {
+    "p_top1_same": 1.0,
+    "p_top2_same_set": 1.0,
+    "kendall_tau_mean": 0.988,
+    "p_adjacent_order_kept": {
+     "MolmoAct2>pi0.5": 1.0,
+     "pi0.5>GR00T": 1.0,
+     "GR00T>pi0": 1.0,
+     "pi0>SmolVLA": 0.993,
+     "SmolVLA>ACT": 1.0,
+     "ACT>DiT-D": 0.853,
+     "DiT-D>X-VLA": 1.0,
+     "X-VLA>DiT-F": 0.887
+    },
+    "mean_adjacent_order_kept": 0.967
+   }
+  }
+ }
+}
