@@ -1,0 +1,761 @@
+{
+ "V1_met3r_avg_columns": {
+  "table2": {
+   "IRASim": {
+    "recomputed_mean": 0.56,
+    "reported": 0.56,
+    "abs_diff": 0.0
+   },
+   "WorldGym": {
+    "recomputed_mean": 0.5767,
+    "reported": 0.577,
+    "abs_diff": 0.0003
+   },
+   "Ctrl-World": {
+    "recomputed_mean": 0.565,
+    "reported": 0.565,
+    "abs_diff": 0.0
+   },
+   "SyncWorld w/o Calib.": {
+    "recomputed_mean": 0.542,
+    "reported": 0.542,
+    "abs_diff": 0.0
+   },
+   "SyncWorld w/ Calib.": {
+    "recomputed_mean": 0.5383,
+    "reported": 0.538,
+    "abs_diff": 0.0003
+   },
+   "Oracle": {
+    "recomputed_mean": 0.5227,
+    "reported": 0.523,
+    "abs_diff": 0.0003
+   }
+  },
+  "table5": {
+   "SyncWorld": {
+    "recomputed_mean": 0.542,
+    "reported": 0.542,
+    "abs_diff": 0.0
+   },
+   "(-) Calib.": {
+    "recomputed_mean": 0.5663,
+    "reported": 0.566,
+    "abs_diff": 0.0003
+   },
+   "(-) Distill.": {
+    "recomputed_mean": 0.574,
+    "reported": 0.574,
+    "abs_diff": 0.0
+   },
+   "Oracle": {
+    "recomputed_mean": 0.5227,
+    "reported": 0.523,
+    "abs_diff": 0.0003
+   }
+  }
+ },
+ "V2_cross_table_identity": {
+  "table4_SyncWorld_equals_table1_wo_calib": true,
+  "table9_SyncWorld_equals_table1_w_calib": true,
+  "table5_SyncWorld_equals_table2_wo_calib": true,
+  "table5_oracle_equals_table2_oracle": true
+ },
+ "V3_table1_gains": {
+  "gain_vs_best_baseline(Ctrl-World)": {
+   "LIBERO": {
+    "PSNR": {
+     "wo_calib_abs": 3.1,
+     "wo_calib_rel_pct": 12.5
+    },
+    "SSIM": {
+     "wo_calib_abs": 0.041,
+     "wo_calib_rel_pct": 4.6
+    },
+    "LPIPS": {
+     "wo_calib_abs": -0.088,
+     "wo_calib_rel_pct": -64.2
+    },
+    "FID": {
+     "wo_calib_abs": -7.8,
+     "wo_calib_rel_pct": -47.3
+    }
+   },
+   "ManiSkill": {
+    "PSNR": {
+     "wo_calib_abs": 3.4,
+     "wo_calib_rel_pct": 15.0
+    },
+    "SSIM": {
+     "wo_calib_abs": 0.075,
+     "wo_calib_rel_pct": 9.7
+    },
+    "LPIPS": {
+     "wo_calib_abs": -0.107,
+     "wo_calib_rel_pct": -60.1
+    },
+    "FID": {
+     "wo_calib_abs": -12.5,
+     "wo_calib_rel_pct": -47.2
+    }
+   },
+   "Real": {
+    "PSNR": {
+     "wo_calib_abs": 3.6,
+     "wo_calib_rel_pct": 14.3
+    },
+    "SSIM": {
+     "wo_calib_abs": 0.078,
+     "wo_calib_rel_pct": 9.1
+    },
+    "LPIPS": {
+     "wo_calib_abs": -0.1,
+     "wo_calib_rel_pct": -70.4
+    },
+    "FID": {
+     "wo_calib_abs": -16.9,
+     "wo_calib_rel_pct": -74.1
+    }
+   }
+  },
+  "calib_effect_w_vs_wo": {
+   "LIBERO": {
+    "PSNR": {
+     "abs": 0.4,
+     "rel_pct_of_wo": 1.4
+    },
+    "SSIM": {
+     "abs": 0.002,
+     "rel_pct_of_wo": 0.2
+    },
+    "LPIPS": {
+     "abs": -0.014,
+     "rel_pct_of_wo": -28.6
+    },
+    "FID": {
+     "abs": -1.7,
+     "rel_pct_of_wo": -19.5
+    }
+   },
+   "ManiSkill": {
+    "PSNR": {
+     "abs": 1.0,
+     "rel_pct_of_wo": 3.8
+    },
+    "SSIM": {
+     "abs": 0.025,
+     "rel_pct_of_wo": 3.0
+    },
+    "LPIPS": {
+     "abs": -0.022,
+     "rel_pct_of_wo": -31.0
+    },
+    "FID": {
+     "abs": -4.3,
+     "rel_pct_of_wo": -30.7
+    }
+   },
+   "Real": {
+    "PSNR": {
+     "abs": 0.4,
+     "rel_pct_of_wo": 1.4
+    },
+    "SSIM": {
+     "abs": 0.002,
+     "rel_pct_of_wo": 0.2
+    },
+    "LPIPS": {
+     "abs": -0.003,
+     "rel_pct_of_wo": -7.1
+    },
+    "FID": {
+     "abs": -0.4,
+     "rel_pct_of_wo": -6.8
+    }
+   }
+  },
+  "syncworld_wo_best_in_all_12_cells": true,
+  "best_baseline_is_ctrlworld_in_all_12_cells": true
+ },
+ "V4_table4_ablation_vs_baseline": {
+  "LIBERO": {
+   "PSNR": {
+    "calib_ablated_vs_ctrlworld": 0.2,
+    "distill_ablated_vs_ctrlworld": -0.6,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "SSIM": {
+    "calib_ablated_vs_ctrlworld": 0.003,
+    "distill_ablated_vs_ctrlworld": -0.007,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "LPIPS": {
+    "calib_ablated_vs_ctrlworld": -0.003,
+    "distill_ablated_vs_ctrlworld": 0.011,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "FID": {
+    "calib_ablated_vs_ctrlworld": -0.9,
+    "distill_ablated_vs_ctrlworld": 1.3,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   }
+  },
+  "ManiSkill": {
+   "PSNR": {
+    "calib_ablated_vs_ctrlworld": 0.6,
+    "distill_ablated_vs_ctrlworld": -0.1,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "SSIM": {
+    "calib_ablated_vs_ctrlworld": 0.007,
+    "distill_ablated_vs_ctrlworld": -0.012,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "LPIPS": {
+    "calib_ablated_vs_ctrlworld": -0.004,
+    "distill_ablated_vs_ctrlworld": 0.014,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   },
+   "FID": {
+    "calib_ablated_vs_ctrlworld": -0.8,
+    "distill_ablated_vs_ctrlworld": 0.8,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": true
+   }
+  },
+  "Real": {
+   "PSNR": {
+    "calib_ablated_vs_ctrlworld": 1.5,
+    "distill_ablated_vs_ctrlworld": 0.8,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": false
+   },
+   "SSIM": {
+    "calib_ablated_vs_ctrlworld": 0.016,
+    "distill_ablated_vs_ctrlworld": 0.003,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": false
+   },
+   "LPIPS": {
+    "calib_ablated_vs_ctrlworld": -0.014,
+    "distill_ablated_vs_ctrlworld": 0.0,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": false
+   },
+   "FID": {
+    "calib_ablated_vs_ctrlworld": -4.6,
+    "distill_ablated_vs_ctrlworld": -2.7,
+    "distill_ablated_worse_than_calib_ablated": true,
+    "distill_ablated_worse_than_ctrlworld": false
+   }
+  },
+  "count_cells_distill_ablated_worse_than_calib_ablated_of_12": 12,
+  "count_cells_distill_ablated_worse_than_ctrlworld_of_12": 8
+ },
+ "V5_table9_augmentation": {
+  "default_best_cells_of_12": 12,
+  "details": {
+   "LIBERO-PSNR": {
+    "SyncWorld (p=0.6)": 28.3,
+    "Aug 0.0": 26.6,
+    "Aug 0.3": 27.5,
+    "Aug 0.9": 26.7
+   },
+   "LIBERO-SSIM": {
+    "SyncWorld (p=0.6)": 0.935,
+    "Aug 0.0": 0.92,
+    "Aug 0.3": 0.927,
+    "Aug 0.9": 0.917
+   },
+   "LIBERO-LPIPS": {
+    "SyncWorld (p=0.6)": 0.035,
+    "Aug 0.0": 0.055,
+    "Aug 0.3": 0.041,
+    "Aug 0.9": 0.053
+   },
+   "LIBERO-FID": {
+    "SyncWorld (p=0.6)": 7.0,
+    "Aug 0.0": 8.2,
+    "Aug 0.3": 8.0,
+    "Aug 0.9": 8.6
+   },
+   "ManiSkill-PSNR": {
+    "SyncWorld (p=0.6)": 27.0,
+    "Aug 0.0": 24.1,
+    "Aug 0.3": 26.0,
+    "Aug 0.9": 26.0
+   },
+   "ManiSkill-SSIM": {
+    "SyncWorld (p=0.6)": 0.87,
+    "Aug 0.0": 0.848,
+    "Aug 0.3": 0.861,
+    "Aug 0.9": 0.86
+   },
+   "ManiSkill-LPIPS": {
+    "SyncWorld (p=0.6)": 0.049,
+    "Aug 0.0": 0.088,
+    "Aug 0.3": 0.059,
+    "Aug 0.9": 0.06
+   },
+   "ManiSkill-FID": {
+    "SyncWorld (p=0.6)": 9.7,
+    "Aug 0.0": 10.9,
+    "Aug 0.3": 11.1,
+    "Aug 0.9": 10.9
+   },
+   "Real-PSNR": {
+    "SyncWorld (p=0.6)": 29.2,
+    "Aug 0.0": 27.4,
+    "Aug 0.3": 28.3,
+    "Aug 0.9": 28.0
+   },
+   "Real-SSIM": {
+    "SyncWorld (p=0.6)": 0.936,
+    "Aug 0.0": 0.92,
+    "Aug 0.3": 0.929,
+    "Aug 0.9": 0.922
+   },
+   "Real-LPIPS": {
+    "SyncWorld (p=0.6)": 0.039,
+    "Aug 0.0": 0.05,
+    "Aug 0.3": 0.04,
+    "Aug 0.9": 0.045
+   },
+   "Real-FID": {
+    "SyncWorld (p=0.6)": 5.5,
+    "Aug 0.0": 6.2,
+    "Aug 0.3": 5.7,
+    "Aug 0.9": 6.4
+   }
+  },
+  "psnr_aug0_to_default": {
+   "LIBERO": 1.7,
+   "ManiSkill": 2.9,
+   "Real": 1.8
+  },
+  "psnr_calib_test_time_effect": {
+   "LIBERO": 0.4,
+   "ManiSkill": 1.0,
+   "Real": 0.4
+  }
+ },
+ "V6_met3r_interpretation": {
+  "per_domain": {
+   "LIBERO": {
+    "fraction_of_gap_closed_wo": 0.318,
+    "fraction_of_gap_closed_w": 0.432,
+    "gap_between_baselines_max_min": 0.024,
+    "sw_minus_oracle": 0.025
+   },
+   "ManiSkill": {
+    "fraction_of_gap_closed_wo": 0.658,
+    "fraction_of_gap_closed_w": 0.789,
+    "gap_between_baselines_max_min": 0.01,
+    "sw_minus_oracle": 0.008
+   },
+   "Real": {
+    "fraction_of_gap_closed_wo": -0.667,
+    "fraction_of_gap_closed_w": -0.556,
+    "gap_between_baselines_max_min": 0.047,
+    "sw_minus_oracle": 0.014
+   }
+  },
+  "ordering": {
+   "LIBERO": {
+    "syncworld_lower_than_all_baselines": true,
+    "best_baseline": "Ctrl-World",
+    "best_baseline_value": 0.559,
+    "sw_wo": 0.545,
+    "sw_w": 0.54,
+    "oracle": 0.515
+   },
+   "ManiSkill": {
+    "syncworld_lower_than_all_baselines": true,
+    "best_baseline": "WorldGym",
+    "best_baseline_value": 0.632,
+    "sw_wo": 0.607,
+    "sw_w": 0.602,
+    "oracle": 0.594
+   },
+   "Real": {
+    "syncworld_lower_than_all_baselines": false,
+    "best_baseline": "IRASim",
+    "best_baseline_value": 0.468,
+    "sw_wo": 0.474,
+    "sw_w": 0.473,
+    "oracle": 0.459
+   }
+  },
+  "avg_minus_oracle": {
+   "IRASim": 0.037,
+   "WorldGym": 0.054,
+   "Ctrl-World": 0.042,
+   "SyncWorld w/o Calib.": 0.019,
+   "SyncWorld w/ Calib.": 0.015,
+   "Oracle": 0.0
+  }
+ },
+ "V7_policy_improvement": {
+  "integer_check": {
+   "BBQ Sauce": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Orange Juice": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Black Bowl": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Alphabet Soup": [
+    true,
+    true,
+    true
+   ],
+   "Ketchup": [
+    true,
+    true,
+    true
+   ],
+   "Put Cream Cheese": [
+    true,
+    true,
+    true
+   ]
+  },
+  "table3": {
+   "BBQ Sauce": {
+    "k": {
+     "baseline": 26,
+     "wo": 27,
+     "w": 29,
+     "oracle": 30
+    },
+    "wilson95": {
+     "baseline": [
+      0.3851,
+      0.652
+     ],
+     "wo": [
+      0.404,
+      0.6703
+     ],
+     "w": [
+      0.4423,
+      0.7062
+     ],
+     "oracle": [
+      0.4618,
+      0.7239
+     ]
+    },
+    "fisher_p_w_vs_baseline": 0.688,
+    "fisher_p_wo_vs_baseline": 1.0,
+    "fisher_p_oracle_vs_baseline": 0.546,
+    "fisher_p_w_vs_wo": 0.84,
+    "fisher_p_oracle_vs_w": 1.0,
+    "gain_w": 0.06,
+    "gain_oracle": 0.08,
+    "fraction_of_oracle_gain_recovered_w": 0.75,
+    "fraction_of_oracle_gain_recovered_wo": 0.25
+   },
+   "Orange Juice": {
+    "k": {
+     "baseline": 28,
+     "wo": 34,
+     "w": 36,
+     "oracle": 40
+    },
+    "wilson95": {
+     "baseline": [
+      0.4231,
+      0.6884
+     ],
+     "wo": [
+      0.5419,
+      0.7924
+     ],
+     "w": [
+      0.5833,
+      0.8253
+     ],
+     "oracle": [
+      0.6696,
+      0.8876
+     ]
+    },
+    "fisher_p_w_vs_baseline": 0.144,
+    "fisher_p_wo_vs_baseline": 0.303,
+    "fisher_p_oracle_vs_baseline": 0.018,
+    "fisher_p_w_vs_wo": 0.828,
+    "fisher_p_oracle_vs_w": 0.483,
+    "gain_w": 0.16,
+    "gain_oracle": 0.24,
+    "fraction_of_oracle_gain_recovered_w": 0.67,
+    "fraction_of_oracle_gain_recovered_wo": 0.5
+   },
+   "Black Bowl": {
+    "k": {
+     "baseline": 24,
+     "wo": 29,
+     "w": 30,
+     "oracle": 33
+    },
+    "wilson95": {
+     "baseline": [
+      0.348,
+      0.6149
+     ],
+     "wo": [
+      0.4423,
+      0.7062
+     ],
+     "w": [
+      0.4618,
+      0.7239
+     ],
+     "oracle": [
+      0.5215,
+      0.7756
+     ]
+    },
+    "fisher_p_w_vs_baseline": 0.316,
+    "fisher_p_wo_vs_baseline": 0.423,
+    "fisher_p_oracle_vs_baseline": 0.106,
+    "fisher_p_w_vs_wo": 1.0,
+    "fisher_p_oracle_vs_w": 0.679,
+    "gain_w": 0.12,
+    "gain_oracle": 0.18,
+    "fraction_of_oracle_gain_recovered_w": 0.67,
+    "fraction_of_oracle_gain_recovered_wo": 0.56
+   }
+  },
+  "table8": {
+   "Alphabet Soup": {
+    "k": {
+     "baseline": 29,
+     "syncworld": 29,
+     "oracle": 31
+    },
+    "wilson95": {
+     "baseline": [
+      0.4423,
+      0.7062
+     ],
+     "syncworld": [
+      0.4423,
+      0.7062
+     ],
+     "oracle": [
+      0.4815,
+      0.7414
+     ]
+    },
+    "fisher_p_syncworld_vs_baseline": 1.0,
+    "fisher_p_oracle_vs_baseline": 0.838,
+    "gain_syncworld": 0.0,
+    "gain_oracle": 0.04
+   },
+   "Ketchup": {
+    "k": {
+     "baseline": 40,
+     "syncworld": 36,
+     "oracle": 37
+    },
+    "wilson95": {
+     "baseline": [
+      0.6696,
+      0.8876
+     ],
+     "syncworld": [
+      0.5833,
+      0.8253
+     ],
+     "oracle": [
+      0.6045,
+      0.8413
+     ]
+    },
+    "fisher_p_syncworld_vs_baseline": 0.483,
+    "fisher_p_oracle_vs_baseline": 0.635,
+    "gain_syncworld": -0.08,
+    "gain_oracle": -0.06
+   },
+   "Put Cream Cheese": {
+    "k": {
+     "baseline": 17,
+     "syncworld": 17,
+     "oracle": 15
+    },
+    "wilson95": {
+     "baseline": [
+      0.2244,
+      0.4785
+     ],
+     "syncworld": [
+      0.2244,
+      0.4785
+     ],
+     "oracle": [
+      0.191,
+      0.4375
+     ]
+    },
+    "fisher_p_syncworld_vs_baseline": 1.0,
+    "fisher_p_oracle_vs_baseline": 0.83,
+    "gain_syncworld": 0.0,
+    "gain_oracle": -0.04
+   }
+  },
+  "pooled": {
+   "n_per_arm": 300,
+   "k_baseline": 164,
+   "k_syncworld": 177,
+   "k_oracle": 186,
+   "rate_baseline": 0.5467,
+   "rate_syncworld": 0.59,
+   "rate_oracle": 0.62,
+   "fisher_p_syncworld_vs_baseline": 0.323,
+   "fisher_p_oracle_vs_baseline": 0.082,
+   "wilson95_syncworld": [
+    0.5335,
+    0.6442
+   ],
+   "wilson95_baseline": [
+    0.4901,
+    0.6021
+   ],
+   "note": "과제 6개(표 3의 3개 + 표 8의 3개) 합산, 과제당 50회 가정. 과제가 층이라 단순 합산은 참고용. 표 3 과제는 오라클 이득으로 골랐다."
+  },
+  "table3_pooled": {
+   "n": 150,
+   "k_baseline": 78,
+   "k_wo": 90,
+   "k_w": 95,
+   "k_oracle": 103,
+   "fisher_p_w_vs_baseline": 0.0613,
+   "fisher_p_wo_vs_baseline": 0.2007,
+   "fisher_p_oracle_vs_baseline": 0.0045,
+   "fisher_p_w_vs_wo": 0.635
+  }
+ },
+ "V7b_power": {
+  "n_per_cell": 50,
+  "power_p0.50_to_0.60": 0.133,
+  "power_p0.50_to_0.66": 0.306,
+  "power_p0.50_to_0.74": 0.634,
+  "note": "독립 두 이항, Fisher 양측 5%. 같은 초기 상태를 쓰는 쌍체 설계면 검출력이 더 높을 수 있으나 논문에 쌍 정보가 없다."
+ },
+ "V8_data_training_arithmetic": {
+  "hours_to_videos": {
+   "166h_over_20s": 29880,
+   "reported_videos": 29880
+  },
+  "videos_to_trajectories": {
+   "29880_over_3.6": 8300,
+   "reported": 8300
+  },
+  "real_fraction": {
+   "54_over_166": 0.3253,
+   "sim_hours": 112
+  },
+  "calibration_frames": {
+   "12x5": 60,
+   "reported": 60
+  },
+  "frames_per_sample": {
+   "60+25+16": 101,
+   "is_4n_plus_1": true,
+   "latent_frames_if_joint": 26
+  },
+  "tokens_if_joint_encoding": {
+   "latent_frames": 26,
+   "tokens_per_latent_frame_512px_patch2": 256,
+   "total_tokens": 6656,
+   "assumption": "VAE 4x16x16 + patch 1x2x2 (부록 B.1.1), 101프레임을 한 번에 인코딩한다고 가정"
+  },
+  "batch": {
+   "gpus_4x8": 32,
+   "per_device_2": 64,
+   "reported_total": 64
+  },
+  "gpu_hours_2_to_3_days": {
+   "low": 1536,
+   "high": 2304
+  },
+  "pose_token": {
+   "8dim_x4": 32
+  }
+ },
+ "V9_inference_time": {
+  "per_step_s": {
+   "WorldGym A100 50": 0.744,
+   "Ctrl-World H100 50": 0.08,
+   "Ours H100 50": 0.788,
+   "Ours H100 20": 0.78,
+   "Ours 4xH100 20": 0.16
+  },
+  "ours_vs_ctrlworld_per_step_ratio_1gpu": 9.85,
+  "speedup_4gpu_vs_1gpu_at_20_steps": 4.875,
+  "ideal_speedup": 4,
+  "latency_per_decision_if_candidates_sequential_s": {
+   "8_candidates_x_1_view_at_3.2s": 25.6,
+   "8_candidates_x_2_views_at_3.2s": 51.2
+  },
+  "note": "정책 개선 한 결정에서 후보 8개, 시점 2개를 순차로 돌린다고 가정(병렬 여부는 논문에 없음)."
+ },
+ "V10_eval_sample_structure": {
+  "videos": {
+   "LIBERO": 100,
+   "ManiSkill": 100,
+   "Real": 50
+  },
+  "trajectories": {
+   "LIBERO": 50,
+   "ManiSkill": 50,
+   "Real": 25
+  },
+  "two_views_per_trajectory": true,
+  "released_eval_sets_tasks_x_episodes": {
+   "LIBERO": "5 x 10",
+   "ManiSkill": "5 x 10"
+  },
+  "fid_rank_deficiency": "FID는 2048차원 특징의 공분산을 쓴다. 프레임 수가 2048 미만이면 공분산이 특이하다. 청크 하나(16프레임)만 쓰면 Real 50개 x 16 = 800프레임이라 해당. 논문이 쓰는 프레임 수는 미기재.",
+  "real_frames_if_one_chunk": 800
+ },
+ "K_consistency": {
+  "K1_met3r_text_vs_table2": {
+   "text": "SyncWorld consistently achieves lower Met3r scores than all baselines across ManiSkill, LIBERO, and real-world (4.3절)",
+   "table2_real": {
+    "IRASim": 0.468,
+    "SyncWorld w/o": 0.474,
+    "SyncWorld w/": 0.473
+   },
+   "holds_in_real": false,
+   "holds_in_libero_maniskill": true
+  },
+  "K2_equation_reference": "부록 B.2.3은 '식 (5)'의 정규 순서를 가리키나, 정규 순서는 본문 식 (4)이고 식 (5)는 후보 행동 표집이다.",
+  "K3_table_reference": "부록 D는 증강 절제를 '표 4'로 가리키나 해당 표는 표 9다(표 4는 보정·증류 절제).",
+  "K4_paxis_reference": "부록 B.1.4가 p_axis = 0.3, 0.6을 '본문과 같다'고 쓰나 본문 3.2절에는 확률 값이 없다.",
+  "K5_table4_condition": "표 4 SyncWorld 행은 표 1의 w/o Calib 행과 12칸 일치(V2). 표 캡션에는 평가 시 보정 유무가 없다. 증류 제거 효과가 '보정이 없을 때 주로 나타난다'는 본문 서술은 표 4에 보정 있는 평가 열이 없어 표로는 볼 수 없다.",
+  "K6_differentiable_simulator": "부록 C.4.2는 세계모델을 '미분 가능한 시뮬레이터'로 쓰는 MPC라고 쓰나, 3.3절과 표 7은 표집·순위 방식이며 기울기를 쓰지 않는다.",
+  "K7_zero_shot_policy": "부록 C.4.1은 LIBERO에서 학습한 π0 체크포인트를 '과제별 미세조정 없이' 쓴다고 쓴다. LIBERO 데이터로 이미 학습된 정책이므로 '제로샷'은 개선 절차(학습 없음)를 가리킨다.",
+  "K8_close_without_calibration": "4.5절 '보정 없이도 보정 변형에 근접'. 표 1에서 보정 유무 차이: PSNR +0.4/+1.0/+0.4 dB, LPIPS −29%/−31%/−7%, FID −20%/−31%/−7%(V3).",
+  "K9_overlapping_segments": "4.2절은 청크 하나(16행동) 예측이라 쓰고 부록 C.1은 '겹치는 구간, 보폭 16'이라 쓴다. 구간 길이가 16프레임이면 겹치지 않으므로 둘이 같은 평가인지 확인이 필요하다."
+ }
+}
