@@ -1,0 +1,423 @@
+{
+  "V1": {
+    "table1_vs_table8_v2_mismatches": [],
+    "v1_table1_vs_table8": {
+      "REPPO_cartpole_rollout": {
+        "table1_v1": 83,
+        "table8_v1": 84,
+        "table1_v2": 84,
+        "table8_v2": 84
+      },
+      "revKL128_cartpole_update": {
+        "table1_v1": 71659,
+        "table8_v1": 71669,
+        "table1_v2": 71659,
+        "table8_v2": 71659
+      },
+      "table8_column_labels": {
+        "v1": [
+          "G1Joystick Flat",
+          "T1Joystick Rough"
+        ],
+        "v2": [
+          "G1JoystickRough",
+          "T1JoystickFlat"
+        ]
+      }
+    }
+  },
+  "V2": {
+    "update_overhead_vs_REPPO_pct": {
+      "CartpoleBalance_AMDP16": 4.85,
+      "CartpoleBalance_AMDP128": 4.54,
+      "HopperHop_AMDP16": 9.23,
+      "HopperHop_AMDP128": 8.48,
+      "WalkerRun_AMDP16": 7.72,
+      "WalkerRun_AMDP128": 8.04,
+      "G1JoystickRoughTerrain_AMDP16": 9.76,
+      "G1JoystickRoughTerrain_AMDP128": 10.16,
+      "T1JoystickFlatTerrain_AMDP16": 12.41,
+      "T1JoystickFlatTerrain_AMDP128": 12.31
+    },
+    "iteration_slowdown_vs_REPPO_pct": {
+      "CartpoleBalance_AMDP16": 35.47,
+      "CartpoleBalance_AMDP128": 261.34,
+      "HopperHop_AMDP16": 20.96,
+      "HopperHop_AMDP128": 139.7,
+      "WalkerRun_AMDP16": 16.44,
+      "WalkerRun_AMDP128": 120.96,
+      "G1JoystickRoughTerrain_AMDP16": 4.94,
+      "G1JoystickRoughTerrain_AMDP128": 33.85,
+      "T1JoystickFlatTerrain_AMDP16": 10.61,
+      "T1JoystickFlatTerrain_AMDP128": 68.88
+    },
+    "revKL_vs_AMDP_update_x": {
+      "CartpoleBalance_16": 10.0,
+      "CartpoleBalance_128": 72.31,
+      "HopperHop_16": 10.14,
+      "HopperHop_128": 74.52,
+      "WalkerRun_16": 10.19,
+      "WalkerRun_128": 74.13,
+      "G1JoystickRoughTerrain_16": 10.26,
+      "G1JoystickRoughTerrain_128": 73.5,
+      "T1JoystickFlatTerrain_16": 10.02,
+      "T1JoystickFlatTerrain_128": 71.97
+    },
+    "revKL_iteration_vs_AMDP_iteration_x": {
+      "CartpoleBalance_16": 7.4,
+      "CartpoleBalance_128": 19.95,
+      "HopperHop_16": 4.45,
+      "HopperHop_128": 14.94,
+      "WalkerRun_16": 4.12,
+      "WalkerRun_128": 14.1,
+      "G1JoystickRoughTerrain_16": 1.93,
+      "G1JoystickRoughTerrain_128": 6.7,
+      "T1JoystickFlatTerrain_16": 2.8,
+      "T1JoystickFlatTerrain_128": 10.23
+    },
+    "revKL128_vs_AMDP128_update_x": {
+      "CartpoleBalance": 72.31,
+      "HopperHop": 74.52,
+      "WalkerRun": 74.13,
+      "G1JoystickRoughTerrain": 73.5,
+      "T1JoystickFlatTerrain": 71.97
+    },
+    "revKL128_vs_REPPO_update_x": {
+      "CartpoleBalance": 75.59,
+      "HopperHop": 80.85,
+      "WalkerRun": 80.09,
+      "G1JoystickRoughTerrain": 80.97,
+      "T1JoystickFlatTerrain": 80.83
+    },
+    "AMDP128_vs_AMDP16_update_pct": {
+      "CartpoleBalance": -0.3,
+      "HopperHop": -0.68,
+      "WalkerRun": 0.29,
+      "G1JoystickRoughTerrain": 0.36,
+      "T1JoystickFlatTerrain": -0.09
+    },
+    "AMDP_rollout_vs_REPPO_x": {
+      "CartpoleBalance": 4.81,
+      "HopperHop": 1.29,
+      "WalkerRun": 1.21,
+      "G1JoystickRoughTerrain": 1.04,
+      "T1JoystickFlatTerrain": 1.1
+    },
+    "ranges": {
+      "update_overhead_pct_16": [
+        4.85,
+        12.41
+      ],
+      "update_overhead_pct_128": [
+        4.54,
+        12.31
+      ],
+      "revKL128_vs_AMDP128": [
+        71.97,
+        74.52
+      ],
+      "revKL128_vs_REPPO": [
+        75.59,
+        80.97
+      ],
+      "revKL16_vs_AMDP16": [
+        10.0,
+        10.26
+      ],
+      "revKL16_iteration_x": [
+        1.93,
+        7.4
+      ]
+    },
+    "text_claims": {
+      "about_10pct_update_overhead_range_pct_16steps": [
+        4.85,
+        12.41
+      ],
+      "G1_iteration_5pct": 4.94,
+      "Cartpole_iteration_36pct": 35.47,
+      "72_80x_as_revKL128_over_AMDP128": [
+        71.97,
+        74.52
+      ],
+      "72_80x_as_revKL128_over_REPPO": [
+        75.59,
+        80.97
+      ]
+    }
+  },
+  "V3": {
+    "CartpoleBalance": {
+      "AMDP16_over_REPPO": [
+        1.0485,
+        0.0083
+      ],
+      "revKL128_over_AMDP128": [
+        72.31,
+        0.56
+      ]
+    },
+    "HopperHop": {
+      "AMDP16_over_REPPO": [
+        1.0923,
+        0.0118
+      ],
+      "revKL128_over_AMDP128": [
+        74.52,
+        0.82
+      ]
+    },
+    "WalkerRun": {
+      "AMDP16_over_REPPO": [
+        1.0772,
+        0.0086
+      ],
+      "revKL128_over_AMDP128": [
+        74.13,
+        0.6
+      ]
+    },
+    "G1JoystickRoughTerrain": {
+      "AMDP16_over_REPPO": [
+        1.0976,
+        0.0138
+      ],
+      "revKL128_over_AMDP128": [
+        73.5,
+        0.87
+      ]
+    },
+    "T1JoystickFlatTerrain": {
+      "AMDP16_over_REPPO": [
+        1.1241,
+        0.0115
+      ],
+      "revKL128_over_AMDP128": [
+        71.97,
+        0.66
+      ]
+    }
+  },
+  "V4": {
+    "env_counts": {
+      "mjx_dmc": 20,
+      "mjx_humanoid": 4,
+      "maniskill": 10,
+      "humanoidbench": 29,
+      "sum": 63,
+      "paper_claim": 63,
+      "offpolicy": 7
+    },
+    "table2_integer_checks": {
+      "AMDP envs*steps": 131072,
+      "AMDP epochs*minibatch_size_equals_buffer": true,
+      "REPPO 64*2048": 131072,
+      "FPO envs*steps": 1048576,
+      "FPO 16*65536": 1048576,
+      "HumanoidBench 128*128": 16384,
+      "HumanoidBench 8 minibatches * 2048": 16384,
+      "all_buffers_match_batch_times_minibatches": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "table3": {
+      "utd_AMDP": 2,
+      "buffer_AMDP": 1000000.0,
+      "exploration_steps_AMDP": 5,
+      "exploration_steps_DIME": 5000,
+      "note": "표 3의 AMDP 탐험 스텝 5는 단위가 적혀 있지 않다 (DIME 5000, 기준선 10^4)"
+    }
+  },
+  "V5": {
+    "default_mlp_3x512": {
+      "CartpoleBalance": 278625,
+      "WalkerRun": 293478,
+      "CheetahRun": 289894,
+      "FishSwim": 292453,
+      "G1Joystick": 357501,
+      "T1Joystick": 342135
+    },
+    "res_params": {
+      "256x4(2.7M claimed)": 2742477,
+      "1024x10(106M claimed)": 106185173,
+      "2048x24(1B claimed)": 1011642493
+    },
+    "per_block_over_d2": {
+      "d1024": 10.127
+    },
+    "ratio_106M_to_290k": 365.5,
+    "ratio_2p7M_to_290k": 9.3,
+    "paper_text_claims": "106M은 약 300배라고 서술. 106M/290k = 366배",
+    "vram_MiB": {
+      "base_actor_MiB": 2722,
+      "res_2p7M_MiB": 2788,
+      "res_106M_MiB": 4710,
+      "1B_GiB": 24.1,
+      "delta_2p7M_observed": 66,
+      "delta_2p7M_5copies_pred": 51.5,
+      "delta_106M_observed": 1988,
+      "delta_106M_5copies_pred": 2021.8,
+      "1B_5copies_GiB_pred": 18.84,
+      "1B_minus_base_GiB_observed": 21.44
+    }
+  },
+  "V6": {
+    "sbar2_numeric": 3.9999000009357157,
+    "sbar2_closed_form": 3.9999,
+    "rel_err": 2.3393483566302286e-10,
+    "k": 0.353557810093522,
+    "euler_left_point_u0": {
+      "4": {
+        "var_X": 11.402659610653233,
+        "rho": 2.850736171067585,
+        "var_a": 0.530641978666436,
+        "entropy_a": 0.29156772830772826,
+        "entropy_gap_to_log2": -0.40157945225221703
+      },
+      "8": {
+        "var_X": 7.217397750866553,
+        "rho": 1.8043945475803278,
+        "var_a": 0.44496750683662895,
+        "entropy_a": 0.5860624591757629,
+        "entropy_gap_to_log2": -0.10708472138418235
+      },
+      "16": {
+        "var_X": 5.469593986066107,
+        "rho": 1.3674326823335852,
+        "var_a": 0.39202246177554934,
+        "entropy_a": 0.6658983530379454,
+        "entropy_gap_to_log2": -0.027248827521999863
+      },
+      "32": {
+        "var_X": 4.698657872512566,
+        "rho": 1.1746938354740284,
+        "var_a": 0.36327647173249294,
+        "entropy_a": 0.6863040368674321,
+        "entropy_gap_to_log2": -0.006843143692513154
+      },
+      "64": {
+        "var_X": 4.340170231111479,
+        "rho": 1.0850696845199828,
+        "var_a": 0.3484340876607478,
+        "entropy_a": 0.691434443447005,
+        "entropy_gap_to_log2": -0.001712737112940288
+      },
+      "128": {
+        "var_X": 4.167752479171052,
+        "rho": 1.0419641688969856,
+        "var_a": 0.34091309487098,
+        "entropy_a": 0.6927188740538693,
+        "entropy_gap_to_log2": -0.00042830650607594833
+      }
+    },
+    "uniform_var": 0.3333333333333333
+  },
+  "V7": {
+    "0.0": {
+      "KE": 0.0,
+      "v1": 1.0,
+      "H": 1.4189385332046727,
+      "bound": 1.4189385332046727,
+      "gap": 0.0,
+      "action_space_bound": 0.6931471805599453,
+      "action_space_entropy": 0.6931471805599454,
+      "mc_bound_mean": 0.6931471805599454,
+      "mc_bound_sd_single_path": 1.0374616857813141e-16,
+      "mc_bound_se": 2.3198348534585454e-19,
+      "mc_var_x1": 0.9960798118064133,
+      "mc_entropy_true_gaussian": 1.4169745870685693
+    },
+    "0.5": {
+      "KE": 0.04598493014577183,
+      "v1": 0.6321205588285577,
+      "H": 1.1896009605111317,
+      "bound": 1.1890138824731795,
+      "gap": 0.0005870780379522156,
+      "gap_check": 0.0005870780379520352,
+      "action_space_bound": 0.6471622504141734,
+      "action_space_entropy": 0.6477493284521255,
+      "mc_bound_mean": 0.6486613287551527,
+      "mc_bound_sd_single_path": 0.26277910578712754,
+      "mc_bound_se": 0.0005875919436066256,
+      "mc_var_x1": 0.6480789192525772,
+      "mc_entropy_true_gaussian": 1.2020671326669174
+    },
+    "1.0": {
+      "KE": 0.14191691040097382,
+      "v1": 0.43233235838169365,
+      "H": 0.9996582139902705,
+      "bound": 0.9931878019945456,
+      "gap": 0.006470411995724956,
+      "gap_check": 0.006470411995724845,
+      "action_space_bound": 0.5512302701589715,
+      "action_space_entropy": 0.5577006821546963,
+      "mc_bound_mean": 0.5517070594322802,
+      "mc_bound_sd_single_path": 0.42511324831171915,
+      "mc_bound_se": 0.0009505821213607517,
+      "mc_var_x1": 0.44993520274983567,
+      "mc_entropy_true_gaussian": 1.0196126829671022
+    },
+    "2.0": {
+      "KE": 0.3772894548447304,
+      "v1": 0.24542109027781644,
+      "H": 0.7165486292317841,
+      "bound": 0.6643596234988505,
+      "gap": 0.05218900573293361,
+      "gap_check": 0.05218900573293361,
+      "action_space_bound": 0.31585772571521487,
+      "action_space_entropy": 0.3680467314481485,
+      "mc_bound_mean": 0.2988280520605922,
+      "mc_bound_sd_single_path": 0.6411238004699027,
+      "mc_bound_se": 0.001433596399843714,
+      "mc_var_x1": 0.2631828168351968,
+      "mc_entropy_true_gaussian": 0.7514853495833074
+    },
+    "4.0": {
+      "KE": 0.8750419327618435,
+      "v1": 0.12495806717151219,
+      "H": 0.3790500029107163,
+      "bound": 0.10637563402858527,
+      "gap": 0.27267436888213104,
+      "gap_check": 0.2726743688821309,
+      "action_space_bound": -0.1818947522018982,
+      "action_space_entropy": 0.09077961668023274,
+      "mc_bound_mean": -0.2879338653485816,
+      "mc_bound_sd_single_path": 0.9840424107094725,
+      "mc_bound_se": 0.0022003857230891476,
+      "mc_var_x1": 0.14227631998927098,
+      "mc_entropy_true_gaussian": 0.44394643480250573
+    }
+  },
+  "V8": {
+    "erf_residual_grad_max_abs": 1.1102230246251565e-16,
+    "tanh_residual_grad_at_x": {
+      "-4.0": -0.9986335988531183,
+      "-3.0": -1.2400907569046993,
+      "-2.0": -1.428042659839126,
+      "-1.0": -1.2731820617552758,
+      "0.0": 0.0,
+      "1.0": 1.2731820617552758,
+      "2.0": 1.428042659839126,
+      "3.0": 1.2400907569046993,
+      "4.0": 0.9986335988531183
+    },
+    "erf_log_ratio_const": [
+      -0.6931471805599453
+    ],
+    "erf_log_ratio_values": [
+      -0.693147180559945,
+      -0.693147180559945,
+      -0.693147180559945,
+      -0.6931471805599452,
+      -0.6931471805599452,
+      -0.6931471805599452,
+      -0.693147180559945,
+      -0.693147180559945,
+      -0.693147180559945
+    ],
+    "log_half": -0.6931471805599453
+  }
+}
