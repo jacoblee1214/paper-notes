@@ -1,0 +1,557 @@
+{
+ "V1": {
+  "bars_dB_figure_read": {
+   "recon_o": 25.7,
+   "xi_swap_o": 18.4,
+   "aug_recon_ot": 24.3,
+   "xi_swap_ot": 22.4
+  },
+  "drop_recon_to_xi_swap_pred_o": 7.3,
+  "drop_augrecon_to_xi_swap_pred_ot": 1.9,
+  "drop_recon_to_augrecon": 1.4,
+  "text_values": {
+   "7.3": "Recon -> xi'-swap (o' 예측)",
+   "1.9": "Aug.Recon -> xi'-swap (o~' 예측)",
+   "1.4": "Recon -> Aug.Recon"
+  },
+  "dPSNR_LAPA_swap_figure_read": 4.0,
+  "note": "막대 오차선은 약 +-3 dB로 읽힌다. 표본 수와 오차선 종류(SD/SE)는 본문에 없다."
+ },
+ "V2": {
+  "LAM": {
+   "dPSNR_from_columns": 0.69,
+   "dPSNR_reported": 0.69,
+   "match": true,
+   "CI_from_mean_sd_t": [
+    0.144,
+    1.236
+   ],
+   "CI_reported": [
+    0.15,
+    1.23
+   ],
+   "t": 3.51,
+   "p_one_sided": 0.012374377124027008,
+   "excludes_zero": true
+  },
+  "+L_xi-robust": {
+   "dPSNR_from_columns": -3.95,
+   "dPSNR_reported": -3.95,
+   "match": true,
+   "CI_from_mean_sd_t": [
+    -4.099,
+    -3.801
+   ],
+   "CI_reported": [
+    -4.094,
+    -3.796
+   ],
+   "t": -73.6,
+   "p_one_sided": 1.0209009456013622e-07,
+   "excludes_zero": true
+  },
+  "+L_X-exo": {
+   "dPSNR_from_columns": -3.18,
+   "dPSNR_reported": -3.18,
+   "match": true,
+   "CI_from_mean_sd_t": [
+    -3.341,
+    -3.019
+   ],
+   "CI_reported": [
+    -3.343,
+    -3.008
+   ],
+   "t": -54.7,
+   "p_one_sided": 3.344098506142063e-07,
+   "excludes_zero": true
+  },
+  "+f_dino": {
+   "dPSNR_from_columns": -3.36,
+   "dPSNR_reported": -3.36,
+   "match": true,
+   "CI_from_mean_sd_t": [
+    -3.459,
+    -3.261
+   ],
+   "CI_reported": [
+    -3.459,
+    -3.262
+   ],
+   "t": -93.91,
+   "p_one_sided": 3.8535046808119084e-08,
+   "excludes_zero": true
+  }
+ },
+ "V10": {
+  "LAM": {
+   "hw_reported": 0.54,
+   "sd_implied": 0.4349,
+   "sd_implied_range_with_CI_rounding": [
+    0.4345,
+    0.4353
+   ],
+   "sd_table_range": [
+    0.435,
+    0.445
+   ],
+   "consistent": true
+  },
+  "+L_xi-robust": {
+   "hw_reported": 0.149,
+   "sd_implied": 0.12,
+   "sd_implied_range_with_CI_rounding": [
+    0.1196,
+    0.1204
+   ],
+   "sd_table_range": [
+    0.115,
+    0.125
+   ],
+   "consistent": true
+  },
+  "+L_X-exo": {
+   "hw_reported": 0.167,
+   "sd_implied": 0.1349,
+   "sd_implied_range_with_CI_rounding": [
+    0.1345,
+    0.1353
+   ],
+   "sd_table_range": [
+    0.125,
+    0.135
+   ],
+   "consistent": true
+  },
+  "+f_dino": {
+   "hw_reported": 0.099,
+   "sd_implied": 0.0793,
+   "sd_implied_range_with_CI_rounding": [
+    0.0789,
+    0.0797
+   ],
+   "sd_table_range": [
+    0.075,
+    0.085
+   ],
+   "consistent": true
+  }
+ },
+ "V4": {
+  "+L_xi-robust": {
+   "diff": 0.299,
+   "t": 82.93,
+   "p_two_sided": 6.814085655826429e-11
+  },
+  "+L_X-exo": {
+   "diff": 0.06,
+   "t": 6.63,
+   "p_two_sided": 0.0011205122262804943
+  },
+  "+f_dino": {
+   "diff": 0.104,
+   "t": 14.86,
+   "p_two_sided": 6.903979444180237e-06
+  }
+ },
+ "V3": {
+  "v4_n100": {
+   "BC_vs_LAM": {
+    "diff": 0.13,
+    "t": 10.28,
+    "p_one_sided": 1.7477041620517468e-18
+   },
+   "+f_vs_LAM": {
+    "diff": 0.1,
+    "t": 13.87,
+    "p_one_sided": 3.668689846489071e-30
+   },
+   "+X-exo_vs_LAM": {
+    "diff": 0.11,
+    "t": 13.64,
+    "p_one_sided": 8.968805556248788e-29
+   },
+   "+Action-pred_vs_LAM": {
+    "diff": 0.1,
+    "t": 8.54,
+    "p_one_sided": 1.924824177977842e-14
+   },
+   "+Flow-pred_vs_LAM": {
+    "diff": 0.13,
+    "t": 12.07,
+    "p_one_sided": 2.905148947296326e-23
+   },
+   "+f_vs_+Flow-pred": {
+    "diff": -0.03,
+    "t": -2.57,
+    "p_two_sided": 0.010994374328537226
+   },
+   "+f_vs_+X-exo": {
+    "diff": -0.01,
+    "t": -1.08,
+    "p_two_sided": 0.27942540636054364
+   },
+   "+X-exo_vs_+Flow-pred": {
+    "diff": -0.02,
+    "t": -1.64,
+    "p_two_sided": 0.10309898156620736
+   },
+   "+Action-pred_vs_+Flow-pred": {
+    "diff": -0.03,
+    "t": -2.02,
+    "p_two_sided": 0.044951022243530724
+   },
+   "+Flow-pred_vs_BC": {
+    "diff": 0.0,
+    "t": 0.0,
+    "p_two_sided": 1.0
+   },
+   "+f_vs_BC": {
+    "diff": -0.03,
+    "t": -2.24,
+    "p_two_sided": 0.026868345383017418
+   },
+   "+X-exo_vs_BC": {
+    "diff": -0.02,
+    "t": -1.44,
+    "p_two_sided": 0.15193287151557008
+   }
+  },
+  "v1_n100_same_n_assumed": {
+   "BC_vs_LAM": {
+    "diff": 0.21,
+    "t": 14.67,
+    "p_one_sided": 9.157602171205181e-28
+   },
+   "+f_vs_LAM": {
+    "diff": 0.14,
+    "t": 28.0,
+    "p_one_sided": 1.7748626760217934e-68
+   },
+   "+X-exo_vs_LAM": {
+    "diff": 0.13,
+    "t": 22.29,
+    "p_one_sided": 1.5110119107391353e-51
+   },
+   "+Action-pred_vs_LAM": {
+    "diff": 0.13,
+    "t": 8.5,
+    "p_one_sided": 6.233897888988671e-14
+   },
+   "+Flow-pred_vs_LAM": {
+    "diff": 0.15,
+    "t": 14.37,
+    "p_one_sided": 7.172807773339594e-28
+   },
+   "+f_vs_+Flow-pred": {
+    "diff": -0.01,
+    "t": -0.93,
+    "p_two_sided": 0.35488255216240716
+   },
+   "+f_vs_+X-exo": {
+    "diff": 0.01,
+    "t": 1.56,
+    "p_two_sided": 0.12002357947620107
+   },
+   "+X-exo_vs_+Flow-pred": {
+    "diff": -0.02,
+    "t": -1.79,
+    "p_two_sided": 0.07571756600170683
+   },
+   "+Action-pred_vs_+Flow-pred": {
+    "diff": -0.02,
+    "t": -1.11,
+    "p_two_sided": 0.2688018500467193
+   },
+   "+Flow-pred_vs_BC": {
+    "diff": -0.06,
+    "t": -3.49,
+    "p_two_sided": 0.0006135183195698802
+   },
+   "+f_vs_BC": {
+    "diff": -0.07,
+    "t": -4.81,
+    "p_two_sided": 4.659881952483988e-06
+   },
+   "+X-exo_vs_BC": {
+    "diff": -0.08,
+    "t": -5.38,
+    "p_two_sided": 3.558077279655462e-07
+   }
+  },
+  "v1_to_v4_changes": {
+   "BC": {
+    "v1": [
+     0.25,
+     0.14
+    ],
+    "v4": [
+     0.18,
+     0.12
+    ]
+   },
+   "LAM": {
+    "v1": [
+     0.04,
+     0.03
+    ],
+    "v4": [
+     0.05,
+     0.04
+    ]
+   },
+   "+f": {
+    "v1": [
+     0.18,
+     0.04
+    ],
+    "v4": [
+     0.15,
+     0.06
+    ]
+   },
+   "+X-exo": {
+    "v1": [
+     0.17,
+     0.05
+    ],
+    "v4": [
+     0.16,
+     0.07
+    ]
+   },
+   "+Action-pred": {
+    "v1": [
+     0.17,
+     0.15
+    ],
+    "v4": [
+     0.15,
+     0.11
+    ]
+   },
+   "+Flow-pred": {
+    "v1": [
+     0.19,
+     0.1
+    ],
+    "v4": [
+     0.18,
+     0.1
+    ]
+   }
+  },
+  "n_episodes_stated": 100,
+  "note": "n = 100은 평가 에피소드 수다. 학습 시드 수는 표와 본문에 없다. 에피소드 간 검정은 학습된 정책 한 개(가정)의 변동만 반영한다.",
+  "normalized_return_floor_check": "LAM 0.05 +- 0.04: 평균에서 0까지 1.25 SD라 정규성 가정이 거칠다(0 미만 불가).",
+  "sensitivity_one_sided_p_if_n_were_seeds": {
+   "n=3": {
+    "BC": 0.0969,
+    "+f": 0.0419,
+    "+X-exo": 0.0471,
+    "+Action-pred": 0.1259,
+    "+Flow-pred": 0.0703
+   },
+   "n=5": {
+    "BC": 0.0356,
+    "+f": 0.0087,
+    "+X-exo": 0.0104,
+    "+Action-pred": 0.0569,
+    "+Flow-pred": 0.0204
+   },
+   "n=10": {
+    "BC": 0.0039,
+    "+f": 0.0002,
+    "+X-exo": 0.0003,
+    "+Action-pred": 0.0101,
+    "+Flow-pred": 0.0013
+   }
+  }
+ },
+ "V5": {
+  "derivation": "증명 (26)-(27): 세 항 3(...)로 6L + 3 eta. eta = 0이면 y = y~라 W(z - z~) = (y - Wz~) - (y - Wz)이고 두 항뿐이라 4L이 된다.",
+  "numeric_check_mult_model_alpha1": {
+   "ls_fit": {
+    "L_xi_robust": 3.231e-28,
+    "lhs_E||W(z-z~)||^2": 5.386e-28,
+    "bound_6L": 1.938e-27,
+    "bound_4L": 1.292e-27,
+    "lhs_over_L": null,
+    "holds_4L": true
+   },
+   "perturbed_0.2": {
+    "L_xi_robust": 0.6915,
+    "lhs_E||W(z-z~)||^2": 0.6806,
+    "bound_6L": 4.149,
+    "bound_4L": 2.766,
+    "lhs_over_L": 0.984,
+    "holds_4L": true
+   },
+   "perturbed_0.5": {
+    "L_xi_robust": 4.108,
+    "lhs_E||W(z-z~)||^2": 3.921,
+    "bound_6L": 24.65,
+    "bound_4L": 16.43,
+    "lhs_over_L": 0.955,
+    "holds_4L": true
+   },
+   "perturbed_1.0": {
+    "L_xi_robust": 21.27,
+    "lhs_E||W(z-z~)||^2": 16.45,
+    "bound_6L": 127.6,
+    "bound_4L": 85.07,
+    "lhs_over_L": 0.773,
+    "holds_4L": true
+   }
+  },
+  "eta_for_q_target": "q_xi = H_xi a 는 xi에 따라 다르다: E||q_xi - q_xi~||^2 = alpha^2 E||(R_xi - R_xi~) a||^2 (유한하지만, 정의 4.6의 '모든 (s, s'), 모든 xi'는 a가 가우시안이면 상한이 없다)",
+  "q_eta_numeric": 228.006,
+  "full_column_rank_condition": "dy >= dz. 선형 실험 d_a = 8: dz = 8은 가능, dz = 16(그림 3(c), 5)은 행동 예측에서 불가능. 격자 세계 d_y = 4 대 dz = 32, DCS d_a = 6 (cheetah) 대 dz = 8도 불가능."
+ },
+ "V6": {
+  "toy_pd_check": {
+   "rank_of_Cov_over_xi_prime": 7,
+   "d_o": 128,
+   "n_xi": 8,
+   "needed_n_xi_for_PD": 129
+  },
+  "claim": "명제 4.2: eps의 xi'에 대한 공분산이 관측 공간에서 양의 정부호. 같은 (s, xi, a)에서 xi'가 n_xi개 값만 가지면 공분산 계수는 최대 n_xi - 1이므로 d_o = 128이면 n_xi >= 129가 필요하다. n_xi는 본문에 없다.",
+  "weaker_sufficient": "증명이 쓰는 것은 Pi eps의 분산이 0이 아니라는 것(range(B*) 위 사영)뿐이다. PD는 그보다 강한 충분조건이다."
+ },
+ "V7": {
+  "expression": "E Var(Pi eps) = alpha^2 (p c1 - p^2 c2), 극대 p* = c1 / (2 c2)",
+  "paper_claim": "c1 >= c2 (Jensen)이고 p <= 1/2에서 증가 (부록 B.1). 그림 3(c)는 p = 0.6까지 그림",
+  "isotropic_independent_R_example": {
+   "nxi2": {
+    "c1": 2.0,
+    "c2": 2.0,
+    "p_star": 0.5,
+    "monotone_up_to_p_0.6": false
+   },
+   "nxi3": {
+    "c1": 2.0,
+    "c2": 1.5,
+    "p_star": 0.667,
+    "monotone_up_to_p_0.6": true
+   },
+   "nxi8": {
+    "c1": 2.0,
+    "c2": 1.143,
+    "p_star": 0.875,
+    "monotone_up_to_p_0.6": true
+   },
+   "nxi32": {
+    "c1": 2.0,
+    "c2": 1.032,
+    "p_star": 0.969,
+    "monotone_up_to_p_0.6": true
+   }
+  },
+  "reading": "R_xi가 독립 등방이면 p*는 1 이상이라 0.6까지 단조 증가한다. 단 이 c1, c2는 학습된 Pi에 의존하므로 일반적이지 않은 가정이다."
+ },
+ "V8": {
+  "per_sigma": {
+   "sigma=1.5": {
+    "values_figure_read": [
+     0.34,
+     0.5,
+     0.47
+    ],
+    "leak_free_floor_if_pixel_mean_MSE": 0.5625,
+    "ratio_to_floor": [
+     0.6,
+     0.89,
+     0.84
+    ],
+    "explained_fraction_if_floor": [
+     0.4,
+     0.11,
+     0.16
+    ]
+   },
+   "sigma=3.0": {
+    "values_figure_read": [
+     1.25,
+     1.87,
+     1.5
+    ],
+    "leak_free_floor_if_pixel_mean_MSE": 2.25,
+    "ratio_to_floor": [
+     0.56,
+     0.83,
+     0.67
+    ],
+    "explained_fraction_if_floor": [
+     0.44,
+     0.17,
+     0.33
+    ]
+   }
+  },
+  "assumption": "MSE가 영역 픽셀 평균이고 정답이 픽셀별 독립 Bernoulli(0.5) x sigma라고 가정한 값. 합 기준이면 하한이 영역 픽셀 수만큼 커진다. 정의는 본문에 없다.",
+  "scale_note": "하한이 sigma^2로 커지므로 sigma가 다른 점들의 MSE 절대값은 직접 비교하기 어렵다(sigma = 0에서 모든 곡선이 0)."
+ },
+ "V9": {
+  "normalized_var_at_p0_figure_read": {
+   "dz=8": 0.025,
+   "dz=16": 0.17
+  },
+  "claim": "정의상 Var_xi'(z | s, xi, a)는 p_switch = 0이면 xi' = xi로 고정되어 0이다.",
+  "toy_check": "toy_linear_lam_results.json: 데이터 분포 판(nvar_dat)은 p = 0에서 0, xi'를 모두 바꾸는 개입 판(nvar_int)은 dz=8에서 약 0.06, dz=16에서 약 0.23",
+  "reading": "그림의 p = 0 값이 0이 아니므로 개입 판(xi'를 모든 값으로 바꿈)으로 읽힌다. 논문 정의에는 개입이라는 말이 없다."
+ },
+ "V11": {
+  "toy_assumed_n_xi8_alpha1_p0.3": {
+   "mult": {
+    "rel_cross_cov_o_u": 0.174,
+    "rel_cross_cov_o_ut": 0.032,
+    "rel_cross_cov_ot_u": 0.032,
+    "rel_cross_cov_ot_ut": 0.174,
+    "Sigma_uu_eig_max": 33.28,
+    "Sigma_uu_eig_median": 0.4392,
+    "Sigma_uu_rank_above_1e-6_max": 64
+   },
+   "add": {
+    "rel_cross_cov_o_u": 0.126,
+    "rel_cross_cov_o_ut": 0.02,
+    "rel_cross_cov_ot_u": 0.019,
+    "rel_cross_cov_ot_ut": 0.126,
+    "Sigma_uu_eig_max": 25.52,
+    "Sigma_uu_eig_median": 0.0,
+    "Sigma_uu_rank_above_1e-6_max": 15
+   }
+  },
+  "claim": "명제 4.5는 E[o u^T] = E[o u~^T] = E[o~ u^T] = E[o~ u~^T] = 0과 Sigma_uu = Sigma_u~u~ = I(백색)을 가정한다. v1은 이를 가정 4.4로 두었고 v2부터 명제 안으로 옮기고 부록 B.2에 일반 해를 더했다.",
+  "reading": "상관계수형 수치가 0이 아니고 Sigma_uu의 고유값이 크게 퍼지므로 우리 토이 모형에서는 두 가정이 성립하지 않는다. 이 경우 L_X-exo의 해는 CCA가 아니라 부록 B.2의 저계수 회귀(RRR)이다."
+ },
+ "V12": {
+  "toy_ratio_E||eps||^2_over_E||q||^2": {
+   "mult_alpha0.5_p0.05": 0.109,
+   "mult_alpha0.5_p0.12": 0.258,
+   "mult_alpha0.5_p0.6": 1.278,
+   "mult_alpha1.0_p0.05": 0.273,
+   "mult_alpha1.0_p0.12": 0.645,
+   "mult_alpha1.0_p0.6": 3.2,
+   "mult_alpha2.0_p0.05": 0.438,
+   "mult_alpha2.0_p0.12": 1.037,
+   "mult_alpha2.0_p0.6": 5.146,
+   "add_alpha0.5_p0.05": 0.023,
+   "add_alpha0.5_p0.12": 0.056,
+   "add_alpha0.5_p0.6": 0.284,
+   "add_alpha1.0_p0.05": 0.093,
+   "add_alpha1.0_p0.12": 0.226,
+   "add_alpha1.0_p0.6": 1.136,
+   "add_alpha2.0_p0.05": 0.373,
+   "add_alpha2.0_p0.12": 0.902,
+   "add_alpha2.0_p0.6": 4.543
+  },
+  "note": "논문은 4절 서두에서 eps 에너지가 q_xi와 비슷하거나 큰 구간을 다룬다고 하지만 실험 값(alpha, p_switch, n_xi, H_0 규모)이 없어 같은 구간인지 확인할 수 없다. 우리 가정(n_xi=8, 성분 분산 1/d_s)에서의 비."
+ },
+ "V13": {
+  "loss_K_star_rank8": 393.633,
+  "loss_unconstrained_LS": 391.102,
+  "loss_naive_truncation_of_LS": 394.131,
+  "loss_best_of_20_rank_preserving_perturbations": 393.647,
+  "reading": "식 33의 K*가 같은 계수의 단순 절단과 20개 섭동보다 손실이 낮고 비제약 최소제곱보다 약간 높다(계수 제약). 최소해로 일관됨."
+ }
+}
