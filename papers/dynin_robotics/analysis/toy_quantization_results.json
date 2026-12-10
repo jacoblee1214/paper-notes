@@ -1,0 +1,106 @@
+{
+ "floor_by_dist": {
+  "uniform": {
+   "16": {
+    "mae_vs_normalized": 0.03186,
+    "mae_vs_raw_scaled": 0.03206
+   },
+   "32": {
+    "mae_vs_normalized": 0.01595,
+    "mae_vs_raw_scaled": 0.01616
+   },
+   "64": {
+    "mae_vs_normalized": 0.00796,
+    "mae_vs_raw_scaled": 0.00817
+   },
+   "256": {
+    "mae_vs_normalized": 0.00199,
+    "mae_vs_raw_scaled": 0.0022
+   },
+   "saturated_fraction": 0.02
+  },
+  "gaussian": {
+   "16": {
+    "mae_vs_normalized": 0.03189,
+    "mae_vs_raw_scaled": 0.0348
+   },
+   "32": {
+    "mae_vs_normalized": 0.01593,
+    "mae_vs_raw_scaled": 0.01884
+   },
+   "64": {
+    "mae_vs_normalized": 0.00796,
+    "mae_vs_raw_scaled": 0.01087
+   },
+   "256": {
+    "mae_vs_normalized": 0.00199,
+    "mae_vs_raw_scaled": 0.0049
+   },
+   "saturated_fraction": 0.02
+  },
+  "laplace": {
+   "16": {
+    "mae_vs_normalized": 0.03205,
+    "mae_vs_raw_scaled": 0.03715
+   },
+   "32": {
+    "mae_vs_normalized": 0.01597,
+    "mae_vs_raw_scaled": 0.02107
+   },
+   "64": {
+    "mae_vs_normalized": 0.00798,
+    "mae_vs_raw_scaled": 0.01308
+   },
+   "256": {
+    "mae_vs_normalized": 0.00199,
+    "mae_vs_raw_scaled": 0.00709
+   },
+   "saturated_fraction": 0.02
+  }
+ },
+ "table13_implied_wrong_token_error": {
+  "16": {
+   "mae_low": {
+    "e_wrong": 0.246,
+    "e_wrong_in_bins": 1.97
+   },
+   "mae_mid": {
+    "e_wrong": 0.266,
+    "e_wrong_in_bins": 2.13
+   },
+   "mae_high": {
+    "e_wrong": 0.286,
+    "e_wrong_in_bins": 2.29
+   }
+  },
+  "32": {
+   "mae_low": {
+    "e_wrong": 0.01,
+    "e_wrong_in_bins": 0.16
+   },
+   "mae_mid": {
+    "e_wrong": 0.055,
+    "e_wrong_in_bins": 0.89
+   },
+   "mae_high": {
+    "e_wrong": 0.101,
+    "e_wrong_in_bins": 1.61
+   }
+  },
+  "64": {
+   "mae_low": {
+    "e_wrong": 0.096,
+    "e_wrong_in_bins": 3.08
+   },
+   "mae_mid": {
+    "e_wrong": 0.108,
+    "e_wrong_in_bins": 3.46
+   },
+   "mae_high": {
+    "e_wrong": 0.12,
+    "e_wrong_in_bins": 3.85
+   }
+  }
+ },
+ "note": "바닥은 균등 분포에서 1/(2B). 표 13의 MAE는 BA = 16에서 바닥의 약 3배, 64에서 약 6배다. 틀린 토큰이 몇 구간 떨어져 있는지 역산한 값은 16 -> 약 2.0-2.3구간, 32 -> 최대 1.6구간(인접 구간 수준), 64 -> 약 3.1-3.9구간이다."
+}
