@@ -1,0 +1,1292 @@
+{
+ "V1_pdms_approx": {
+  "note": "평균 부분점수로 만든 근사. 장면별 곱의 평균은 보통 이 근사보다 크다(보고값 - 근사 > 0). GaussianFusion은 Comf가 없어 100으로 둠.",
+  "rows": [
+   {
+    "method": "UniAD",
+    "approx": 79.28,
+    "reported": 83.4,
+    "gap": 4.12
+   },
+   {
+    "method": "TransFuser",
+    "approx": 80.09,
+    "reported": 84.0,
+    "gap": 3.91
+   },
+   {
+    "method": "LTF",
+    "approx": 79.62,
+    "reported": 83.8,
+    "gap": 4.18
+   },
+   {
+    "method": "Hydra-MDP",
+    "approx": 83.87,
+    "reported": 86.5,
+    "gap": 2.63
+   },
+   {
+    "method": "DiffusionDrive",
+    "approx": 85.38,
+    "reported": 88.1,
+    "gap": 2.72
+   },
+   {
+    "method": "GoalFlow",
+    "approx": 88.51,
+    "reported": 90.3,
+    "gap": 1.79
+   },
+   {
+    "method": "SparseDriveV2",
+    "approx": 90.28,
+    "reported": 92.0,
+    "gap": 1.72
+   },
+   {
+    "method": "FlowR2A",
+    "approx": 91.22,
+    "reported": 92.8,
+    "gap": 1.58
+   },
+   {
+    "method": "DrivoR",
+    "approx": 91.26,
+    "reported": 93.1,
+    "gap": 1.84
+   },
+   {
+    "method": "ChainFlow-VLA",
+    "approx": 92.1,
+    "reported": 93.6,
+    "gap": 1.5
+   },
+   {
+    "method": "DriveSuprim",
+    "approx": 91.87,
+    "reported": 93.5,
+    "gap": 1.63
+   },
+   {
+    "method": "RAP-DINO",
+    "approx": 92.7,
+    "reported": 93.8,
+    "gap": 1.1
+   },
+   {
+    "method": "GaussianFusion",
+    "approx": 90.33,
+    "reported": 92.0,
+    "gap": 1.67
+   },
+   {
+    "method": "DiffusionDriveV2",
+    "approx": 89.12,
+    "reported": 91.2,
+    "gap": 2.08
+   },
+   {
+    "method": "WoTE",
+    "approx": 86.12,
+    "reported": 88.3,
+    "gap": 2.18
+   },
+   {
+    "method": "DriveVLA-W0",
+    "approx": 90.78,
+    "reported": 93.0,
+    "gap": 2.22
+   },
+   {
+    "method": "DriveDreamer-Policy",
+    "approx": 87.03,
+    "reported": 89.2,
+    "gap": 2.17
+   },
+   {
+    "method": "World4Drive",
+    "approx": 81.4,
+    "reported": 85.1,
+    "gap": 3.7
+   },
+   {
+    "method": "RFWorld",
+    "approx": 89.0,
+    "reported": 90.5,
+    "gap": 1.5
+   },
+   {
+    "method": "SeerDrive",
+    "approx": 89.3,
+    "reported": 90.7,
+    "gap": 1.4
+   },
+   {
+    "method": "OWMDrive",
+    "approx": 88.58,
+    "reported": 90.8,
+    "gap": 2.22
+   },
+   {
+    "method": "GeoWorldAD",
+    "approx": 89.42,
+    "reported": 91.0,
+    "gap": 1.58
+   },
+   {
+    "method": "DriveFuture",
+    "approx": 89.59,
+    "reported": 90.7,
+    "gap": 1.11
+   },
+   {
+    "method": "CoWorld-VLA",
+    "approx": 88.32,
+    "reported": 90.0,
+    "gap": 1.68
+   },
+   {
+    "method": "GaussPilot",
+    "approx": 91.81,
+    "reported": 93.9,
+    "gap": 2.09
+   }
+  ],
+  "others_gap_mean": 2.18,
+  "others_gap_sd": 0.92,
+  "others_gap_range": [
+   1.1,
+   4.18
+  ],
+  "gausspilot_gap": 2.09,
+  "gausspilot_gap_z": -0.09
+ },
+ "V2_table1_rank": {
+  "NC": {
+   "rank": 21,
+   "of": 25,
+   "gausspilot": 97.9,
+   "best_other": [
+    "DriveVLA-W0",
+    99.3
+   ]
+  },
+  "DAC": {
+   "rank": 3,
+   "of": 25,
+   "gausspilot": 98.8,
+   "best_other": [
+    "DriveFuture",
+    99.1
+   ]
+  },
+  "TTC": {
+   "rank": 21,
+   "of": 25,
+   "gausspilot": 94.4,
+   "best_other": [
+    "DriveVLA-W0",
+    97.0
+   ]
+  },
+  "Comf": {
+   "rank": 18,
+   "of": 24,
+   "gausspilot": 100,
+   "best_other": [
+    "UniAD",
+    100
+   ]
+  },
+  "EP": {
+   "rank": 1,
+   "of": 25,
+   "gausspilot": 93.4,
+   "best_other": [
+    "DriveSuprim",
+    91.3
+   ]
+  },
+  "PDMS": {
+   "rank": 1,
+   "of": 25,
+   "gausspilot": 93.9,
+   "best_other": [
+    "RAP-DINO",
+    93.8
+   ]
+  }
+ },
+ "V2_top_pdms_methods": {
+  "methods(PDMS>=92.0)": [
+   "SparseDriveV2",
+   "FlowR2A",
+   "DrivoR",
+   "ChainFlow-VLA",
+   "DriveSuprim",
+   "RAP-DINO",
+   "GaussianFusion",
+   "DriveVLA-W0"
+  ],
+  "NC_min_among_them": 98.5,
+  "TTC_min_among_them": 95.0,
+  "EP_max_among_them": 91.3,
+  "gausspilot": {
+   "NC": 97.9,
+   "TTC": 94.4,
+   "EP": 93.4,
+   "DAC": 98.8
+  }
+ },
+ "V2_vs_GaussianFusion": {
+  "NC": -0.8,
+  "DAC": 0.7,
+  "TTC": -1.3,
+  "EP": 5.2,
+  "PDMS": 1.9
+ },
+ "V2_vs_RAP-DINO": {
+  "NC": -1.2,
+  "DAC": -0.1,
+  "TTC": -2.3,
+  "Comf": 0,
+  "EP": 3.1,
+  "PDMS": 0.1
+ },
+ "V3_text_claims": {
+  "exceeds RAP-DINO by 0.1 (PDMS)": 0.1,
+  "exceeds GaussianFusion by 1.9 (PDMS)": 1.9,
+  "EPDMS exceeds GeoWorldAD by 0.9": 0.9
+ },
+ "V4_epdms_approx": {
+  "note": "EPDMS = NC*DAC*DDC*TLC * (5EP+5TTC+2LK+2HC+2EC)/16 를 평균 부분점수로 근사. 장면별 곱의 평균은 이보다 크다.",
+  "rows": [
+   {
+    "method": "LTF",
+    "approx": 82.49,
+    "reported": 83.6,
+    "gap": 1.11
+   },
+   {
+    "method": "DiffusionDrive",
+    "approx": 86.98,
+    "reported": 84.5,
+    "gap": -2.48
+   },
+   {
+    "method": "SparseDriveV2",
+    "approx": 89.02,
+    "reported": 90.1,
+    "gap": 1.08
+   },
+   {
+    "method": "FlowR2A",
+    "approx": 87.89,
+    "reported": 88.9,
+    "gap": 1.01
+   },
+   {
+    "method": "DiffusionDriveV2",
+    "approx": 87.6,
+    "reported": 87.5,
+    "gap": -0.1
+   },
+   {
+    "method": "WoTE",
+    "approx": 86.58,
+    "reported": 87.7,
+    "gap": 1.12
+   },
+   {
+    "method": "DriveDreamer-Policy",
+    "approx": 87.77,
+    "reported": 88.7,
+    "gap": 0.93
+   },
+   {
+    "method": "GeoWorldAD",
+    "approx": 89.78,
+    "reported": 90.4,
+    "gap": 0.62
+   },
+   {
+    "method": "DriveFuture",
+    "approx": 89.14,
+    "reported": 89.9,
+    "gap": 0.76
+   },
+   {
+    "method": "CoWorld-VLA",
+    "approx": 89.41,
+    "reported": 90.0,
+    "gap": 0.59
+   },
+   {
+    "method": "GaussPilot",
+    "approx": 90.41,
+    "reported": 91.3,
+    "gap": 0.89
+   }
+  ],
+  "others_gap_mean": 0.46,
+  "others_gap_sd": 1.1,
+  "gausspilot_gap": 0.89
+ },
+ "V4_table1_v2_rank": {
+  "NC": {
+   "rank": 9,
+   "of": 11,
+   "gausspilot": 98.1,
+   "best_other": [
+    "CoWorld-VLA",
+    99.1
+   ]
+  },
+  "DAC": {
+   "rank": 2,
+   "of": 11,
+   "gausspilot": 98.5,
+   "best_other": [
+    "DriveFuture",
+    99.1
+   ]
+  },
+  "DDC": {
+   "rank": 1,
+   "of": 11,
+   "gausspilot": 99.7,
+   "best_other": [
+    "SparseDriveV2",
+    99.6
+   ]
+  },
+  "TLC": {
+   "rank": 9,
+   "of": 11,
+   "gausspilot": 99.8,
+   "best_other": [
+    "DriveDreamer-Policy",
+    99.9
+   ]
+  },
+  "EP": {
+   "rank": 1,
+   "of": 11,
+   "gausspilot": 92.7,
+   "best_other": [
+    "FlowR2A",
+    91.5
+   ]
+  },
+  "TTC": {
+   "rank": 7,
+   "of": 11,
+   "gausspilot": 97.7,
+   "best_other": [
+    "GeoWorldAD",
+    98.6
+   ]
+  },
+  "LK": {
+   "rank": 4,
+   "of": 11,
+   "gausspilot": 97.3,
+   "best_other": [
+    "CoWorld-VLA",
+    97.7
+   ]
+  },
+  "HC": {
+   "rank": 1,
+   "of": 11,
+   "gausspilot": 98.4,
+   "best_other": [
+    "LTF",
+    98.3
+   ]
+  },
+  "EC": {
+   "rank": 7,
+   "of": 11,
+   "gausspilot": 80.6,
+   "best_other": [
+    "DiffusionDriveV2",
+    91.0
+   ]
+  },
+  "EPDMS": {
+   "rank": 1,
+   "of": 11,
+   "gausspilot": 91.3,
+   "best_other": [
+    "GeoWorldAD",
+    90.4
+   ]
+  }
+ },
+ "V5_appendixH": {
+  "navtest_scenes": 12146,
+  "NC_from_counts": 97.86,
+  "NC_reported": 97.9,
+  "DAC_from_counts": 98.79,
+  "DAC_reported": 98.8,
+  "road_user_split_sum": 255
+ },
+ "V5_pdms_bounds": {
+  "mean_W_pct": 94.92,
+  "mean_deficit_of_multiplier_pct(겹침 없음 가정)": 3.36,
+  "PDMS_upper_bound_pct(=mean W)": 94.92,
+  "PDMS_lower_bound_pct(W-deficit)": 91.56,
+  "implied_mean_W_in_multiplier_deficit_scenes": 0.303,
+  "note": "W 평균은 표 1의 TTC, Comf, EP 평균에서 선형으로 나온다. PDMS = E[mW] = E[W] - E[(1-m)W] 이므로 93.9는 두 한계 사이에 있어야 한다."
+ },
+ "V6_eval_noise_bounds": {
+  "per_scene_SD_upper_bound": 0.239,
+  "SE_full_navtest_pp(상한)": 0.217,
+  "SE_of_difference_between_two_independent_models_pp(상한)": 0.307,
+  "SE_300_scenes_pp(상한)": 1.38,
+  "sample300_PDMS_94.7_vs_full_93.9": {
+   "diff": 0.8,
+   "z_upper_bound_SE": 0.58
+  },
+  "note": "평균 0.939인 [0,1] 값의 SD는 최대 sqrt(m(1-m)). 실제 장면 SD는 더 작아 SE도 더 작다. 학습 시드 변동은 포함하지 않는다."
+ },
+ "V6_table3": {
+  "w/o Gaussian futures": {
+   "PDMS": 92.3,
+   "delta_reported": -1.6,
+   "delta_recomputed": -1.6,
+   "delta_over_noise_bound": 5.2
+  },
+  "w/o prediction-guided training": {
+   "PDMS": 87.0,
+   "delta_reported": -6.9,
+   "delta_recomputed": -6.9,
+   "delta_over_noise_bound": 22.5
+  },
+  "Imitation Planner": {
+   "PDMS": 91.1,
+   "delta_reported": -2.8,
+   "delta_recomputed": -2.8,
+   "delta_over_noise_bound": 9.1
+  },
+  "GaussianFusion Proposal": {
+   "PDMS": 91.0,
+   "delta_reported": -2.9,
+   "delta_recomputed": -2.9,
+   "delta_over_noise_bound": 9.4
+  },
+  "LSP-Optimized Planner": {
+   "PDMS": 90.9,
+   "delta_reported": -3.0,
+   "delta_recomputed": -3.0,
+   "delta_over_noise_bound": 9.8
+  }
+ },
+ "V7_tableS2_z": {
+  "forecast shift 1 m": {
+   "dPDMS": 0.7,
+   "SE": 0.6,
+   "z": 1.17,
+   "p_two_sided_normal": 0.243
+  },
+  "forecast shift 2 m": {
+   "dPDMS": -0.3,
+   "SE": 0.8,
+   "z": -0.37,
+   "p_two_sided_normal": 0.708
+  },
+  "forecast shift 4 m": {
+   "dPDMS": -1.9,
+   "SE": 0.9,
+   "z": -2.11,
+   "p_two_sided_normal": 0.0348
+  },
+  "forecast noise x1": {
+   "dPDMS": -0.5,
+   "SE": 0.6,
+   "z": -0.83,
+   "p_two_sided_normal": 0.405
+  },
+  "forecast noise x2": {
+   "dPDMS": -1.4,
+   "SE": 0.8,
+   "z": -1.75,
+   "p_two_sided_normal": 0.0801
+  },
+  "forecast features->mean": {
+   "dPDMS": -8.8,
+   "SE": 1.7,
+   "z": -5.18,
+   "p_two_sided_normal": 2.26e-07
+  },
+  "current shift 2 m": {
+   "dPDMS": -0.1,
+   "SE": 0.1,
+   "z": -1.0,
+   "p_two_sided_normal": 0.317
+  },
+  "current features->mean": {
+   "dPDMS": -2.0,
+   "SE": 0.8,
+   "z": -2.5,
+   "p_two_sided_normal": 0.0124
+  },
+  "preceding shift 2 m": {
+   "dPDMS": -0.1,
+   "SE": 0.2,
+   "z": -0.5,
+   "p_two_sided_normal": 0.617
+  },
+  "preceding features->mean": {
+   "dPDMS": -1.2,
+   "SE": 0.7,
+   "z": -1.71,
+   "p_two_sided_normal": 0.0865
+  }
+ },
+ "V7_tableS2_implied_scene_SD_of_dPDMS": {
+  "forecast shift 1 m": 10.4,
+  "forecast shift 2 m": 13.9,
+  "forecast shift 4 m": 15.6,
+  "forecast noise x1": 10.4,
+  "forecast noise x2": 13.9,
+  "forecast features->mean": 29.4,
+  "current shift 2 m": 1.7,
+  "current features->mean": 13.9,
+  "preceding shift 2 m": 3.5,
+  "preceding features->mean": 12.1
+ },
+ "V8_table2_welch_n3": {
+  "DS": {
+   "gausspilot": [
+    71.92,
+    1.18
+   ],
+   "best_baseline": [
+    "SparseDriveV2",
+    65.26,
+    1.72
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 6.66,
+   "welch_t": 5.53,
+   "welch_p": 0.00741,
+   "top3_baselines": [
+    [
+     "SparseDriveV2",
+     65.26,
+     1.72
+    ],
+    [
+     "DrivoR",
+     64.74,
+     1.6
+    ],
+    [
+     "GTRS-Dense-V2-99",
+     64.27,
+     0.76
+    ]
+   ],
+   "p_vs_top3": [
+    0.00741,
+    0.00438,
+    0.00145
+   ]
+  },
+  "SR": {
+   "gausspilot": [
+    57.71,
+    1.79
+   ],
+   "best_baseline": [
+    "DrivoR",
+    50.71,
+    0.71
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 7.0,
+   "welch_t": 6.3,
+   "welch_p": 0.012,
+   "top3_baselines": [
+    [
+     "DrivoR",
+     50.71,
+     0.71
+    ],
+    [
+     "GTRS-Dense-V2-99",
+     49.52,
+     1.15
+    ],
+    [
+     "SparseDriveV2",
+     48.81,
+     3.04
+    ]
+   ],
+   "p_vs_top3": [
+    0.012,
+    0.00455,
+    0.0189
+   ]
+  },
+  "DE": {
+   "gausspilot": [
+    203.9,
+    5.25
+   ],
+   "best_baseline": [
+    "MTDrive-mtGRPO",
+    277.62,
+    3.17
+   ],
+   "gausspilot_is_highest": false,
+   "diff": -73.72,
+   "welch_t": -20.82,
+   "welch_p": 0.000132,
+   "top3_baselines": [
+    [
+     "MTDrive-mtGRPO",
+     277.62,
+     3.17
+    ],
+    [
+     "RAP",
+     220.78,
+     3.77
+    ],
+    [
+     "DrivoR",
+     188.02,
+     1.07
+    ]
+   ],
+   "p_vs_top3": [
+    0.000132,
+    0.0133,
+    0.0303
+   ]
+  },
+  "Comf": {
+   "gausspilot": [
+    93.53,
+    1.15
+   ],
+   "best_baseline": [
+    "LTF",
+    97.81,
+    0.15
+   ],
+   "gausspilot_is_highest": false,
+   "diff": -4.28,
+   "welch_t": -6.39,
+   "welch_p": 0.0217,
+   "top3_baselines": [
+    [
+     "LTF",
+     97.81,
+     0.15
+    ],
+    [
+     "DiffusionDrive",
+     97.68,
+     0.56
+    ],
+    [
+     "ReCogDrive-2B-IL",
+     97.58,
+     0.11
+    ]
+   ],
+   "p_vs_top3": [
+    0.0217,
+    0.0122,
+    0.025
+   ]
+  },
+  "TC": {
+   "gausspilot": [
+    59.19,
+    3.17
+   ],
+   "best_baseline": [
+    "DrivoR",
+    58.67,
+    2.52
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 0.52,
+   "welch_t": 0.22,
+   "welch_p": 0.835,
+   "top3_baselines": [
+    [
+     "DrivoR",
+     58.67,
+     2.52
+    ],
+    [
+     "SparseDriveV2",
+     54.0,
+     0
+    ],
+    [
+     "GTRS-Dense-V2-99",
+     52.0,
+     1.73
+    ]
+   ],
+   "p_vs_top3": [
+    0.835,
+    0.105,
+    0.0391
+   ]
+  },
+  "VRUC": {
+   "gausspilot": [
+    50.83,
+    2.89
+   ],
+   "best_baseline": [
+    "SparseDriveV2",
+    43.33,
+    8.04
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 7.5,
+   "welch_t": 1.52,
+   "welch_p": 0.243,
+   "top3_baselines": [
+    [
+     "SparseDriveV2",
+     43.33,
+     8.04
+    ],
+    [
+     "GTRS-Dense-V2-99",
+     40.0,
+     2.5
+    ],
+    [
+     "DrivoR",
+     31.67,
+     5.77
+    ]
+   ],
+   "p_vs_top3": [
+    0.243,
+    0.00842,
+    0.0149
+   ]
+  },
+  "TV": {
+   "gausspilot": [
+    60.0,
+    2.73
+   ],
+   "best_baseline": [
+    "GTRS-Dense-V2-99",
+    54.24,
+    0.52
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 5.76,
+   "welch_t": 3.59,
+   "welch_p": 0.0627,
+   "top3_baselines": [
+    [
+     "GTRS-Dense-V2-99",
+     54.24,
+     0.52
+    ],
+    [
+     "DrivoR",
+     52.42,
+     2.62
+    ],
+    [
+     "SparseDriveV2",
+     48.18,
+     4.17
+    ]
+   ],
+   "p_vs_top3": [
+    0.0627,
+    0.0257,
+    0.0199
+   ]
+  },
+  "TI": {
+   "gausspilot": [
+    53.33,
+    6.67
+   ],
+   "best_baseline": [
+    "MTDrive-mtGRPO",
+    52.22,
+    3.85
+   ],
+   "gausspilot_is_highest": true,
+   "diff": 1.11,
+   "welch_t": 0.25,
+   "welch_p": 0.818,
+   "top3_baselines": [
+    [
+     "MTDrive-mtGRPO",
+     52.22,
+     3.85
+    ],
+    [
+     "MTDrive-SFT",
+     44.44,
+     1.92
+    ],
+    [
+     "DrivoR",
+     43.33,
+     0
+    ]
+   ],
+   "p_vs_top3": [
+    0.818,
+    0.139,
+    0.122
+   ]
+  }
+ },
+ "V8_holm_on_highest_columns": {
+  "DS": 0.0445,
+  "SR": 0.06,
+  "TV": 0.2508,
+  "VRUC": 0.729,
+  "TI": 1.0,
+  "TC": 1.0
+ },
+ "V9_ability_n_candidates_from_baseline_means": {
+  "TC": [
+   100
+  ],
+  "VRUC": [
+   40,
+   80,
+   120
+  ],
+  "TV": [
+   110
+  ],
+  "TI": [
+   30,
+   60,
+   90,
+   120
+  ]
+ },
+ "V9_n_sum": {
+  "assumed_n": {
+   "TC": 100,
+   "VRUC": 40,
+   "TV": 110,
+   "TI": 30
+  },
+  "sum": 280,
+  "benchmark_total_scenarios": 280
+ },
+ "V9_table2_ability_integer_feasibility": {
+  "TC": {
+   "n_per_seed": 100,
+   "baseline_rows_not_feasible": [],
+   "gausspilot_feasible": false
+  },
+  "VRUC": {
+   "n_per_seed": 40,
+   "baseline_rows_not_feasible": [],
+   "gausspilot_feasible": true
+  },
+  "TV": {
+   "n_per_seed": 110,
+   "baseline_rows_not_feasible": [],
+   "gausspilot_feasible": true
+  },
+  "TI": {
+   "n_per_seed": 30,
+   "baseline_rows_not_feasible": [],
+   "gausspilot_feasible": true
+  }
+ },
+ "V9_GaussPilot_TC_with_one_seed_denominator_99_or_98": false,
+ "V9_SR_280_scenarios_means": {
+  "rows_not_of_form_k_over_840": [
+   [
+    "GaussPilot",
+    57.71,
+    485,
+    57.74
+   ]
+  ],
+  "rows_total": 13
+ },
+ "V9_GaussPilot_SR_with_one_seed_denominator_278_to_279": false,
+ "V10_fig3_values_from_project_page": {
+  "localization": {
+   "Full": [
+    95.75,
+    95.72,
+    95.68,
+    95.46
+   ],
+   "FutBEV+Hist": [
+    93.25,
+    93.23,
+    93.21,
+    92.68
+   ],
+   "OnlyFutGauss": [
+    95.03,
+    95.02,
+    94.96,
+    94.31
+   ],
+   "OnlyFutBEV": [
+    92.65,
+    92.52,
+    91.87,
+    90.59
+   ]
+  },
+  "representation": {
+   "Full": [
+    95.75,
+    95.75,
+    95.75,
+    95.73
+   ],
+   "FutBEV+Hist": [
+    93.25,
+    93.2,
+    93.19,
+    92.98
+   ],
+   "OnlyFutGauss": [
+    95.03,
+    95.0,
+    94.97,
+    94.87
+   ],
+   "OnlyFutBEV": [
+    92.65,
+    92.6,
+    92.61,
+    92.61
+   ]
+  },
+  "missed": {
+   "Full": [
+    95.75,
+    95.56,
+    95.37,
+    95.24
+   ],
+   "FutBEV+Hist": [
+    93.25,
+    92.88,
+    92.47,
+    92.13
+   ],
+   "OnlyFutGauss": [
+    95.03,
+    94.74,
+    94.43,
+    93.92
+   ],
+   "OnlyFutBEV": [
+    92.65,
+    91.11,
+    89.51,
+    87.78
+   ]
+  },
+  "phantom": {
+   "Full": [
+    95.75,
+    95.35,
+    95.05,
+    94.82
+   ],
+   "FutBEV+Hist": [
+    93.25,
+    91.84,
+    90.0,
+    88.32
+   ],
+   "OnlyFutGauss": [
+    95.03,
+    93.49,
+    91.7,
+    89.6
+   ],
+   "OnlyFutBEV": [
+    92.65,
+    91.1,
+    89.75,
+    88.68
+   ]
+  }
+ },
+ "V10_fig3_drop_clean_to_max": {
+  "localization": {
+   "Full": 0.29,
+   "FutBEV+Hist": 0.57,
+   "OnlyFutGauss": 0.72,
+   "OnlyFutBEV": 2.06
+  },
+  "representation": {
+   "Full": 0.02,
+   "FutBEV+Hist": 0.27,
+   "OnlyFutGauss": 0.16,
+   "OnlyFutBEV": 0.04
+  },
+  "missed": {
+   "Full": 0.51,
+   "FutBEV+Hist": 1.12,
+   "OnlyFutGauss": 1.11,
+   "OnlyFutBEV": 4.87
+  },
+  "phantom": {
+   "Full": 0.93,
+   "FutBEV+Hist": 4.93,
+   "OnlyFutGauss": 5.43,
+   "OnlyFutBEV": 3.97
+  }
+ },
+ "V10_fig1_vs_fig3": {
+  "localization": {
+   "fig1_full_loss": 0.29,
+   "fig3_full_loss": 0.29,
+   "fig1_baseline_loss": 2.06,
+   "fig3_OnlyFutBEV_loss": 2.06,
+   "fig3_FutBEV+Hist_loss": 0.57
+  },
+  "representation": {
+   "fig1_full_loss": 0.02,
+   "fig3_full_loss": 0.02,
+   "fig1_baseline_loss": 0.04,
+   "fig3_OnlyFutBEV_loss": 0.04,
+   "fig3_FutBEV+Hist_loss": 0.27
+  },
+  "missed": {
+   "fig1_full_loss": 0.51,
+   "fig3_full_loss": 0.51,
+   "fig1_baseline_loss": 4.87,
+   "fig3_OnlyFutBEV_loss": 4.87,
+   "fig3_FutBEV+Hist_loss": 1.12
+  },
+  "phantom": {
+   "fig1_full_loss": 0.94,
+   "fig3_full_loss": 0.93,
+   "fig1_baseline_loss": 3.96,
+   "fig3_OnlyFutBEV_loss": 3.97,
+   "fig3_FutBEV+Hist_loss": 4.93
+  }
+ },
+ "V10_digitizer_vs_project_page_max_abs_diff_fig3": 0.01,
+ "V10_full_highest_at_all_16_points": true,
+ "V10_clean_gaps": {
+  "Full - OnlyFutGauss (history effect, oracle future)": 0.72,
+  "OnlyFutGauss - OnlyFutBEV (Gaussian vs decoded BEV, clean)": 2.38,
+  "Full(oracle future) - Table1 real forecast": 1.85
+ },
+ "V11_fig4": {
+  "token_panel_shifted_by_end_labels": {
+   "OnlyFutBEV": [
+    95.7,
+    93.21,
+    89.51,
+    84.79
+   ],
+   "FutBEV+Hist": [
+    96.98,
+    95.05,
+    91.27,
+    86.01
+   ],
+   "OnlyFutGauss": [
+    97.16,
+    94.97,
+    92.36,
+    87.0
+   ],
+   "Full(GaussFut+Hist)": [
+    97.61,
+    95.61,
+    93.85,
+    88.85
+   ]
+  },
+  "offset": -0.06,
+  "critic_panel_shifted_by_end_labels": {
+   "OnlyFutBEV": [
+    94.72,
+    90.26,
+    89.17,
+    86.42
+   ],
+   "FutBEV+Hist": [
+    95.34,
+    92.46,
+    90.37,
+    88.83
+   ],
+   "OnlyFutGauss": [
+    94.38,
+    91.59,
+    91.07,
+    90.06
+   ],
+   "Full(GaussFut+Hist)": [
+    95.85,
+    93.1,
+    92.21,
+    90.85
+   ]
+  },
+  "offset_critic": -0.06,
+  "token_panel_quartile_mean_Full": 93.98,
+  "table1_PDMS": 93.9,
+  "token_panel_best_to_poor_drop": {
+   "OnlyFutBEV": 10.91,
+   "FutBEV+Hist": 10.97,
+   "OnlyFutGauss": 10.16,
+   "Full(GaussFut+Hist)": 8.76
+  },
+  "critic_panel_best_to_poor_drop": {
+   "OnlyFutBEV": 8.3,
+   "FutBEV+Hist": 6.51,
+   "OnlyFutGauss": 4.32,
+   "Full(GaussFut+Hist)": 5.0
+  },
+  "text_claims": {
+   "poor group token: Full - strongest alternative": 1.85,
+   "poor group IoU: Full - strongest alternative": 0.79
+  },
+  "note": "그림 4의 y 눈금 숫자 위치 보정 오차(0.06)를 끝 라벨 값으로 맞췄다. 라벨 대응은 끝 라벨 순서(위에서 아래)와 계열 선 높이 순서의 일치로 정함."
+ },
+ "V12_tableS3": {
+  "boxes_total_at_2s": 1589,
+  "boxes_total_at_4s": 1315,
+  "text_says": [
+   1589,
+   1315
+  ],
+  "recomputed_coverages": {
+   "teacher@2s_all4groups": 85.4,
+   "copy@2s_all4groups": 71.9,
+   "GSF@2s_all4groups": 68.7,
+   "GSF@2s_ahead_moving+stationary": 82.7,
+   "teacher@2s_behind": 75.0,
+   "GSF@2s_behind": 55.3,
+   "teacher@4s_all4groups": 79.7,
+   "copy@4s_all4groups": 72.9,
+   "GSF@4s_all4groups": 55.2,
+   "GSF@4s_ahead_moving+stationary": 71.8,
+   "teacher@4s_behind": 68.9,
+   "GSF@4s_behind": 45.3
+  },
+  "text_says_coverage": {
+   "GSF all four groups @+2s/+4s": [
+    69,
+    55
+   ],
+   "ahead GSF @+2s/+4s": [
+    83,
+    72
+   ],
+   "behind teacher @+4s": 69,
+   "behind GSF @+4s": 45
+  },
+  "note": "표 S3는 +2 s와 +4 s만 준다. 본문의 +1 s, +3 s 값은 이 표로 검산할 수 없다."
+ },
+ "V13_eqS7": {
+  "P_veh(0.65)": 0.382,
+  "P_veh(0.85)": 0.654,
+  "text_says": {
+   "threshold 0.65 -> Pveh": 0.38,
+   "0.85 -> 65%": 0.65
+  },
+  "forward_check_score_from_P(0.382)": 0.65
+ },
+ "V14_attention_arithmetic": {
+  "current 0.23 over uniform 1/12": 2.76,
+  "text_says": 2.7,
+  "shares sum (forecast .59 + current .23 + preceding .18)": 1.0,
+  "forecast per-frame share range x8 contains 0.59": [
+   0.56,
+   0.72
+  ],
+  "N_Z=(Np+1+Nf)*N+1": 12289,
+  "text_says_N_Z": 12289,
+  "Np*dt": 1.5,
+  "Nf*dt": 4.0
+ },
+ "V15_boundS5_exp_factor": {
+  "shift0.5m": {
+   "zeta_e_median_slope": 0.07,
+   "factor_exp(2 zeta_e)_median": 1.16,
+   "zeta_e_max_slope": 1.45,
+   "factor_exp(2 zeta_e)_max": 18.2
+  },
+  "shift1m": {
+   "zeta_e_median_slope": 0.15,
+   "factor_exp(2 zeta_e)_median": 1.35,
+   "zeta_e_max_slope": 2.9,
+   "factor_exp(2 zeta_e)_max": 330.0
+  },
+  "shift2m": {
+   "zeta_e_median_slope": 0.3,
+   "factor_exp(2 zeta_e)_median": 1.82,
+   "zeta_e_max_slope": 5.8,
+   "factor_exp(2 zeta_e)_max": 109000.0
+  },
+  "shift4m": {
+   "zeta_e_median_slope": 0.6,
+   "factor_exp(2 zeta_e)_median": 3.32,
+   "zeta_e_max_slope": 11.6,
+   "factor_exp(2 zeta_e)_max": 11900000000.0
+  }
+ },
+ "V16_table2_project_vs_paper": {
+  "paper_rows": 14,
+  "project_rows": 14,
+  "all_project_rows_in_paper": true,
+  "paper_rows_not_on_project_page": []
+ },
+ "V16_table1_rows_paper_lines": 38,
+ "V16_ablation_on_project_page": {
+  "92.3 −1.6": true,
+  "87.0 −6.9": true,
+  "91.1 −2.8": true,
+  "91.0 −2.9": true,
+  "90.9 −3.0": true
+ },
+ "V16_table1_v1_rows_found_on_project_page": {
+  "found": 24,
+  "of": 24,
+  "missing": []
+ },
+ "V16_project_abstract_wording": {
+  "project_page_says_state-of-the-art": true,
+  "arxiv_abstract_says": "top-ranking"
+ },
+ "V17_cost_arithmetic": {
+  "simulator_scores_per_round_v1": 1592208,
+  "simulator_scores_20_rounds_v1": 31844160,
+  "simulator_scores_10_rounds_v2": 15922080,
+  "navtest_forward_TFLOPs_total(12146 x 11.06)": 134335,
+  "hours_at_assumed_sustained_2_TFLOPs": 18.7,
+  "assumption": "가정: 지속 2 TFLOP/s(이 맥에서 측정한 값이 아님). 변형 가능 어텐션 연산은 제외된 하한.",
+  "params_fp16_GB": 1.1,
+  "params_fp32_GB": 2.21,
+  "adam_fp32_params_grads_states_GB": 8.8
+ }
+}
