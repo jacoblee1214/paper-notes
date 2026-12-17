@@ -1,0 +1,110 @@
+{
+  "T1_restoring_torque_normalized": {
+    "0": 1.0,
+    "5": 0.8457,
+    "12": 0.6192,
+    "15": 0.5191,
+    "20": 0.3493,
+    "25": 0.1767,
+    "28": 0.0725,
+    "30": 0.0029,
+    "30.08": 0.0001,
+    "32": -0.0668,
+    "35": -0.171
+  },
+  "T1_tip_angle_deg": 30.082,
+  "T1_tip_angle_if_axis_along_width_deg": 23.114,
+  "T1_note": "기울임 각 12도에서 복원 토크는 최대의 약 62%, 25도에서 17%, 약 30.1도에서 0이다. 논문의 기울임 보상 창(12-30도)과 외부결과만 보상 경로가 유지한 25-31도는 모두 이 한계 근처다. 종료 기준 35도는 한계 너머다.",
+  "T2_ideal_advance": [
+    {
+      "theta_deg": 12,
+      "delta_deg": 9,
+      "horizontal_separation_m": 0.4646,
+      "advance_numeric_m": 0.0727,
+      "advance_closed_form_m": 0.0727
+    },
+    {
+      "theta_deg": 12,
+      "delta_deg": 18,
+      "horizontal_separation_m": 0.4646,
+      "advance_numeric_m": 0.1436,
+      "advance_closed_form_m": 0.1436
+    },
+    {
+      "theta_deg": 12,
+      "delta_deg": 32.6,
+      "horizontal_separation_m": 0.4646,
+      "advance_numeric_m": 0.2503,
+      "advance_closed_form_m": 0.2503
+    },
+    {
+      "theta_deg": 20,
+      "delta_deg": 9,
+      "horizontal_separation_m": 0.4464,
+      "advance_numeric_m": 0.0698,
+      "advance_closed_form_m": 0.0698
+    },
+    {
+      "theta_deg": 20,
+      "delta_deg": 18,
+      "horizontal_separation_m": 0.4464,
+      "advance_numeric_m": 0.1379,
+      "advance_closed_form_m": 0.1379
+    },
+    {
+      "theta_deg": 20,
+      "delta_deg": 32.6,
+      "horizontal_separation_m": 0.4464,
+      "advance_numeric_m": 0.2405,
+      "advance_closed_form_m": 0.2405
+    },
+    {
+      "theta_deg": 28,
+      "delta_deg": 9,
+      "horizontal_separation_m": 0.4194,
+      "advance_numeric_m": 0.0656,
+      "advance_closed_form_m": 0.0656
+    },
+    {
+      "theta_deg": 28,
+      "delta_deg": 18,
+      "horizontal_separation_m": 0.4194,
+      "advance_numeric_m": 0.1296,
+      "advance_closed_form_m": 0.1296
+    },
+    {
+      "theta_deg": 28,
+      "delta_deg": 32.6,
+      "horizontal_separation_m": 0.4194,
+      "advance_numeric_m": 0.226,
+      "advance_closed_form_m": 0.226
+    }
+  ],
+  "T2_needed_rotation_and_ratios": {
+    "12": {
+      "delta_for_0.10m_deg": 12.43,
+      "delta_for_0.05m_deg": 6.18,
+      "ideal_advance_with_A18_m": 0.1436,
+      "ratio_quarter_wavelength_0.05_over_ideal_A18": 0.348,
+      "ideal_advance_with_p2p_32.6_m": 0.2503,
+      "ratio_0.10_over_ideal_p2p_32.6": 0.399
+    },
+    "20": {
+      "delta_for_0.10m_deg": 12.95,
+      "delta_for_0.05m_deg": 6.43,
+      "ideal_advance_with_A18_m": 0.1379,
+      "ratio_quarter_wavelength_0.05_over_ideal_A18": 0.363,
+      "ideal_advance_with_p2p_32.6_m": 0.2405,
+      "ratio_0.10_over_ideal_p2p_32.6": 0.416
+    },
+    "28": {
+      "delta_for_0.10m_deg": 13.79,
+      "delta_for_0.05m_deg": 6.85,
+      "ideal_advance_with_A18_m": 0.1296,
+      "ratio_quarter_wavelength_0.05_over_ideal_A18": 0.386,
+      "ideal_advance_with_p2p_32.6_m": 0.226,
+      "ratio_0.10_over_ideal_p2p_32.6": 0.443
+    }
+  },
+  "T2_note": "지지 모서리를 고정한 이상 회전으로 yaw 진폭 18도를 모두 전진으로 바꾸면 사분의 일 파장(0.05 m)당 0.13-0.14 m가 나온다. 논문의 기준 간격은 그 35-39% 수준이다(피크-피크 32.6도를 쓰면 한 스윙 0.10 m는 40-44%). 이 차이는 모서리 미끄러짐, 회전 중심이 모서리가 아닌 점, 지지 전환 구간의 회전 등으로 설명될 수 있고 모형의 가정에 민감해서 논문과의 불일치로 읽으면 안 된다. '정지한 모서리에서의 순수 회전'이라는 서술(최저 모서리 지표 0.059)이 전진량을 얼마나 설명하는지 보는 크기 점검이다."
+}
