@@ -1,0 +1,70 @@
+{
+ "seed": 0,
+ "threads": 4,
+ "torch": "2.15.0",
+ "python": "3.12.7",
+ "machine": "arm64",
+ "device": "cpu",
+ "warmup": 3,
+ "repeat": 20,
+ "mujoco_in_venv": "4.0.0",
+ "T1_groupnorm": {
+  "groupnorm_8_127": "ValueError: num_channels (127) must be divisible by num_groups (8)",
+  "unet_64_127_256_groups8": "ValueError: num_channels (127) must be divisible by num_groups (8)",
+  "unet_64_127_256_groups1_params": 4758981,
+  "unet_64_127_256_groups1_output_shape": [
+   2,
+   16,
+   16
+  ],
+  "unet_64_128_256_groups8_params": 4773328,
+  "unet_64_128_256_groups8_output_shape": [
+   2,
+   16,
+   16
+  ],
+  "divisors_of_127": [
+   1,
+   127
+  ],
+  "divisors_of_64_128_256_common": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32
+  ]
+ },
+ "T2_cpu_timing": {
+  "params_obs_encoder": 82944,
+  "params_unet": 4773328,
+  "final_loss": 0.9964,
+  "train_step_s_median": 0.5691,
+  "train_step_s_min_max": [
+   0.5678,
+   0.5975
+  ],
+  "ddim10_inference_ms_median": 18.61,
+  "chunk_budget_ms_if_100Hz_and_Texec8": 80.0,
+  "training_estimate": {
+   "FG Teleoperation": {
+    "samples": 26240,
+    "steps": 61800,
+    "hours": 9.77
+   },
+   "Contact Teleoperation": {
+    "samples": 33470,
+    "steps": 78600,
+    "hours": 12.43
+   },
+   "Teleoperation": {
+    "samples": 33350,
+    "steps": 78600,
+    "hours": 12.43
+   }
+  },
+  "assumptions": "배치 256, 확산 단계 임베딩 256, 관측 인코더 은닉 256(논문에 없음). 시연 길이는 표 I 평균 성공 시간 × 100 Hz. 한 단계 시간은 측정값이고 전체 학습 시간은 그 값으로 낸 추정(데이터가 없어 실제 학습은 하지 않음)"
+ },
+ "note": "직접 짠 모듈(공식 코드 아님). Diffusion Policy 공개 구현의 기본값은 GroupNorm 8그룹"
+}

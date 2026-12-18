@@ -1,0 +1,844 @@
+{
+ "paper": "arXiv:2612.10136 v1 (2026-12-07)",
+ "assumptions": {
+  "pm": "표의 ±는 표준편차로 읽고, 표준오차로 읽은 경우도 따로 계산",
+  "n_success": "표 I 성공 시간은 성공 10회, 표 II 100% 행의 과제 시간은 성공 5회의 평균",
+  "n_40demo": "시연 40개 조건은 시행 5회, 모두 성공으로 가정(본문에 없음)",
+  "bmp384": "BMP384 측정 범위 300–1250 hPa(제조사 사양, 논문에 없음), 대기압 101,325 Pa"
+ },
+ "V1_table1": {
+  "rows": {
+   "teleop": {
+    "name": "Teleoperation",
+    "success_try": "10/21",
+    "rate_pct": 47.6,
+    "wilson95_pct": [
+     28.3,
+     67.6
+    ],
+    "time": 33.35,
+    "pm": 16.54,
+    "vel_x_time_deg": 427.9,
+    "deg300_over_time": 8.996
+   },
+   "contact": {
+    "name": "Contact Teleoperation",
+    "success_try": "10/12",
+    "rate_pct": 83.3,
+    "wilson95_pct": [
+     55.2,
+     95.3
+    ],
+    "time": 33.47,
+    "pm": 5.81,
+    "vel_x_time_deg": 349.1,
+    "deg300_over_time": 8.963
+   },
+   "fg": {
+    "name": "FG Teleoperation",
+    "success_try": "10/13",
+    "rate_pct": 76.9,
+    "wilson95_pct": [
+     49.7,
+     91.8
+    ],
+    "time": 26.24,
+    "pm": 5.85,
+    "vel_x_time_deg": 395.4,
+    "deg300_over_time": 11.433
+   }
+  },
+  "pairs": {
+   "teleop_vs_contact": {
+    "fisher_success_per_try": 0.0672,
+    "welch_time_pm_as_sd_n10": {
+     "t": -0.022,
+     "df": 11.19,
+     "p": 0.9831
+    },
+    "welch_time_pm_as_se_n10": {
+     "t": -0.007,
+     "df": 11.19,
+     "p": 0.9947
+    }
+   },
+   "teleop_vs_fg": {
+    "fisher_success_per_try": 0.1529,
+    "welch_time_pm_as_sd_n10": {
+     "t": 1.282,
+     "df": 11.22,
+     "p": 0.2259
+    },
+    "welch_time_pm_as_se_n10": {
+     "t": 0.405,
+     "df": 11.22,
+     "p": 0.6929
+    }
+   },
+   "contact_vs_fg": {
+    "fisher_success_per_try": 1.0,
+    "welch_time_pm_as_sd_n10": {
+     "t": 2.773,
+     "df": 18.0,
+     "p": 0.0125
+    },
+    "welch_time_pm_as_se_n10": {
+     "t": 0.877,
+     "df": 18.0,
+     "p": 0.3921
+    }
+   }
+  },
+  "fg_vs_contact_time_reduction_pct": 21.6,
+  "note": "성공 시간은 성공한 10회의 평균으로 읽음(표 머리 'Avg. Success Time'). ±의 종류(표준편차/표준오차)는 본문에 없어 둘 다 계산"
+ },
+ "V2_table2_success": {
+  "rows": {
+   "teleop_off": {
+    "name": "Teleop. (AFC off)",
+    "k": 0,
+    "n": 5,
+    "wilson95_pct": [
+     0.0,
+     43.4
+    ]
+   },
+   "teleop_on": {
+    "name": "Teleop. (AFC on)",
+    "k": 0,
+    "n": 5,
+    "wilson95_pct": [
+     0.0,
+     43.4
+    ]
+   },
+   "contact_off": {
+    "name": "Contact Teleop. (AFC off)",
+    "k": 1,
+    "n": 5,
+    "wilson95_pct": [
+     3.6,
+     62.4
+    ]
+   },
+   "contact_on": {
+    "name": "Contact Teleop. (AFC on)",
+    "k": 5,
+    "n": 5,
+    "wilson95_pct": [
+     56.6,
+     100.0
+    ]
+   },
+   "fg_off": {
+    "name": "FG Teleop. (AFC off)",
+    "k": 5,
+    "n": 5,
+    "wilson95_pct": [
+     56.6,
+     100.0
+    ]
+   },
+   "dexfit": {
+    "name": "DexFIT (Ours)",
+    "k": 5,
+    "n": 5,
+    "wilson95_pct": [
+     56.6,
+     100.0
+    ]
+   }
+  },
+  "fisher_pairs": {
+   "teleop_off_vs_teleop_on": 1.0,
+   "teleop_off_vs_contact_off": 1.0,
+   "teleop_off_vs_contact_on": 0.0079,
+   "teleop_off_vs_fg_off": 0.0079,
+   "teleop_off_vs_dexfit": 0.0079,
+   "teleop_on_vs_contact_off": 1.0,
+   "teleop_on_vs_contact_on": 0.0079,
+   "teleop_on_vs_fg_off": 0.0079,
+   "teleop_on_vs_dexfit": 0.0079,
+   "contact_off_vs_contact_on": 0.0476,
+   "contact_off_vs_fg_off": 0.0476,
+   "contact_off_vs_dexfit": 0.0476,
+   "contact_on_vs_fg_off": 1.0,
+   "contact_on_vs_dexfit": 1.0,
+   "fg_off_vs_dexfit": 1.0
+  },
+  "narrative_family_holm": [
+   {
+    "pair": "contact_on vs contact_off",
+    "what": "AFC 효과(접촉 데이터)",
+    "fisher_p": 0.0476,
+    "holm_p": 0.1905
+   },
+   {
+    "pair": "fg_off vs contact_off",
+    "what": "FG 효과(AFC 끔)",
+    "fisher_p": 0.0476,
+    "holm_p": 0.1905
+   },
+   {
+    "pair": "dexfit vs fg_off",
+    "what": "AFC 효과(FG 데이터)",
+    "fisher_p": 1.0,
+    "holm_p": 1.0
+   },
+   {
+    "pair": "dexfit vs contact_on",
+    "what": "FG 효과(AFC 켬)",
+    "fisher_p": 1.0,
+    "holm_p": 1.0
+   }
+  ],
+  "min_holm_p_over_15_pairs": 0.1185,
+  "boschloo_5of5_vs_1of5": 0.0215,
+  "boschloo_5of5_vs_0of5": 0.002,
+  "rows_at_100pct": [
+   "contact_on",
+   "fg_off",
+   "dexfit"
+  ]
+ },
+ "V3_table2_time": {
+  "dexfit_vs_contact_on": {
+   "diff_s": 15.41,
+   "welch_pm_as_sd": {
+    "t": -3.659,
+    "df": 4.18,
+    "p": 0.02
+   },
+   "welch_pm_as_se": {
+    "t": -1.637,
+    "df": 4.18,
+    "p": 0.1739
+   },
+   "holm_p_pm_as_sd": 0.06
+  },
+  "dexfit_vs_fg_off": {
+   "diff_s": 5.03,
+   "welch_pm_as_sd": {
+    "t": -2.026,
+    "df": 4.55,
+    "p": 0.1042
+   },
+   "welch_pm_as_se": {
+    "t": -0.906,
+    "df": 4.55,
+    "p": 0.4104
+   },
+   "holm_p_pm_as_sd": 0.1426
+  },
+  "fg_off_vs_contact_on": {
+   "diff_s": 10.38,
+   "welch_pm_as_sd": {
+    "t": -2.16,
+    "df": 6.4,
+    "p": 0.0713
+   },
+   "welch_pm_as_se": {
+    "t": -0.966,
+    "df": 6.4,
+    "p": 0.3692
+   },
+   "holm_p_pm_as_sd": 0.1426
+  },
+  "note": "과제 시간은 성공한 시행의 평균으로 읽음(성공 1회인 Contact AFC off는 ±가 없음). 100% 행은 성공 5회"
+ },
+ "V4_percentages": {
+  "time_dexfit_vs_contact_on_pct": 36.81,
+  "paper": 36.8,
+  "energy_dexfit_vs_contact_on_pct": 16.73,
+  "paper_energy": 16.7,
+  "vel_contact_on_vs_off_pct": 50.96,
+  "paper_vel": 51,
+  "page_time_vs_contact_off_pct": 34.51,
+  "page": 34.5,
+  "page_energy_vs_contact_off_pct": 15.98,
+  "page_energy": 16,
+  "page_afc_time_fg_pct": 15.98,
+  "page_afc_time": 16,
+  "page_afc_energy_fg_pct": 11.77,
+  "page_afc_energy": 12,
+  "table1_time_fg_vs_contact_pct": 21.6,
+  "paper_t1": 21.6,
+  "fg_off_vs_contact_on_time_pct": 24.8
+ },
+ "V5_power": {
+  "rows": {
+   "contact_off": {
+    "energy_kJ": 571.2,
+    "time_s": 40.39,
+    "mean_power_kW_if_kJ": 14.14,
+    "mean_power_W_if_J": 14.14
+   },
+   "contact_on": {
+    "energy_kJ": 576.3,
+    "time_s": 41.86,
+    "mean_power_kW_if_kJ": 13.77,
+    "mean_power_W_if_J": 13.77
+   },
+   "fg_off": {
+    "energy_kJ": 543.9,
+    "time_s": 31.48,
+    "mean_power_kW_if_kJ": 17.28,
+    "mean_power_W_if_J": 17.28
+   },
+   "dexfit": {
+    "energy_kJ": 479.9,
+    "time_s": 26.45,
+    "mean_power_kW_if_kJ": 18.14,
+    "mean_power_W_if_J": 18.14
+   }
+  },
+  "dexfit_over_contact_on": {
+   "time": 0.6319,
+   "energy": 0.8327,
+   "power": 1.3179
+  },
+  "dexfit_over_fg_off": {
+   "time": 0.8402,
+   "energy": 0.8823,
+   "power": 1.0501
+  },
+  "power_range_kW": [
+   13.77,
+   18.14
+  ],
+  "energy_def": "공급 전압 × 16개 관절 모터 전류의 합을 시행 시간에 걸쳐 적분(§V-B). 같은 값이 J 단위라면 평균 전력은 W"
+ },
+ "V6_velocity": {
+  "rows": {
+   "teleop_off": {
+    "vel": 1.186,
+    "max_rot": 318.73,
+    "max_rot_over_300": true,
+    "success_pct": 0
+   },
+   "teleop_on": {
+    "vel": 3.881,
+    "max_rot": 49.87,
+    "max_rot_over_300": false,
+    "success_pct": 0
+   },
+   "contact_off": {
+    "vel": 4.374,
+    "max_rot": 357.99,
+    "max_rot_over_300": true,
+    "success_pct": 20,
+    "vel_x_time_deg": 176.7,
+    "deg300_over_time": 7.428,
+    "max_rot_over_vel_s": 81.8
+   },
+   "contact_on": {
+    "vel": 6.603,
+    "max_rot": 430.52,
+    "max_rot_over_300": true,
+    "success_pct": 100,
+    "vel_x_time_deg": 276.4,
+    "deg300_over_time": 7.167,
+    "max_rot_over_vel_s": 65.2
+   },
+   "fg_off": {
+    "vel": 7.366,
+    "max_rot": 447.35,
+    "max_rot_over_300": true,
+    "success_pct": 100,
+    "vel_x_time_deg": 231.9,
+    "deg300_over_time": 9.53,
+    "max_rot_over_vel_s": 60.7
+   },
+   "dexfit": {
+    "vel": 9.107,
+    "max_rot": 435.82,
+    "max_rot_over_300": true,
+    "success_pct": 100,
+    "vel_x_time_deg": 240.9,
+    "deg300_over_time": 11.342,
+    "max_rot_over_vel_s": 47.9
+   }
+  },
+  "deg300_over_dexfit_time": 11.3422,
+  "scaling40_vel": 11.342,
+  "deg300_over_scaling40_time": 12.3865,
+  "table1_vel_x_time": {
+   "teleop": 427.9,
+   "contact": 349.1,
+   "fg": 395.4
+  }
+ },
+ "V7_scaling40": {
+  "welch_time_pm_as_sd_n5": {
+   "t": 0.43,
+   "df": 4.12,
+   "p": 0.6885
+  },
+  "time_change_pct": -8.43,
+  "energy_change_pct": -9.9,
+  "vel_change_pct": 24.54,
+  "sd_ratio": 8.16,
+  "assumption": "시연 40개 조건의 시행 수와 성공률은 본문에 없어 시행 5회, 모두 성공으로 가정"
+ },
+ "V8_fig3": {
+  "thumb_mean_rmse": 11.215,
+  "index_mean_rmse": 6.375,
+  "thumb_mean_delay_ms": 52.75,
+  "index_mean_delay_ms": 57.5,
+  "all_mean_delay_ms": 55.12,
+  "rmse_range": [
+   1.2,
+   19.4
+  ],
+  "delay_range_ms": [
+   42,
+   67
+  ],
+  "figure_read": {
+   "thumb J1": {
+    "paper_rmse": 6.3,
+    "read_rmse": 8.49,
+    "paper_delay": 42,
+    "read_lag_ms": 36,
+    "rmse_after_lag": 8.23,
+    "mean_offset_glove_minus_robot": 5.31
+   },
+   "thumb J2": {
+    "paper_rmse": 2.76,
+    "read_rmse": 2.93,
+    "paper_delay": 50,
+    "read_lag_ms": 54,
+    "rmse_after_lag": 1.3,
+    "mean_offset_glove_minus_robot": 0.18
+   },
+   "thumb J3": {
+    "paper_rmse": 19.4,
+    "read_rmse": 24.34,
+    "paper_delay": 67,
+    "read_lag_ms": 72,
+    "rmse_after_lag": 19.15,
+    "mean_offset_glove_minus_robot": 13.08
+   },
+   "thumb J4": {
+    "paper_rmse": 16.4,
+    "read_rmse": 19.15,
+    "paper_delay": 52,
+    "read_lag_ms": 58,
+    "rmse_after_lag": 17.81,
+    "mean_offset_glove_minus_robot": 12.32
+   },
+   "index J1": {
+    "paper_rmse": 1.2,
+    "read_rmse": 0.98,
+    "paper_delay": 64,
+    "read_lag_ms": 112,
+    "rmse_after_lag": 0.71,
+    "mean_offset_glove_minus_robot": -0.45
+   },
+   "index J2": {
+    "paper_rmse": 4.4,
+    "read_rmse": 5.03,
+    "paper_delay": 51,
+    "read_lag_ms": 54,
+    "rmse_after_lag": 1.89,
+    "mean_offset_glove_minus_robot": -0.59
+   },
+   "index J3": {
+    "paper_rmse": 10.4,
+    "read_rmse": 10.55,
+    "paper_delay": 59,
+    "read_lag_ms": 60,
+    "rmse_after_lag": 2.73,
+    "mean_offset_glove_minus_robot": -0.27
+   },
+   "index J4": {
+    "paper_rmse": 9.5,
+    "read_rmse": 9.97,
+    "paper_delay": 56,
+    "read_lag_ms": 58,
+    "rmse_after_lag": 5.86,
+    "mean_offset_glove_minus_robot": 0.84
+   }
+  }
+ },
+ "V9_glove": {
+  "span_deg_implied_by_res": 327.7,
+  "deg_per_count_if_190": 0.0464,
+  "deg_per_count_if_joint_range_100": 0.0244,
+  "adc_ratio_vs_10bit": 4.0,
+  "r2_if_uniform_190": 0.99777,
+  "r2_if_uniform_100": 0.99195,
+  "rmse_over_resolution": 32.4
+ },
+ "V10_fg_units": {
+  "dP_max_from_ambient_pa": 23675.0,
+  "Pa": {
+   "dtheta_max_deg_K30_baseline_removed": 0.71,
+   "dtheta_max_deg_K15_baseline_removed": 0.355,
+   "dtheta_at_rest_deg_K30_no_baseline": 3.04,
+   "pa_per_degree_K30": 33333.33
+  },
+  "0.01Pa": {
+   "dtheta_max_deg_K30_baseline_removed": 71.025,
+   "dtheta_max_deg_K15_baseline_removed": 35.513,
+   "dtheta_at_rest_deg_K30_no_baseline": 303.975,
+   "pa_per_degree_K30": 333.33
+  },
+  "glove_rmse_deg": 2.59,
+  "finger_total_flexion_gain": 75.0,
+  "sweep_paper": [
+   5,
+   10,
+   30,
+   50
+  ],
+  "sweep_page": [
+   5,
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  "optimum_bracket_paper": [
+   10,
+   50
+  ],
+  "optimum_bracket_page": [
+   20,
+   40
+  ]
+ },
+ "V11_afc": {
+  "g_afc_counts": {
+   "-5": 500.0,
+   "0": 500.0,
+   "2.5": 375.0,
+   "5": 250.0,
+   "6.603": 169.85,
+   "7.366": 131.7,
+   "9.107": 44.65,
+   "10": 0.0,
+   "11.342": 0.0,
+   "15": 0.0
+  },
+  "lower_clip_has_effect": false,
+  "deg_per_500_counts_if_12bit_output": 43.95,
+  "deg_per_500_counts_if_14bit_output": 10.99,
+  "note": "e_ω < 0이면 max(0, ·)가 0을 내므로 clip의 아래쪽 -10은 g_AFC에 영향이 없음. 엔코더 분해능·감속비는 논문에 없어 각도 환산은 가정",
+  "fig7b_velocity_segments": {
+   "0-300": 16.84,
+   "300-350": 15.24,
+   "350-400": 22.42,
+   "400-430": 12.05
+  },
+  "fig7b_first_below_target_s": 5.35,
+  "fig7b_shade_start_s": 22.65,
+  "g_afc_at_fig7b_segments": {
+   "0-300": 0.0,
+   "300-350": 0.0,
+   "350-400": 0.0,
+   "400-430": 0.0
+  }
+ },
+ "V12_fig7b_vs_table2": {
+  "min_single_time_pm_as_sample_sd": 23.93,
+  "min_single_time_pm_as_population_sd": 23.63,
+  "min_single_time_pm_as_se": 20.81,
+  "fig7b_t_300": 17.81,
+  "fig7b_angle_at_26.45s": 432.8,
+  "fig7b_t_430": 25.81
+ },
+ "V13_fig6": {
+  "contact": [
+   {
+    "t": 11,
+    "H": 351.8,
+    "R": 89.7,
+    "R_over_H_pct": 25.5
+   },
+   {
+    "t": 16,
+    "H": 529.9,
+    "R": 158.6,
+    "R_over_H_pct": 29.9
+   },
+   {
+    "t": 19,
+    "H": 742.4,
+    "R": 181.0,
+    "R_over_H_pct": 24.4
+   }
+  ],
+  "fg": [
+   {
+    "t": 5,
+    "H": 70.5,
+    "R": 48.3,
+    "R_over_H_pct": 68.5
+   },
+   {
+    "t": 9,
+    "H": 145.2,
+    "R": 96.8,
+    "R_over_H_pct": 66.7
+   },
+   {
+    "t": 17,
+    "H": 300.7,
+    "R": 188.6,
+    "R_over_H_pct": 62.7
+   }
+  ],
+  "table1_rer_pct": {
+   "contact": 40.69,
+   "fg": 48.53
+  },
+  "H_above_lock450": [
+   529.9,
+   742.4
+  ]
+ },
+ "V14_power_analysis": {
+  "1.0_vs_0.2": {
+   "power": {
+    "5": 0.737,
+    "10": 0.994,
+    "20": 1.0,
+    "30": 1.0
+   },
+   "n_for_80pct": 7
+  },
+  "1.0_vs_0.6": {
+   "power": {
+    "5": 0.087,
+    "10": 0.367,
+    "20": 0.949,
+    "30": 0.994
+   },
+   "n_for_80pct": 16
+  },
+  "0.9_vs_0.6": {
+   "power": {
+    "5": 0.055,
+    "10": 0.152,
+    "20": 0.492,
+    "30": 0.705
+   },
+   "n_for_80pct": 36
+  },
+  "0.8_vs_0.5": {
+   "power": {
+    "5": 0.074,
+    "10": 0.132,
+    "20": 0.409,
+    "30": 0.596
+   },
+   "n_for_80pct": null
+  },
+  "note": "조건당 n회, 양측 Fisher α = 0.05. (1.0, 0.2)는 표 II의 AFC 효과(5/5 대 1/5)를 참값으로 둔 경우"
+ },
+ "LOC": {
+  "abstract_100": {
+   "line": 48,
+   "page": 1
+  },
+  "abstract_368": {
+   "line": 49,
+   "page": 1
+  },
+  "abstract_vision_free": {
+   "line": 44,
+   "page": 1
+  },
+  "intro_368": {
+   "line": 158,
+   "page": 2
+  },
+  "intro_ang_vel": {
+   "line": 156,
+   "page": 2
+  },
+  "kinesthetic_4": {
+   "line": 256,
+   "page": 3
+  },
+  "hard_stop": {
+   "line": 307,
+   "page": 4
+  },
+  "r2": {
+   "line": 316,
+   "page": 4
+  },
+  "joint_numbering": {
+   "line": 324,
+   "page": 4
+  },
+  "cmc_play": {
+   "line": 327,
+   "page": 4
+  },
+  "response_50ms": {
+   "line": 307,
+   "page": 4
+  },
+  "glove_rate": {
+   "line": 309,
+   "page": 4
+  },
+  "tscale": {
+   "line": 323,
+   "page": 4
+  },
+  "ring_sync": {
+   "line": 325,
+   "page": 4
+  },
+  "nano17": {
+   "line": 328,
+   "page": 4
+  },
+  "k_sweep": {
+   "line": 329,
+   "page": 4
+  },
+  "fg_k30": {
+   "line": 336,
+   "page": 4
+  },
+  "success_def": {
+   "line": 394,
+   "page": 5
+  },
+  "lock450": {
+   "line": 386,
+   "page": 5
+  },
+  "aruco_problem": {
+   "line": 395,
+   "page": 5
+  },
+  "hdf5_rate": {
+   "line": 381,
+   "page": 5
+  },
+  "aruco_afc": {
+   "line": 392,
+   "page": 5
+  },
+  "gmax": {
+   "line": 449,
+   "page": 6
+  },
+  "afc_dip": {
+   "line": 457,
+   "page": 6
+  },
+  "obs_dim": {
+   "line": 464,
+   "page": 6
+  },
+  "unet_channels": {
+   "line": 469,
+   "page": 6
+  },
+  "denoiser_input": {
+   "line": 471,
+   "page": 6
+  },
+  "dp_steps": {
+   "line": 474,
+   "page": 6
+  },
+  "action_chunk": {
+   "line": 476,
+   "page": 6
+  },
+  "adam": {
+   "line": 477,
+   "page": 6
+  },
+  "table1_title": {
+   "line": 358,
+   "page": 5
+  },
+  "data_collect_n": {
+   "line": 442,
+   "page": 6
+  },
+  "rer_def": {
+   "line": 453,
+   "page": 6
+  },
+  "deploy_n": {
+   "line": 464,
+   "page": 6
+  },
+  "post_success": {
+   "line": 469,
+   "page": 6
+  },
+  "energy_def": {
+   "line": 470,
+   "page": 6
+  },
+  "table2_title": {
+   "line": 479,
+   "page": 6
+  },
+  "knock": {
+   "line": 504,
+   "page": 7
+  },
+  "excessive_effort": {
+   "line": 538,
+   "page": 7
+  },
+  "fig7_text": {
+   "line": 499,
+   "page": 7
+  },
+  "torque_300": {
+   "line": 501,
+   "page": 7
+  },
+  "fig7_caption": {
+   "line": 446,
+   "page": 6
+  },
+  "ve_considerably": {
+   "line": 516,
+   "page": 7
+  },
+  "ve_saturation": {
+   "line": 525,
+   "page": 7
+  },
+  "necessary_not_sufficient": {
+   "line": 548,
+   "page": 8
+  },
+  "conclusion_d_100": {
+   "line": 556,
+   "page": 8
+  },
+  "conclusion_d_only": {
+   "line": 558,
+   "page": 8
+  },
+  "conclusion_e": {
+   "line": 560,
+   "page": 8
+  },
+  "conclusion_strong": {
+   "line": 565,
+   "page": 8
+  },
+  "limitations_diminishing": {
+   "line": 587,
+   "page": 8
+  }
+ },
+ "figure_read_used": true
+}

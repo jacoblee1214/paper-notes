@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(454편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(455편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크숍 (2) · NeurIPS 2026 (19) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (24) · IROS 2026 워크숍 (2) · NeurIPS 2026 (19) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -222,10 +222,11 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-22 | [목표는 맞고 몸이 다르다: 고정 VLA의 액추에이션 시프트 읽기](papers/right_goal_wrong_body/) | 가중치를 고정한 VLA가 배포 때 지연과 이득이 바뀌어도 성공하는지 보는 ReGround를 읽었습니다. 표 2의 과제별 값으로 표 1을 다시 맞추고, 회복률 주장과 복합 시프트의 Oracle 정의를 확인했습니다. 재현은 하지 않았습니다. |
 | 2026-11-21 | [Right Checkpoint: 다지 손 VLA 미세조정에서 SFT 성공률을 믿어도 되는가](papers/dexvla_checkpoint/) | π0.5를 LEAP 16자유도 손에 맞출 때, SFT 롤아웃 성공률로 체크포인트를 고르는 관행이 잠재 잡음 조종 후 성능을 예측하는지 표 수치로 재계산했습니다. 공식 코드는 없습니다. |
 
-## IROS 2026 (23)
+## IROS 2026 (24)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
+| 2026-12-18 | [촉각 장갑으로 접촉력을 옮기는 시연 수집: DexFIT 다시 읽기](papers/dexfit/) | IROS 2026 논문 DexFIT를 표 재계산, 원문 그림의 곡선 판독, 식의 단위 분석, 직접 짠 1D U-Net 확인으로 읽었습니다. 성공률 표는 조건당 5회라 100% 행 셋을 가를 수 없고, AFC 효과(5/5 대 1/5)는 Fisher p = 0.048입니다. 에너지 16.7% 감소는 시간 단축에서 오고 평균 전력은 32% 높습니다. 동형 장갑은 리타게팅 단계를 없애지만 검지에는 약 55–60 ms 지연, 엄지에는 5–13° 차이가 남습니다. 그림 7(b)의 시행은 17.8 s에 300°를 넘어 표 II의 26.45 ± 1.41 s와 다르고, 식 (1)의 촉각 단위, U-Net 채널 127, 정책 입력 차원은 저자 확인이 필요합니다. |
 | 2026-11-11 | [한 번 당겨서 탄성을 맞출 수 있는가: Sling2Sim2Real 분석](papers/sling2sim2real/) | 고무줄을 한 번 당긴 기록으로 시뮬 파라미터를 맞추는 방법을 재계산과 CPU toy로 점검했습니다. 평균 개선은 재계산에서 맞지만, 한 셀에서 우세가 뒤집히고 감쇠와 마찰은 한 번의 기록으로 잘 정해지지 않습니다. |
 | 2026-11-11 | [VolumeDP: RGB 이미지를 3D 복셀 볼륨으로 올리면 정책이 나아지나](papers/volumedp/) | 이미지 특징을 40³ 복셀 볼륨으로 올리고 공간 토큰을 골라 디퓨전 디코더에 넣는 RGB 전용 정책을 분석했습니다. 공개 코드에는 방법 구현이 없고, LIBERO의 확산 정책 기준선이 같은 레시피로 학습되었는지는 확인할 수 없었습니다. 실물 비교는 검정 방법에 따라 유의성이 달라졌습니다. |
 | 2026-11-11 | [VNB: 불확실성 하의 파지 분석 (arXiv:2604.25897)](papers/vnb_grasp/) | 다중모드 접촉 믿음을 가우시안 혼합의 재매개변수화로 표현해 CVaR 그래디언트를 얻는 파지 MPC를 표, 검정, 코드 대조로 점검했습니다. 구현은 조건부로 가능하지만 논문 표를 그대로 재현하기는 어렵습니다. |
