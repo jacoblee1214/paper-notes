@@ -2,9 +2,15 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(449편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(450편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크숍 (2) · NeurIPS 2026 (17) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (13)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (23) · IROS 2026 워크숍 (2) · NeurIPS 2026 (17) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (13)
+
+## Computer Physics Communications 2027 (1)
+
+| 날짜 | 글 | 요약 |
+|---|---|---|
+| 2026-12-18 | [GPU에서 위상장을 푸는 법: JAX-PF 읽기](papers/jax_pf/) | 위상장 시뮬레이션을 JAX 위에서 GPU로 돌리고 자동미분으로 매개변수를 맞춘 JAX-PF를 수치 재계산, 공식 코드 정적 대조, 작은 토이로 읽었습니다. 속도비는 그림 3 주석 값에서 4.3–6.5배이고, 표 1의 AD 대 FDM 차이는 FDM 간격의 영향과 구분되지 않는 크기입니다. 시간 간격과 반복 측정 수가 논문에 없어 속도 수치는 한 번 측정한 값으로 읽어야 합니다. |
 
 ## CoRL 2026 (197)
 

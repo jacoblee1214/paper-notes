@@ -1,0 +1,289 @@
+{
+  "V1_dof": {
+    "3a_AC_2048sq_nodes_N2": 4194304,
+    "3a_AC_2048sq_nodes_(N+1)2": 4198401,
+    "3b_CH_512sq_x2_N2": 524288,
+    "3c_coupled_1024sq_x3_N2": 3145728
+  },
+  "V2_speedup": {
+    "AC": {
+      "speedup": 5.081081081081081
+    },
+    "CH": {
+      "speedup": 6.487804878048781
+    },
+    "coupled": {
+      "speedup": 4.25531914893617
+    },
+    "abstract_claim_x": 5.0,
+    "text_claim_AC_x": 5.1,
+    "time_AC_jaxpf_min": 27.75,
+    "time_AC_prisms_h": 2.35
+  },
+  "V3_cost_per_step_assumed_caption_steps": {
+    "AC": {
+      "prisms_ms_per_step": 16.92,
+      "prisms_ns_per_dof_step": 4.0340423583984375,
+      "jaxpf_ms_per_step": 3.33,
+      "jaxpf_ns_per_dof_step": 0.7939338684082031
+    },
+    "CH": {
+      "prisms_ms_per_step": 2.66,
+      "prisms_ns_per_dof_step": 5.07354736328125,
+      "jaxpf_ms_per_step": 0.41,
+      "jaxpf_ns_per_dof_step": 0.782012939453125
+    },
+    "coupled": {
+      "prisms_ms_per_step": 0.8,
+      "prisms_ns_per_dof_step": 0.2543131510416667,
+      "jaxpf_ms_per_step": 0.188,
+      "jaxpf_ns_per_dof_step": 0.059763590494791664
+    }
+  },
+  "V3b_relative_cost_per_dof_step": {
+    "prisms": {
+      "CH_over_AC": 1.2576832151300237,
+      "coupled_over_AC": 0.06304176516942475
+    },
+    "jaxpf": {
+      "CH_over_AC": 0.984984984984985,
+      "coupled_over_AC": 0.07527527527527528
+    }
+  },
+  "V4_coupled_steps_sensitivity": {
+    "150000": {
+      "prisms_ns_per_dof_step": 2.5431315104166665,
+      "prisms_vs_AC": 0.6304176516942473,
+      "jaxpf_ns_per_dof_step": 0.5976359049479166,
+      "jaxpf_vs_AC": 0.7527527527527527
+    },
+    "500000": {
+      "prisms_ns_per_dof_step": 0.7629394531249999,
+      "prisms_vs_AC": 0.1891252955082742,
+      "jaxpf_ns_per_dof_step": 0.17929077148437503,
+      "jaxpf_vs_AC": 0.22582582582582586
+    },
+    "1500000": {
+      "prisms_ns_per_dof_step": 0.2543131510416667,
+      "prisms_vs_AC": 0.06304176516942475,
+      "jaxpf_ns_per_dof_step": 0.059763590494791664,
+      "jaxpf_vs_AC": 0.07527527527527528
+    }
+  },
+  "V5_fig3_vs_fig4_explicit": {
+    "AC": {
+      "step_ratio_fig4_over_fig3": 1.0,
+      "time_ratio_fig4_over_fig3": 1.0,
+      "ms_per_step_fig4": 3.33
+    },
+    "CH": {
+      "step_ratio_fig4_over_fig3": 100.0,
+      "time_ratio_fig4_over_fig3": 100.0,
+      "ms_per_step_fig4": 0.41
+    },
+    "coupled": {
+      "step_ratio_fig4_over_fig3": 80.0,
+      "time_ratio_fig4_over_fig3": 80.1418439716312,
+      "ms_per_step_fig4": 0.18833333333333332
+    }
+  },
+  "V6_implicit_cost": {
+    "AC": {
+      "implicit_s_per_step": 21.32,
+      "explicit_steps_equivalent_to_one_implicit_step": 6402.402402402402,
+      "explicit_over_implicit_wall": 1.5619136960600375,
+      "implicit_dof_per_s_per_step": 196730.95684803
+    },
+    "CH": {
+      "implicit_s_per_step": 2.76,
+      "explicit_steps_equivalent_to_one_implicit_step": 6731.707317073171,
+      "explicit_over_implicit_wall": 148.55072463768116,
+      "implicit_dof_per_s_per_step": 189959.4202898551
+    },
+    "coupled": {
+      "implicit_s_per_step": 9.04,
+      "explicit_steps_equivalent_to_one_implicit_step": 48085.10638297872,
+      "explicit_over_implicit_wall": 50.0,
+      "implicit_dof_per_s_per_step": 347978.7610619469
+    }
+  },
+  "V7_table1": {
+    "Allen-Cahn": [
+      {
+        "rel_to_AD_permille": 0.09363672321064506,
+        "rel_to_FDM_permille": 0.09362795619562599,
+        "reported_permille": 0.0676,
+        "ratio_recomputed_over_reported": 1.3851586273764063
+      },
+      {
+        "rel_to_AD_permille": 0.016435985286192927,
+        "rel_to_FDM_permille": 0.016436255432245372,
+        "reported_permille": 0.0164,
+        "ratio_recomputed_over_reported": 1.0021942247678612
+      }
+    ],
+    "Cahn-Hilliard": [
+      {
+        "rel_to_AD_permille": 0.035822785411783124,
+        "rel_to_FDM_permille": 0.035821502185797195,
+        "reported_permille": 0.0358,
+        "ratio_recomputed_over_reported": 1.0006364640162884
+      },
+      {
+        "rel_to_AD_permille": 0.0025806867853449393,
+        "rel_to_FDM_permille": 0.002580693445306411,
+        "reported_permille": 0.00258,
+        "ratio_recomputed_over_reported": 1.0002661958701315
+      }
+    ],
+    "Eshelby": [
+      {
+        "rel_to_AD_permille": 0.007551847651831566,
+        "rel_to_FDM_permille": 0.007551790621859291,
+        "reported_permille": 0.00755,
+        "ratio_recomputed_over_reported": 1.0002447220968962
+      },
+      {
+        "rel_to_AD_permille": 0.013657597914586797,
+        "rel_to_FDM_permille": 0.013657411387153519,
+        "reported_permille": 0.0137,
+        "ratio_recomputed_over_reported": 0.9969049572691093
+      }
+    ]
+  },
+  "V7_all_below_0p1_permille_recomputed": true,
+  "V8_table3_fig8b": {
+    "table3_pct_dev": {
+      "E_alpha": -4.0466,
+      "E_beta": -26.8579,
+      "mu_alpha": -3.8775000000000004,
+      "mu_beta": -3.9161,
+      "Mc": -26.658899999999996,
+      "Meta1": -4.191400000000001,
+      "Meta2": -3.573000000000004,
+      "Meta3": -27.129800000000003
+    },
+    "fig8b_label_pct": {
+      "E_alpha": -4.0,
+      "mu_alpha": -26.9,
+      "E_beta": -3.9,
+      "mu_beta": -3.9,
+      "Meta1": -4.2,
+      "Meta2": -3.6,
+      "Meta3": -27.1,
+      "Mc": -26.7
+    },
+    "table3_rounded_pct_in_fig8b_order": {
+      "E_alpha": -4.0,
+      "mu_alpha": -3.9,
+      "E_beta": -26.9,
+      "mu_beta": -3.9,
+      "Meta1": -4.2,
+      "Meta2": -3.6,
+      "Meta3": -27.1,
+      "Mc": -26.7
+    },
+    "mismatch_parameters": [
+      "mu_alpha",
+      "E_beta"
+    ],
+    "mean_abs_dev_pct": 12.531400000000001,
+    "rms_dev_pct": 16.752424338136855,
+    "n_params_more_than_20pct_off": 3,
+    "distance_of_low_three_above_lower_bound_0p7_pct": [
+      3.1421000000000032,
+      3.341100000000008,
+      2.8702000000000005
+    ],
+    "initial_guess_from_code": 1.2,
+    "initial_error_pct": 20.0
+  },
+  "V9_fig8a_objective": {
+    "first_call_label": 62000.0,
+    "call9_label": 3400.0,
+    "call18_label": 3100.0,
+    "peak_read_approx": 600000.0,
+    "final_over_first": 0.05,
+    "reduction_pct": 95.0,
+    "call9_over_first": 0.054838709677419356,
+    "final_over_call9": 0.9117647058823529,
+    "note": "x축은 'No. of Calls for Phase-field' (함수 호출 횟수). 본문은 같은 숫자를 '18 iterations'로 부른다. 목적값의 이론적 최솟값은 합성 목표에서 0."
+  },
+  "V10_fig8de_concentration": {
+    "ref": [
+      0.1476,
+      0.1483,
+      0.1481,
+      0.1475
+    ],
+    "cal": [
+      0.1461,
+      0.1471,
+      0.1469,
+      0.1458
+    ],
+    "diff": [
+      -0.0015000000000000013,
+      -0.0011999999999999789,
+      -0.0012000000000000066,
+      -0.0016999999999999793
+    ],
+    "rel_pct": [
+      -1.0162601626016268,
+      -0.8091706001348475,
+      -0.8102633355840693,
+      -1.152542372881342
+    ],
+    "all_lower": true
+  },
+  "V11_bandwidth_bound_illustration": {
+    "AC": {
+      "state_MB": 33.554432,
+      "traffic_bound_us": 43.15682572347267,
+      "measured_us_per_step_jaxpf": 3330.0,
+      "measured_over_bound": 77.16044783592224
+    },
+    "CH": {
+      "state_MB": 4.194304,
+      "traffic_bound_us": 5.394603215434084,
+      "measured_us_per_step_jaxpf": 410.0,
+      "measured_over_bound": 76.00188255310059
+    },
+    "coupled": {
+      "state_MB": 25.165824,
+      "traffic_bound_us": 32.3676192926045,
+      "measured_us_per_step_jaxpf": 188.0,
+      "measured_over_bound": 5.808273951212565
+    }
+  },
+  "V12_cpu_side": {
+    "mpi_ranks_main_text": 24,
+    "cores_in_supp_note4": 32,
+    "prisms_core_seconds_AC_largest": 203040,
+    "jaxpf_gpu_seconds_AC_largest": 1665,
+    "note": "비용을 코어·초 대 GPU·초로 보면 논문 비교는 'CPU 24코어 대 GPU 1장'이다. 장비 가격과 전력은 논문에 없다."
+  },
+  "V13_small_mesh_note": {
+    "read_from_fig3b_64sq": {
+      "prisms_s": 30,
+      "jaxpf_s": 65,
+      "approx": true
+    },
+    "text": "Sec. 3.2는 CH에서 64^2는 PRISMS-PF가 경쟁적이라고 쓴다. 그림 판독으로 JAX-PF가 약 2배 느림"
+  },
+  "K_consistency": {
+    "K1": "표 3은 -26.9% (0.731421)를 E_beta 행에 두고, 그림 8b와 본문(Sec. 3.5)은 mu_alpha가 크게 벗어났다고 쓴다. 공식 코드 alpha 순서는 [E, nu, E_beta, nu_beta, ...]로 그림 8b와 같다.",
+    "K2": "Sec. 3.5 본문은 '그림 8e와 8f'를 가리키지만 그림 8은 (a)-(e)까지다.",
+    "K3": "결론 2항은 '실험 형태를 재현했다'고 쓰지만 본문(Sec. 3.5)은 합성 이미지(표 3의 참값)를 목표로 썼다고 한다.",
+    "K4": "부록 3은 모든 벤치마크의 영역을 '입방체(0-100)'라고 쓰지만 공식 코드의 벤치마크는 2D 사각형(QUAD4)이다. 그림 3의 격자(2048^2 등)도 2D 격자 표기이다.",
+    "K5": "부록 3은 f_chem(eta) = 4 eta (eta-1)(eta-0.5)라고 쓰는데, 코드와 README에서 이 식은 f'(eta)(구동력)이다.",
+    "K6": "초록과 결론 1항은 '약 419만 DOF 이상에서 약 5배'라고 쓰는데 그림 3의 4.19M DOF 지점은 Allen-Cahn뿐이다. CH는 52만 DOF에서 6.5배, 결합 사례는 3.1M DOF에서 4.3배이다.",
+    "K7": "그림 3c 캡션의 걸음 수 '1500,000'은 일반 표기와 쉼표 위치가 다르다(150,000 또는 1,500,000). 걸음 수에 따라 결합 사례의 DOF당 비용이 Allen-Cahn의 0.08배에서 0.75배까지 달라진다(V4).",
+    "K8": "부록 식 (III.1)은 m(1/2 + 1/2 tanh(l(r-a)))라 r>a에서 m, 안쪽에서 0이지만, 본문 설명은 'm은 포함물 안쪽의 불일치 변형률'이다.",
+    "K9": "Sec. 3.3은 AD가 '기계 정밀도의 정확한 기울기'라고 쓰고 표 1은 AD-FDM 상대 차이 약 1e-5-1e-4를 보인다. FDM 쪽 절단 오차 O(h^2)가 이 크기라서 표 1만으로는 AD의 정밀도를 구분할 수 없다(toy_stability_adjoint.py B).",
+    "K10": "표 1의 Allen-Cahn theta1 상대 차이는 0.0936‰로 재계산되고 표는 0.0676‰이다(V7). 본문의 '0.1‰ 미만'은 재계산 값에서도 성립한다.",
+    "K11": "부록 6은 FDM을 전방차분(식 VI.4)으로 설명하지만 공식 코드의 FDM 비교는 간격 0.01의 중심차분이다(D 항목).",
+    "K12": "Sec. 3.4의 '6-20개 위상장 변수가 GPU에서 약 270 s'는 격자, 걸음 수, 암시적 시간 간격이 없어 재계산할 수 없다.",
+    "K13": "지원 정보 4는 PRISMS-PF 장비를 32코어 CPU로 적고 본문은 24 MPI 프로세스로 실행했다고 쓴다(다른 수의 코어를 쓰는 이유는 적혀 있지 않다)."
+  }
+}
