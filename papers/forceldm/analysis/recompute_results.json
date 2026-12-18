@@ -1,0 +1,2098 @@
+{
+ "paper": "arXiv:2611.03294 v1",
+ "assumptions": {
+  "table1_trials": {
+   "USB": 25,
+   "Gear": 30,
+   "Box": 20,
+   "Board": 20,
+   "VGA": 20
+  },
+  "table2_trials_per_condition": 15,
+  "tables3_5_trials": "ID 칸은 표 1과 같은 과제 시행 수(USB 25, Box 20, VGA 20), OOD 칸은 두 조건 합산 30회(V4에서 근거)",
+  "table10_trials": "Box 20, Gear 30 (표 1과 같다고 가정)",
+  "piper_trials": 20
+ },
+ "V1_table1": {
+  "n": {
+   "USB": 25,
+   "Gear": 30,
+   "Box": 20,
+   "Board": 20,
+   "VGA": 20
+  },
+  "rows": {
+   "pi0_wo_force": {
+    "counts": {
+     "USB": 11,
+     "Gear": 14,
+     "Box": 11,
+     "Board": 12,
+     "VGA": 0
+    },
+    "all_on_grid": true,
+    "reported_avg": 41.1,
+    "macro_avg_of_rounded_cells": 41.14,
+    "macro_avg_exact": 41.13,
+    "pooled_trials": "48/115",
+    "pooled_pct": 41.74,
+    "wilson95": {
+     "USB": [
+      26.7,
+      62.9
+     ],
+     "Gear": [
+      30.2,
+      63.9
+     ],
+     "Box": [
+      34.2,
+      74.2
+     ],
+     "Board": [
+      38.7,
+      78.1
+     ],
+     "VGA": [
+      0.0,
+      16.1
+     ]
+    },
+    "wilson95_pooled": [
+     33.1,
+     50.9
+    ]
+   },
+   "pi0_w_force": {
+    "counts": {
+     "USB": 16,
+     "Gear": 25,
+     "Box": 14,
+     "Board": 14,
+     "VGA": 1
+    },
+    "all_on_grid": true,
+    "reported_avg": 58.5,
+    "macro_avg_of_rounded_cells": 58.46,
+    "macro_avg_exact": 58.47,
+    "pooled_trials": "70/115",
+    "pooled_pct": 60.87,
+    "wilson95": {
+     "USB": [
+      44.5,
+      79.8
+     ],
+     "Gear": [
+      66.4,
+      92.7
+     ],
+     "Box": [
+      48.1,
+      85.5
+     ],
+     "Board": [
+      48.1,
+      85.5
+     ],
+     "VGA": [
+      0.9,
+      23.6
+     ]
+    },
+    "wilson95_pooled": [
+     51.7,
+     69.3
+    ]
+   },
+   "TA-VLA": {
+    "counts": {
+     "USB": 20,
+     "Gear": 28,
+     "Box": 16,
+     "Board": 15,
+     "VGA": 2
+    },
+    "all_on_grid": true,
+    "reported_avg": 67.7,
+    "macro_avg_of_rounded_cells": 67.66,
+    "macro_avg_exact": 67.67,
+    "pooled_trials": "81/115",
+    "pooled_pct": 70.43,
+    "wilson95": {
+     "USB": [
+      60.9,
+      91.1
+     ],
+     "Gear": [
+      78.7,
+      98.2
+     ],
+     "Box": [
+      58.4,
+      91.9
+     ],
+     "Board": [
+      53.1,
+      88.8
+     ],
+     "VGA": [
+      2.8,
+      30.1
+     ]
+    },
+    "wilson95_pooled": [
+     61.5,
+     78.0
+    ]
+   },
+   "ForceVLA": {
+    "counts": {
+     "USB": 13,
+     "Gear": 20,
+     "Box": 13,
+     "Board": 13,
+     "VGA": 1
+    },
+    "all_on_grid": true,
+    "reported_avg": 50.7,
+    "macro_avg_of_rounded_cells": 50.74,
+    "macro_avg_exact": 50.73,
+    "pooled_trials": "60/115",
+    "pooled_pct": 52.17,
+    "wilson95": {
+     "USB": [
+      33.5,
+      70.0
+     ],
+     "Gear": [
+      48.8,
+      80.8
+     ],
+     "Box": [
+      43.3,
+      81.9
+     ],
+     "Board": [
+      43.3,
+      81.9
+     ],
+     "VGA": [
+      0.9,
+      23.6
+     ]
+    },
+    "wilson95_pooled": [
+     43.1,
+     61.1
+    ]
+   },
+   "Seer_w_force": {
+    "counts": {
+     "USB": 19,
+     "Gear": 21,
+     "Box": 19,
+     "Board": 14,
+     "VGA": 10
+    },
+    "all_on_grid": true,
+    "reported_avg": 72.2,
+    "macro_avg_of_rounded_cells": 72.2,
+    "macro_avg_exact": 72.2,
+    "pooled_trials": "83/115",
+    "pooled_pct": 72.17,
+    "wilson95": {
+     "USB": [
+      56.6,
+      88.5
+     ],
+     "Gear": [
+      52.1,
+      83.3
+     ],
+     "Box": [
+      76.4,
+      99.1
+     ],
+     "Board": [
+      48.1,
+      85.5
+     ],
+     "VGA": [
+      29.9,
+      70.1
+     ]
+    },
+    "wilson95_pooled": [
+     63.4,
+     79.5
+    ]
+   },
+   "Ours": {
+    "counts": {
+     "USB": 23,
+     "Gear": 25,
+     "Box": 19,
+     "Board": 16,
+     "VGA": 17
+    },
+    "all_on_grid": true,
+    "reported_avg": 87.1,
+    "macro_avg_of_rounded_cells": 87.06,
+    "macro_avg_exact": 87.07,
+    "pooled_trials": "100/115",
+    "pooled_pct": 86.96,
+    "wilson95": {
+     "USB": [
+      75.0,
+      97.8
+     ],
+     "Gear": [
+      66.4,
+      92.7
+     ],
+     "Box": [
+      76.4,
+      99.1
+     ],
+     "Board": [
+      58.4,
+      91.9
+     ],
+     "VGA": [
+      64.0,
+      94.8
+     ]
+    },
+    "wilson95_pooled": [
+     79.6,
+     91.9
+    ]
+   }
+  },
+  "fisher_ours_vs_baseline": [
+   {
+    "baseline": "pi0_wo_force",
+    "task": "USB",
+    "p": 0.0006,
+    "p_holm25": 0.0121
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "task": "Gear",
+    "p": 0.0061,
+    "p_holm25": 0.116
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "task": "Box",
+    "p": 0.0084,
+    "p_holm25": 0.1505
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "task": "Board",
+    "p": 0.3008,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "task": "VGA",
+    "p": 0.0,
+    "p_holm25": 0.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "task": "USB",
+    "p": 0.0374,
+    "p_holm25": 0.6363
+   },
+   {
+    "baseline": "pi0_w_force",
+    "task": "Gear",
+    "p": 1.0,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "task": "Box",
+    "p": 0.0915,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "task": "Board",
+    "p": 0.7164,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "task": "VGA",
+    "p": 0.0,
+    "p_holm25": 0.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "task": "USB",
+    "p": 0.4174,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "task": "Gear",
+    "p": 0.4238,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "task": "Box",
+    "p": 0.3416,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "task": "Board",
+    "p": 1.0,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "task": "VGA",
+    "p": 0.0,
+    "p_holm25": 0.0001
+   },
+   {
+    "baseline": "ForceVLA",
+    "task": "USB",
+    "p": 0.0036,
+    "p_holm25": 0.0723
+   },
+   {
+    "baseline": "ForceVLA",
+    "task": "Gear",
+    "p": 0.2326,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "ForceVLA",
+    "task": "Box",
+    "p": 0.0436,
+    "p_holm25": 0.6539
+   },
+   {
+    "baseline": "ForceVLA",
+    "task": "Board",
+    "p": 0.4801,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "ForceVLA",
+    "task": "VGA",
+    "p": 0.0,
+    "p_holm25": 0.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "task": "USB",
+    "p": 0.2467,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "task": "Gear",
+    "p": 0.3604,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "task": "Box",
+    "p": 1.0,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "task": "Board",
+    "p": 0.7164,
+    "p_holm25": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "task": "VGA",
+    "p": 0.0407,
+    "p_holm25": 0.6519
+   }
+  ],
+  "n_task_comparisons_p_lt_005": 11,
+  "n_task_comparisons_holm_lt_005": 5,
+  "stratified_ours_vs_baseline": {
+   "pi0_wo_force": {
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "or_mh": 9.436993
+   },
+   "pi0_w_force": {
+    "p_one_sided": 2e-06,
+    "p_two_sided": 4e-06,
+    "or_mh": 4.297911
+   },
+   "TA-VLA": {
+    "p_one_sided": 0.000917,
+    "p_two_sided": 0.001834,
+    "or_mh": 2.832797
+   },
+   "ForceVLA": {
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "or_mh": 6.145798
+   },
+   "Seer_w_force": {
+    "p_one_sided": 0.003719,
+    "p_two_sided": 0.007437,
+    "or_mh": 2.655307
+   }
+  },
+  "strongest_baseline_per_task": {
+   "USB": "TA-VLA",
+   "Gear": "TA-VLA",
+   "Box": "Seer_w_force",
+   "Board": "TA-VLA",
+   "VGA": "Seer_w_force"
+  },
+  "ours_vs_strongest_per_task": {
+   "USB": {
+    "baseline": "TA-VLA",
+    "ours": "23/25",
+    "base": "20/25",
+    "diff_pp": 12.0,
+    "p": 0.4174
+   },
+   "Gear": {
+    "baseline": "TA-VLA",
+    "ours": "25/30",
+    "base": "28/30",
+    "diff_pp": -10.0,
+    "p": 0.4238
+   },
+   "Box": {
+    "baseline": "Seer_w_force",
+    "ours": "19/20",
+    "base": "19/20",
+    "diff_pp": 0.0,
+    "p": 1.0
+   },
+   "Board": {
+    "baseline": "TA-VLA",
+    "ours": "16/20",
+    "base": "15/20",
+    "diff_pp": 5.0,
+    "p": 1.0
+   },
+   "VGA": {
+    "baseline": "Seer_w_force",
+    "ours": "17/20",
+    "base": "10/20",
+    "diff_pp": 35.0,
+    "p": 0.0407
+   }
+  },
+  "text_checks": {
+   "ours_minus_seer_avg_pp": 14.9,
+   "claim_14.9": true
+  }
+ },
+ "V2_table2": {
+  "n_per_condition": 15,
+  "rows": {
+   "pi0_wo_force": {
+    "counts": {
+     "USB_Object": 3,
+     "USB_Occlusion": 4,
+     "Gear_Height": 0,
+     "Gear_Color": 6,
+     "Box_Material": 4,
+     "Box_Size": 0
+    },
+    "all_on_grid": true,
+    "reported_avg": 18.9,
+    "macro_avg_of_rounded_cells": 18.9,
+    "macro_avg_exact": 18.89,
+    "pooled": "17/90",
+    "wilson95_pooled": [
+     12.1,
+     28.2
+    ],
+    "wilson95": {
+     "USB_Object": [
+      7.0,
+      45.2
+     ],
+     "USB_Occlusion": [
+      10.9,
+      52.0
+     ],
+     "Gear_Height": [
+      0.0,
+      20.4
+     ],
+     "Gear_Color": [
+      19.8,
+      64.3
+     ],
+     "Box_Material": [
+      10.9,
+      52.0
+     ],
+     "Box_Size": [
+      0.0,
+      20.4
+     ]
+    }
+   },
+   "pi0_w_force": {
+    "counts": {
+     "USB_Object": 6,
+     "USB_Occlusion": 11,
+     "Gear_Height": 0,
+     "Gear_Color": 7,
+     "Box_Material": 4,
+     "Box_Size": 5
+    },
+    "all_on_grid": true,
+    "reported_avg": 36.7,
+    "macro_avg_of_rounded_cells": 36.67,
+    "macro_avg_exact": 36.67,
+    "pooled": "33/90",
+    "wilson95_pooled": [
+     27.4,
+     47.0
+    ],
+    "wilson95": {
+     "USB_Object": [
+      19.8,
+      64.3
+     ],
+     "USB_Occlusion": [
+      48.0,
+      89.1
+     ],
+     "Gear_Height": [
+      0.0,
+      20.4
+     ],
+     "Gear_Color": [
+      24.8,
+      69.9
+     ],
+     "Box_Material": [
+      10.9,
+      52.0
+     ],
+     "Box_Size": [
+      15.2,
+      58.3
+     ]
+    }
+   },
+   "TA-VLA": {
+    "counts": {
+     "USB_Object": 3,
+     "USB_Occlusion": 10,
+     "Gear_Height": 2,
+     "Gear_Color": 10,
+     "Box_Material": 2,
+     "Box_Size": 4
+    },
+    "all_on_grid": true,
+    "reported_avg": 34.5,
+    "macro_avg_of_rounded_cells": 34.45,
+    "macro_avg_exact": 34.44,
+    "pooled": "31/90",
+    "wilson95_pooled": [
+     25.4,
+     44.7
+    ],
+    "wilson95": {
+     "USB_Object": [
+      7.0,
+      45.2
+     ],
+     "USB_Occlusion": [
+      41.7,
+      84.8
+     ],
+     "Gear_Height": [
+      3.7,
+      37.9
+     ],
+     "Gear_Color": [
+      41.7,
+      84.8
+     ],
+     "Box_Material": [
+      3.7,
+      37.9
+     ],
+     "Box_Size": [
+      10.9,
+      52.0
+     ]
+    }
+   },
+   "ForceVLA": {
+    "counts": {
+     "USB_Object": 4,
+     "USB_Occlusion": 3,
+     "Gear_Height": 0,
+     "Gear_Color": 6,
+     "Box_Material": 0,
+     "Box_Size": 2
+    },
+    "all_on_grid": true,
+    "reported_avg": 16.7,
+    "macro_avg_of_rounded_cells": 16.67,
+    "macro_avg_exact": 16.67,
+    "pooled": "15/90",
+    "wilson95_pooled": [
+     10.4,
+     25.7
+    ],
+    "wilson95": {
+     "USB_Object": [
+      10.9,
+      52.0
+     ],
+     "USB_Occlusion": [
+      7.0,
+      45.2
+     ],
+     "Gear_Height": [
+      0.0,
+      20.4
+     ],
+     "Gear_Color": [
+      19.8,
+      64.3
+     ],
+     "Box_Material": [
+      0.0,
+      20.4
+     ],
+     "Box_Size": [
+      3.7,
+      37.9
+     ]
+    }
+   },
+   "Seer_w_force": {
+    "counts": {
+     "USB_Object": 7,
+     "USB_Occlusion": 3,
+     "Gear_Height": 8,
+     "Gear_Color": 9,
+     "Box_Material": 11,
+     "Box_Size": 6
+    },
+    "all_on_grid": true,
+    "reported_avg": 48.9,
+    "macro_avg_of_rounded_cells": 48.88,
+    "macro_avg_exact": 48.89,
+    "pooled": "44/90",
+    "wilson95_pooled": [
+     38.8,
+     59.0
+    ],
+    "wilson95": {
+     "USB_Object": [
+      24.8,
+      69.9
+     ],
+     "USB_Occlusion": [
+      7.0,
+      45.2
+     ],
+     "Gear_Height": [
+      30.1,
+      75.2
+     ],
+     "Gear_Color": [
+      35.7,
+      80.2
+     ],
+     "Box_Material": [
+      48.0,
+      89.1
+     ],
+     "Box_Size": [
+      19.8,
+      64.3
+     ]
+    }
+   },
+   "Ours": {
+    "counts": {
+     "USB_Object": 13,
+     "USB_Occlusion": 13,
+     "Gear_Height": 7,
+     "Gear_Color": 9,
+     "Box_Material": 12,
+     "Box_Size": 8
+    },
+    "all_on_grid": true,
+    "reported_avg": 68.9,
+    "macro_avg_of_rounded_cells": 68.9,
+    "macro_avg_exact": 68.89,
+    "pooled": "62/90",
+    "wilson95_pooled": [
+     58.7,
+     77.5
+    ],
+    "wilson95": {
+     "USB_Object": [
+      62.1,
+      96.3
+     ],
+     "USB_Occlusion": [
+      62.1,
+      96.3
+     ],
+     "Gear_Height": [
+      24.8,
+      69.9
+     ],
+     "Gear_Color": [
+      35.7,
+      80.2
+     ],
+     "Box_Material": [
+      54.8,
+      93.0
+     ],
+     "Box_Size": [
+      30.1,
+      75.2
+     ]
+    }
+   }
+  },
+  "fisher_ours_vs_baseline": [
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "USB_Object",
+    "p": 0.0007,
+    "p_holm30": 0.0197
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "USB_Occlusion",
+    "p": 0.0025,
+    "p_holm30": 0.0577
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "Gear_Height",
+    "p": 0.0063,
+    "p_holm30": 0.1328
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "Gear_Color",
+    "p": 0.4661,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "Box_Material",
+    "p": 0.0092,
+    "p_holm30": 0.166
+   },
+   {
+    "baseline": "pi0_wo_force",
+    "cond": "Box_Size",
+    "p": 0.0022,
+    "p_holm30": 0.0528
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "USB_Object",
+    "p": 0.0209,
+    "p_holm30": 0.335
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "USB_Occlusion",
+    "p": 0.6513,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "Gear_Height",
+    "p": 0.0063,
+    "p_holm30": 0.1328
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "Gear_Color",
+    "p": 0.7152,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "Box_Material",
+    "p": 0.0092,
+    "p_holm30": 0.166
+   },
+   {
+    "baseline": "pi0_w_force",
+    "cond": "Box_Size",
+    "p": 0.4621,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "USB_Object",
+    "p": 0.0007,
+    "p_holm30": 0.0197
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "USB_Occlusion",
+    "p": 0.3898,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "Gear_Height",
+    "p": 0.1086,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "Gear_Color",
+    "p": 1.0,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "Box_Material",
+    "p": 0.0007,
+    "p_holm30": 0.0197
+   },
+   {
+    "baseline": "TA-VLA",
+    "cond": "Box_Size",
+    "p": 0.2635,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "USB_Object",
+    "p": 0.0025,
+    "p_holm30": 0.0577
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "USB_Occlusion",
+    "p": 0.0007,
+    "p_holm30": 0.0197
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "Gear_Height",
+    "p": 0.0063,
+    "p_holm30": 0.1328
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "Gear_Color",
+    "p": 0.4661,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "Box_Material",
+    "p": 0.0,
+    "p_holm30": 0.0003
+   },
+   {
+    "baseline": "ForceVLA",
+    "cond": "Box_Size",
+    "p": 0.0502,
+    "p_holm30": 0.7526
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "USB_Object",
+    "p": 0.0502,
+    "p_holm30": 0.7526
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "USB_Occlusion",
+    "p": 0.0007,
+    "p_holm30": 0.0197
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "Gear_Height",
+    "p": 1.0,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "Gear_Color",
+    "p": 1.0,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "Box_Material",
+    "p": 1.0,
+    "p_holm30": 1.0
+   },
+   {
+    "baseline": "Seer_w_force",
+    "cond": "Box_Size",
+    "p": 0.7152,
+    "p_holm30": 1.0
+   }
+  ],
+  "n_cond_comparisons_p_lt_005": 15,
+  "n_cond_comparisons_holm_lt_005": 6,
+  "stratified_ours_vs_baseline": {
+   "pi0_wo_force": {
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "or_mh": 11.887097
+   },
+   "pi0_w_force": {
+    "p_one_sided": 4e-06,
+    "p_two_sided": 8e-06,
+    "or_mh": 4.536585
+   },
+   "TA-VLA": {
+    "p_one_sided": 1e-06,
+    "p_two_sided": 3e-06,
+    "or_mh": 4.419118
+   },
+   "ForceVLA": {
+    "p_one_sided": 0.0,
+    "p_two_sided": 0.0,
+    "or_mh": 12.015625
+   },
+   "Seer_w_force": {
+    "p_one_sided": 0.00459,
+    "p_two_sided": 0.009179,
+    "or_mh": 2.267606
+   }
+  },
+  "ours_vs_strongest_per_condition": {
+   "USB_Object": {
+    "baselines": [
+     "Seer_w_force"
+    ],
+    "ours": 13,
+    "best_base": 7,
+    "p": 0.0502
+   },
+   "USB_Occlusion": {
+    "baselines": [
+     "pi0_w_force"
+    ],
+    "ours": 13,
+    "best_base": 11,
+    "p": 0.6513
+   },
+   "Gear_Height": {
+    "baselines": [
+     "Seer_w_force"
+    ],
+    "ours": 7,
+    "best_base": 8,
+    "p": 1.0
+   },
+   "Gear_Color": {
+    "baselines": [
+     "TA-VLA"
+    ],
+    "ours": 9,
+    "best_base": 10,
+    "p": 1.0
+   },
+   "Box_Material": {
+    "baselines": [
+     "Seer_w_force"
+    ],
+    "ours": 12,
+    "best_base": 11,
+    "p": 1.0
+   },
+   "Box_Size": {
+    "baselines": [
+     "Seer_w_force"
+    ],
+    "ours": 8,
+    "best_base": 6,
+    "p": 0.7152
+   }
+  },
+  "pooled_two_conditions_ours": {
+   "USB": {
+    "k": 26,
+    "pct": 86.67
+   },
+   "Box": {
+    "k": 20,
+    "pct": 66.67
+   }
+  },
+  "pooled_two_conditions_pi0_w_force": {
+   "USB": 56.67,
+   "Box": 30.0
+  },
+  "text_checks": {
+   "ours_minus_seer_avg_pp": 20.0
+  }
+ },
+ "V3_table3": {
+  "n_assumed": {
+   "USB": 25,
+   "Box": 20,
+   "VGA": 20
+  },
+  "rows": {
+   "motion_only": {
+    "counts": [
+     23,
+     12,
+     12
+    ],
+    "all_on_grid": true,
+    "reported_avg": 70.7,
+    "macro_avg": 70.67,
+    "pooled": "47/65"
+   },
+   "force_only": {
+    "counts": [
+     21,
+     18,
+     6
+    ],
+    "all_on_grid": true,
+    "reported_avg": 68.0,
+    "macro_avg": 68.0,
+    "pooled": "45/65"
+   },
+   "visual_force": {
+    "counts": [
+     20,
+     17,
+     7
+    ],
+    "all_on_grid": true,
+    "reported_avg": 66.7,
+    "macro_avg": 66.67,
+    "pooled": "44/65"
+   },
+   "force_motion": {
+    "counts": [
+     23,
+     19,
+     17
+    ],
+    "all_on_grid": true,
+    "reported_avg": 90.7,
+    "macro_avg": 90.67,
+    "pooled": "59/65"
+   }
+  },
+  "full_vs_variant": {
+   "motion_only": {
+    "per_task_p": [
+     1.0,
+     0.0197,
+     0.1552
+    ],
+    "stratified": {
+     "p_one_sided": 0.005204,
+     "p_two_sided": 0.010408,
+     "or_mh": 3.830189
+    }
+   },
+   "force_only": {
+    "per_task_p": [
+     0.6671,
+     1.0,
+     0.0011
+    ],
+    "stratified": {
+     "p_one_sided": 0.000903,
+     "p_two_sided": 0.001806,
+     "or_mh": 5.022989
+    }
+   },
+   "visual_force": {
+    "per_task_p": [
+     0.4174,
+     0.605,
+     0.0031
+    ],
+    "stratified": {
+     "p_one_sided": 0.000604,
+     "p_two_sided": 0.001209,
+     "or_mh": 5.285714
+    }
+   }
+  },
+  "consistency_with_table1_ours": {
+   "USB": 92.0,
+   "Box": 95.0,
+   "VGA": 85.0,
+   "table3_full": [
+    92.0,
+    95.0,
+    85.0
+   ]
+  }
+ },
+ "V4_tables45": {
+  "grid_check": {
+   "ood_cells_off_grid_if_15_trials": [
+    "T4_wo_Ldistill:USB_OOD=30.0",
+    "T4_wo_Ldistill:Box_OOD=30.0",
+    "T4_wo_LT:USB_OOD=36.7",
+    "T4_wo_LT:Box_OOD=16.7",
+    "T4_wo_stopgrad:USB_OOD=50.0",
+    "T4_wo_stopgrad:Box_OOD=16.7",
+    "T5_joint_prediction:USB_OOD=76.7"
+   ],
+   "cells_off_grid_if_ood_30_trials": [],
+   "n_ood_cells": 14
+  },
+  "rows": {
+   "T4_wo_Ldistill": {
+    "counts_if_ood30": {
+     "USB_ID": 11,
+     "USB_OOD": 9,
+     "Box_ID": 17,
+     "Box_OOD": 9,
+     "VGA": 5
+    },
+    "reported_avg": 42.8,
+    "macro_avg_of_rounded_cells": 42.8,
+    "macro_avg_exact": 42.8
+   },
+   "T4_wo_LT": {
+    "counts_if_ood30": {
+     "USB_ID": 15,
+     "USB_OOD": 11,
+     "Box_ID": 16,
+     "Box_OOD": 5,
+     "VGA": 2
+    },
+    "reported_avg": 40.7,
+    "macro_avg_of_rounded_cells": 40.68,
+    "macro_avg_exact": 40.67
+   },
+   "T4_wo_stopgrad": {
+    "counts_if_ood30": {
+     "USB_ID": 17,
+     "USB_OOD": 15,
+     "Box_ID": 12,
+     "Box_OOD": 5,
+     "VGA": 4
+    },
+    "reported_avg": 42.9,
+    "macro_avg_of_rounded_cells": 42.94,
+    "macro_avg_exact": 42.93
+   },
+   "T4_full": {
+    "counts_if_ood30": {
+     "USB_ID": 23,
+     "USB_OOD": 26,
+     "Box_ID": 19,
+     "Box_OOD": 20,
+     "VGA": 17
+    },
+    "reported_avg": 85.1,
+    "macro_avg_of_rounded_cells": 85.08,
+    "macro_avg_exact": 85.07
+   },
+   "T5_joint_prediction": {
+    "counts_if_ood30": {
+     "USB_ID": 21,
+     "USB_OOD": 23,
+     "Box_ID": 13,
+     "Box_OOD": 6,
+     "VGA": 13
+    },
+    "reported_avg": 62.1,
+    "macro_avg_of_rounded_cells": 62.14,
+    "macro_avg_exact": 62.13
+   },
+   "T5_wo_progressive_noise": {
+    "counts_if_ood30": {
+     "USB_ID": 21,
+     "USB_OOD": 22,
+     "Box_ID": 18,
+     "Box_OOD": 12,
+     "VGA": 17
+    },
+    "reported_avg": 74.1,
+    "macro_avg_of_rounded_cells": 74.46,
+    "macro_avg_exact": 74.47
+   },
+   "T5_full": {
+    "counts_if_ood30": {
+     "USB_ID": 23,
+     "USB_OOD": 26,
+     "Box_ID": 19,
+     "Box_OOD": 20,
+     "VGA": 17
+    },
+    "reported_avg": 85.1,
+    "macro_avg_of_rounded_cells": 85.08,
+    "macro_avg_exact": 85.07
+   }
+  },
+  "T5_wo_PN_avg_74.1_single_cell_alternatives": [],
+  "T5_wo_PN_avg_recomputed": 74.46,
+  "ablation_tests_ood30_assumed": {
+   "wo_Ldistill": {
+    "per_column": {
+     "USB_ID": {
+      "full": "23/25",
+      "variant": "11/25",
+      "diff_pp": 48.0,
+      "p": 0.0006
+     },
+     "USB_OOD": {
+      "full": "26/30",
+      "variant": "9/30",
+      "diff_pp": 56.7,
+      "p": 0.0
+     },
+     "Box_ID": {
+      "full": "19/20",
+      "variant": "17/20",
+      "diff_pp": 10.0,
+      "p": 0.605
+     },
+     "Box_OOD": {
+      "full": "20/30",
+      "variant": "9/30",
+      "diff_pp": 36.7,
+      "p": 0.0092
+     },
+     "VGA": {
+      "full": "17/20",
+      "variant": "5/20",
+      "diff_pp": 60.0,
+      "p": 0.0003
+     }
+    },
+    "stratified_all": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 9.083832
+    },
+    "stratified_ID": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 11.483871
+    },
+    "stratified_OOD": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 7.666667
+    },
+    "pooled_ID": "59/65 vs 33/65",
+    "pooled_OOD": "46/60 vs 18/60",
+    "drop_ID_pp_mean": 39.33,
+    "drop_OOD_pp_mean": 46.67
+   },
+   "wo_LT": {
+    "per_column": {
+     "USB_ID": {
+      "full": "23/25",
+      "variant": "15/25",
+      "diff_pp": 32.0,
+      "p": 0.0181
+     },
+     "USB_OOD": {
+      "full": "26/30",
+      "variant": "11/30",
+      "diff_pp": 50.0,
+      "p": 0.0001
+     },
+     "Box_ID": {
+      "full": "19/20",
+      "variant": "16/20",
+      "diff_pp": 15.0,
+      "p": 0.3416
+     },
+     "Box_OOD": {
+      "full": "20/30",
+      "variant": "5/30",
+      "diff_pp": 50.0,
+      "p": 0.0002
+     },
+     "VGA": {
+      "full": "17/20",
+      "variant": "2/20",
+      "diff_pp": 75.0,
+      "p": 0.0
+     }
+    },
+    "stratified_all": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 11.306748
+    },
+    "stratified_ID": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 12.304348
+    },
+    "stratified_OOD": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 10.574468
+    },
+    "pooled_ID": "59/65 vs 33/65",
+    "pooled_OOD": "46/60 vs 16/60",
+    "drop_ID_pp_mean": 40.67,
+    "drop_OOD_pp_mean": 50.0
+   },
+   "wo_stopgrad": {
+    "per_column": {
+     "USB_ID": {
+      "full": "23/25",
+      "variant": "17/25",
+      "diff_pp": 24.0,
+      "p": 0.0738
+     },
+     "USB_OOD": {
+      "full": "26/30",
+      "variant": "15/30",
+      "diff_pp": 36.7,
+      "p": 0.0048
+     },
+     "Box_ID": {
+      "full": "19/20",
+      "variant": "12/20",
+      "diff_pp": 35.0,
+      "p": 0.0197
+     },
+     "Box_OOD": {
+      "full": "20/30",
+      "variant": "5/30",
+      "diff_pp": 50.0,
+      "p": 0.0002
+     },
+     "VGA": {
+      "full": "17/20",
+      "variant": "4/20",
+      "diff_pp": 65.0,
+      "p": 0.0001
+     }
+    },
+    "stratified_all": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 9.351178
+    },
+    "stratified_ID": {
+     "p_one_sided": 0.0,
+     "p_two_sided": 0.0,
+     "or_mh": 11.15625
+    },
+    "stratified_OOD": {
+     "p_one_sided": 1e-06,
+     "p_two_sided": 1e-06,
+     "or_mh": 8.090909
+    },
+    "pooled_ID": "59/65 vs 33/65",
+    "pooled_OOD": "46/60 vs 20/60",
+    "drop_ID_pp_mean": 41.33,
+    "drop_OOD_pp_mean": 43.33
+   },
+   "joint_prediction": {
+    "per_column": {
+     "USB_ID": {
+      "full": "23/25",
+      "variant": "21/25",
+      "diff_pp": 8.0,
+      "p": 0.6671
+     },
+     "USB_OOD": {
+      "full": "26/30",
+      "variant": "23/30",
+      "diff_pp": 10.0,
+      "p": 0.5062
+     },
+     "Box_ID": {
+      "full": "19/20",
+      "variant": "13/20",
+      "diff_pp": 30.0,
+      "p": 0.0436
+     },
+     "Box_OOD": {
+      "full": "20/30",
+      "variant": "6/30",
+      "diff_pp": 46.7,
+      "p": 0.0006
+     },
+     "VGA": {
+      "full": "17/20",
+      "variant": "13/20",
+      "diff_pp": 20.0,
+      "p": 0.2733
+     }
+    },
+    "stratified_all": {
+     "p_one_sided": 8e-06,
+     "p_two_sided": 1.6e-05,
+     "or_mh": 4.10271
+    },
+    "stratified_ID": {
+     "p_one_sided": 0.005798,
+     "p_two_sided": 0.011596,
+     "or_mh": 3.803738
+    },
+    "stratified_OOD": {
+     "p_one_sided": 0.000455,
+     "p_two_sided": 0.00091,
+     "or_mh": 4.355263
+    },
+    "pooled_ID": "59/65 vs 47/65",
+    "pooled_OOD": "46/60 vs 29/60",
+    "drop_ID_pp_mean": 19.33,
+    "drop_OOD_pp_mean": 28.33
+   },
+   "wo_progressive_noise": {
+    "per_column": {
+     "USB_ID": {
+      "full": "23/25",
+      "variant": "21/25",
+      "diff_pp": 8.0,
+      "p": 0.6671
+     },
+     "USB_OOD": {
+      "full": "26/30",
+      "variant": "22/30",
+      "diff_pp": 13.3,
+      "p": 0.3334
+     },
+     "Box_ID": {
+      "full": "19/20",
+      "variant": "18/20",
+      "diff_pp": 5.0,
+      "p": 1.0
+     },
+     "Box_OOD": {
+      "full": "20/30",
+      "variant": "12/30",
+      "diff_pp": 26.7,
+      "p": 0.0692
+     },
+     "VGA": {
+      "full": "17/20",
+      "variant": "17/20",
+      "diff_pp": 0.0,
+      "p": 1.0
+     }
+    },
+    "stratified_all": {
+     "p_one_sided": 0.011482,
+     "p_two_sided": 0.022963,
+     "or_mh": 2.243437
+    },
+    "stratified_ID": {
+     "p_one_sided": 0.292855,
+     "p_two_sided": 0.585711,
+     "or_mh": 1.584795
+    },
+    "stratified_OOD": {
+     "p_one_sided": 0.013126,
+     "p_two_sided": 0.026252,
+     "or_mh": 2.730769
+    },
+    "pooled_ID": "59/65 vs 56/65",
+    "pooled_OOD": "46/60 vs 34/60",
+    "drop_ID_pp_mean": 4.33,
+    "drop_OOD_pp_mean": 20.0
+   }
+  },
+  "pi0_w_force_on_ablation_columns": {
+   "values": [
+    64.0,
+    56.7,
+    70.0,
+    30.0,
+    5.0
+   ],
+   "avg": 45.13,
+   "wo_Ldistill_avg": 42.8
+  }
+ },
+ "V5_piper": {
+  "n": 20,
+  "rows": {
+   "GR00T_N1.5": {
+    "counts": [
+     3,
+     5
+    ],
+    "avg_reported": 20.0,
+    "avg": 20.0,
+    "pooled": "8/40",
+    "wilson95_pooled": [
+     10.5,
+     34.8
+    ]
+   },
+   "GR00T_N1.5_torque": {
+    "counts": [
+     5,
+     2
+    ],
+    "avg_reported": 17.5,
+    "avg": 17.5,
+    "pooled": "7/40",
+    "wilson95_pooled": [
+     8.7,
+     31.9
+    ]
+   },
+   "TA-VLA": {
+    "counts": [
+     14,
+     11
+    ],
+    "avg_reported": 62.5,
+    "avg": 62.5,
+    "pooled": "25/40",
+    "wilson95_pooled": [
+     47.0,
+     75.8
+    ]
+   },
+   "ForceLDM_RAFT": {
+    "counts": [
+     16,
+     12
+    ],
+    "avg_reported": 70.0,
+    "avg": 70.0,
+    "pooled": "28/40",
+    "wilson95_pooled": [
+     54.6,
+     81.9
+    ]
+   },
+   "ForceLDM_DPFlow": {
+    "counts": [
+     15,
+     14
+    ],
+    "avg_reported": 72.5,
+    "avg": 72.5,
+    "pooled": "29/40",
+    "wilson95_pooled": [
+     57.2,
+     83.9
+    ]
+   }
+  },
+  "ForceLDM_vs_TA-VLA": {
+   "USB_p": 0.7164,
+   "Charger_p": 1.0,
+   "stratified": {
+    "p_one_sided": 0.316523,
+    "p_two_sided": 0.633046,
+    "or_mh": 1.416667
+   }
+  },
+  "ForceLDM_vs_GR00T": {
+   "USB_p": 0.0001,
+   "Charger_p": 0.0536,
+   "stratified": {
+    "p_one_sided": 7e-06,
+    "p_two_sided": 1.5e-05,
+    "or_mh": 8.692308
+   }
+  },
+  "DPFlow_vs_RAFT": {
+   "USB_p": 1.0,
+   "Charger_p": 0.7411,
+   "stratified": {
+    "p_one_sided": 0.5,
+    "p_two_sided": 1.0,
+    "or_mh": 1.131579
+   }
+  },
+  "GR00T_torque_vs_GR00T": {
+   "USB_p": 0.6948,
+   "Charger_p": 0.4075,
+   "stratified": {
+    "p_one_sided": 0.71487,
+    "p_two_sided": 1.0,
+    "or_mh": 0.851852
+   }
+  }
+ },
+ "V6_horizon": {
+  "n_assumed": {
+   "Box": 20,
+   "Gear": 30
+  },
+  "rows": {
+   "16": {
+    "counts": [
+     20,
+     26
+    ],
+    "reported_avg": 93.4,
+    "avg_of_rounded": 93.35,
+    "avg_exact": 93.333,
+    "pooled": "46/50"
+   },
+   "32": {
+    "counts": [
+     20,
+     27
+    ],
+    "reported_avg": 95.0,
+    "avg_of_rounded": 95.0,
+    "avg_exact": 95.0,
+    "pooled": "47/50"
+   },
+   "50": {
+    "counts": [
+     18,
+     21
+    ],
+    "reported_avg": 80.0,
+    "avg_of_rounded": 80.0,
+    "avg_exact": 80.0,
+    "pooled": "39/50"
+   }
+  },
+  "H32_vs_H50": {
+   "Box_p": 0.4872,
+   "Gear_p": 0.1042,
+   "stratified": {
+    "p_one_sided": 0.018409,
+    "p_two_sided": 0.036818,
+    "or_mh": 4.809524
+   }
+  },
+  "H16_vs_H32": {
+   "stratified": {
+    "p_one_sided": 0.5,
+    "p_two_sided": 1.0,
+    "or_mh": 1.384615
+   }
+  },
+  "table1_vs_table10_H32": {
+   "Box": {
+    "table1": "19/20",
+    "table10": "20/20",
+    "p": 1.0
+   },
+   "Gear": {
+    "table1": "25/30",
+    "table10": "27/30",
+    "p": 0.7065
+   },
+   "avg_table1_cells": 89.15,
+   "avg_table10_H32": 95.0
+  }
+ },
+ "V7_dataset": {
+  "xarm_rows": {
+   "USB": {
+    "episodes": 100,
+    "frames": 55667,
+    "hours_reported": 0.52,
+    "hours_at_30Hz": 0.5154,
+    "frames_per_episode": 556.7,
+    "seconds_per_episode": 18.56
+   },
+   "Gear": {
+    "episodes": 80,
+    "frames": 64091,
+    "hours_reported": 0.59,
+    "hours_at_30Hz": 0.5934,
+    "frames_per_episode": 801.1,
+    "seconds_per_episode": 26.7
+   },
+   "Box": {
+    "episodes": 80,
+    "frames": 71795,
+    "hours_reported": 0.66,
+    "hours_at_30Hz": 0.6648,
+    "frames_per_episode": 897.4,
+    "seconds_per_episode": 29.91
+   },
+   "Board": {
+    "episodes": 80,
+    "frames": 70810,
+    "hours_reported": 0.66,
+    "hours_at_30Hz": 0.6556,
+    "frames_per_episode": 885.1,
+    "seconds_per_episode": 29.5
+   },
+   "VGA": {
+    "episodes": 80,
+    "frames": 69874,
+    "hours_reported": 0.65,
+    "hours_at_30Hz": 0.647,
+    "frames_per_episode": 873.4,
+    "seconds_per_episode": 29.11
+   }
+  },
+  "xarm_sum_episodes": 420,
+  "xarm_sum_frames": 332237,
+  "xarm_total_reported": [
+   420,
+   332237,
+   3.08
+  ],
+  "xarm_total_hours_at_30Hz": 3.0763,
+  "sum_of_rounded_hours": 3.08,
+  "piper_rows": {
+   "USB": {
+    "hours_at_30Hz": 0.4485,
+    "hours_reported": 0.45
+   },
+   "Charger": {
+    "hours_at_30Hz": 0.3857,
+    "hours_reported": 0.39
+   }
+  },
+  "piper_sum_frames": 90089,
+  "piper_total_reported": [
+   200,
+   90089,
+   0.83
+  ],
+  "hf_card": {
+   "episodes": 474,
+   "frames": 362339,
+   "fps": 30,
+   "revision": "ee424c789ee8e43c95d34d08ba88c9f6b39870f6",
+   "tasks_listed": [
+    "USB insertion",
+    "gear assembly",
+    "box flipping",
+    "board wiping",
+    "VGA insertion",
+    "cucumber peeling"
+   ],
+   "total_bytes": 9560254738
+  },
+  "hf_minus_table7": {
+   "episodes": 54,
+   "frames": 30102,
+   "frames_per_extra_episode": 557.4,
+   "seconds_per_extra_episode": 18.58
+  },
+  "favla_table4": {
+   "USB": [
+    80,
+    44716
+   ],
+   "Gear": [
+    80,
+    58038
+   ],
+   "Box": [
+    50,
+    47476
+   ],
+   "Board": [
+    50,
+    48020
+   ],
+   "Cucumber": [
+    50,
+    30102
+   ]
+  },
+  "favla_cucumber_frames_equals_hf_extra": true,
+  "favla_cucumber_episodes": 50
+ },
+ "V8_params": {
+  "train_cost_estimate": {
+   "param_token_products_per_sample": 1354004191232,
+   "flops_per_sample": 8124025147392,
+   "flops_total_30k_steps_batch16": 3899532070748160000,
+   "a100_bf16_peak_flops": 312000000000000.0,
+   "a100_hours": {
+    "mfu_0.25": 13.9,
+    "mfu_0.4": 8.7
+   },
+   "train_state_memory_gb_fp32_adamw": 57.0,
+   "student_inference_weights_bf16_gb": 6.5,
+   "note": "측정 전 산술. 6NT 근사, 임베딩·주의 제곱 항·VAE 부호화 제외, 활성값 메모리 제외"
+  },
+  "gemma_2b": 2508531712,
+  "siglip_so400m": 414803696,
+  "backbone": 2923335408,
+  "gemma_300m_expert": 311464960,
+  "extras": {
+   "time_mlp_student_teacher": 6295552,
+   "state_proj_x2": 67584,
+   "action_in_proj_x2": 67584,
+   "action_out_proj_x2": 65600,
+   "history_force_proj_x2": 124928,
+   "future_force_proj_teacher": 197632,
+   "student_force_query_and_unused_mask_token": 2048,
+   "force_distill_projector": 2099200,
+   "flow_distill_projector": 2099200,
+   "flow_queries_student_teacher_and_embedding": 49152,
+   "flow_vae_proj_in_out_norm": 1069056,
+   "flow_qkv_proj": 3148800
+  },
+  "extras_total": 15286336,
+  "forceldm_trainable_total": 3561551664,
+  "paper_claim": {
+   "total_B": 3.56,
+   "backbone_B": 2.92,
+   "expert_M": 311
+  },
+  "pi0_total": 3238048528,
+  "student_inference_params": 3238128400,
+  "suffix_tokens": {
+   "pi0": 33,
+   "forceldm_student": 51,
+   "forceldm_teacher": 51
+  },
+  "prefix_tokens": {
+   "images": 512,
+   "language_max": 48
+  },
+  "not_loaded_from_pi0_checkpoint_by_name": [
+   "state_proj_*",
+   "action_in_proj_*",
+   "action_out_proj_*",
+   "student/teacher_time_mlp_*"
+  ],
+  "not_loaded_param_count": 6496320
+ },
+ "V9_noise": {
+  "sigma_max": 0.3,
+  "p_start": 0.3,
+  "p_end": 0.7,
+  "steps": 30000,
+  "first_step_with_noise": 9000,
+  "first_step_at_max": 21000,
+  "fraction_of_steps_at_max": 0.3,
+  "mean_sigma_over_training": 0.15,
+  "cos_query_vs_noisy_query_mean": 0.9577,
+  "cos_theory_1_over_sqrt_1_plus_s2": 0.9578,
+  "noise_norm_over_query_norm": 0.3,
+  "seed": 0,
+  "n_draws": 2000,
+  "default_config_pi0_forceldm_sigma_max": 0.0,
+  "noise_config_pi0_forceldm_noise_sigma_max": 0.3
+ },
+ "V10_lr": {
+  "init": 2.4975024975024977e-08,
+  "at_0": 2.4975024975024977e-08,
+  "at_1000": 2.5e-05,
+  "at_15000": 1.4359062721585949e-05,
+  "at_29999": 2.5000000660125143e-06,
+  "paper": "cosine 2.5e-5 -> 2.5e-6 after 1,000 warmup steps",
+  "optax": "warmup_cosine_decay_schedule(decay_steps=30000 includes warmup)"
+ },
+ "V11_flow": {
+  "magnitude_scale_px": 25.343,
+  "flow_units": "원 해상도(640x360) 화소, 224 상자로 줄일 때 벡터 값은 그대로",
+  "resize_ratio": 2.8571,
+  "resized_content_hw": [
+   126,
+   224
+  ],
+  "padding_rows_total": 98,
+  "content_area_fraction": 0.5625,
+  "saturation_as_fraction_of_native_diagonal": 0.0345,
+  "videojam_sigma_if_on_native": 0.08,
+  "saturation_px_if_scale_on_native": 58.74,
+  "saturation_in_224_pixels": 8.87,
+  "per_frame_motion_at_saturation_native_px": 0.792,
+  "future_step": 32,
+  "fps": 30,
+  "future_window_s": 1.067
+ },
+ "V12_favla": {
+  "note": "두 논문은 학습 데이터(FAVLA 310편, ForceLDM 420편)와 미세조정(LoRA 대 전체)이 달라 직접 비교 대상이 아니다. 같은 이름의 기준선 값이 설정에 따라 얼마나 달라지는지 보는 참고 값이다.",
+  "favla_version": "arXiv:2602.23648 v3, 그림 5에 적힌 값",
+  "rows": {
+   "pi0 (FAVLA) / pi0_wo_force (ForceLDM)": {
+    "favla": [
+     52.0,
+     63.3,
+     50.0,
+     10.0
+    ],
+    "forceldm": [
+     44.0,
+     46.7,
+     55.0,
+     60.0
+    ],
+    "forceldm_minus_favla_pp": [
+     -8.0,
+     -16.6,
+     5.0,
+     50.0
+    ],
+    "max_abs_diff_pp": 50.0
+   },
+   "TA-VLA* (FAVLA) / pi0_w_force (ForceLDM)": {
+    "favla": [
+     88.0,
+     76.6,
+     50.0,
+     60.0
+    ],
+    "forceldm": [
+     64.0,
+     83.3,
+     70.0,
+     70.0
+    ],
+    "forceldm_minus_favla_pp": [
+     -24.0,
+     6.7,
+     20.0,
+     10.0
+    ],
+    "max_abs_diff_pp": 24.0
+   },
+   "TA-VLA (FAVLA) / TA-VLA (ForceLDM)": {
+    "favla": [
+     56.0,
+     80.0,
+     80.0,
+     50.0
+    ],
+    "forceldm": [
+     80.0,
+     93.3,
+     80.0,
+     75.0
+    ],
+    "forceldm_minus_favla_pp": [
+     24.0,
+     13.3,
+     0.0,
+     25.0
+    ],
+    "max_abs_diff_pp": 25.0
+   },
+   "ForceVLA (FAVLA) / ForceVLA (ForceLDM)": {
+    "favla": [
+     72.0,
+     70.0,
+     80.0,
+     50.0
+    ],
+    "forceldm": [
+     52.0,
+     66.7,
+     65.0,
+     65.0
+    ],
+    "forceldm_minus_favla_pp": [
+     -20.0,
+     -3.3,
+     -15.0,
+     15.0
+    ],
+    "max_abs_diff_pp": 20.0
+   },
+   "FAVLA (FAVLA) / Ours (ForceLDM)": {
+    "favla": [
+     88.0,
+     90.0,
+     95.0,
+     75.0
+    ],
+    "forceldm": [
+     92.0,
+     83.3,
+     95.0,
+     80.0
+    ],
+    "forceldm_minus_favla_pp": [
+     4.0,
+     -6.7,
+     0.0,
+     5.0
+    ],
+    "favla_counts": [
+     22,
+     27,
+     19,
+     15
+    ],
+    "ours_counts": [
+     23,
+     25,
+     19,
+     16
+    ],
+    "pooled_4task": "83/95 vs 83/95",
+    "stratified": {
+     "p_one_sided": 0.586899,
+     "p_two_sided": 1.0,
+     "or_mh": 1.0
+    }
+   }
+  }
+ },
+ "V13_power": {
+  "USB": {
+   "ours": "23/25",
+   "max_baseline_k_for_p_lt_005": 16,
+   "max_baseline_pct": 64.0,
+   "needed_gap_pp": 28.0
+  },
+  "Gear": {
+   "ours": "25/30",
+   "max_baseline_k_for_p_lt_005": 17,
+   "max_baseline_pct": 56.7,
+   "needed_gap_pp": 26.7
+  },
+  "Box": {
+   "ours": "19/20",
+   "max_baseline_k_for_p_lt_005": 13,
+   "max_baseline_pct": 65.0,
+   "needed_gap_pp": 30.0
+  },
+  "Board": {
+   "ours": "16/20",
+   "max_baseline_k_for_p_lt_005": 9,
+   "max_baseline_pct": 45.0,
+   "needed_gap_pp": 35.0
+  },
+  "VGA": {
+   "ours": "17/20",
+   "max_baseline_k_for_p_lt_005": 10,
+   "max_baseline_pct": 50.0,
+   "needed_gap_pp": 35.0
+  },
+  "OOD_15_if_ours_13": {
+   "max_baseline_k": 6,
+   "needed_gap_pp": 46.7
+  },
+  "n_per_arm_for_power08": {
+   "full_vs_woPN_OOD_pooled_0.767_vs_0.567": 87,
+   "full_vs_woPN_ID_pooled_0.909_vs_0.862": 752,
+   "ours_vs_seer_ID_pooled": 116,
+   "forceldm_vs_tavla_piper": 623
+  }
+ }
+}
