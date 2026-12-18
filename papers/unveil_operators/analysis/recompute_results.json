@@ -1,0 +1,811 @@
+{
+  "V1": {
+    "abstract_vs_table1": {
+      "reid_top1": [
+        97.2,
+        97.2
+      ],
+      "gender_seen": [
+        96.0,
+        96.0
+      ],
+      "gender_unseen": [
+        83.4,
+        83.4
+      ],
+      "age_height_weight_unseen": [
+        [
+          2.1,
+          3.9,
+          5.3
+        ],
+        [
+          2.1,
+          3.9,
+          5.3
+        ]
+      ]
+    },
+    "reid_chance_percent": {
+      "1/393": 0.2545,
+      "1/522": 0.1916,
+      "paper_text": 0.2
+    },
+    "reid_multiple_of_chance": {
+      "vs_1/393": 382.0,
+      "vs_1/522": 507.4,
+      "vs_0.2pct": 486.0,
+      "paper_text": "~400x"
+    },
+    "gender_pp_above_50": 33.4,
+    "linkage_eer_if_acc_at_eer_threshold": 7.6
+  },
+  "V2": {
+    "rows": {
+      "no_kinematic_encoding": {
+        "recomputed_drop": [
+          1.9,
+          2.2,
+          4.2,
+          0.7
+        ],
+        "paper_drop": [
+          1.9,
+          2.2,
+          4.2,
+          0.7
+        ],
+        "match": true
+      },
+      "no_hierarchical_graph": {
+        "recomputed_drop": [
+          2.1,
+          2.1,
+          2.5,
+          0.8
+        ],
+        "paper_drop": [
+          2.1,
+          2.1,
+          2.5,
+          0.8
+        ],
+        "match": true
+      },
+      "no_temporal_aggregation": {
+        "recomputed_drop": [
+          8.3,
+          6.5,
+          10.5,
+          4.1
+        ],
+        "paper_drop": [
+          8.3,
+          6.5,
+          10.5,
+          4.1
+        ],
+        "match": true
+      }
+    },
+    "all_match": true,
+    "full_row_equals_table1_soma": true
+  },
+  "V3": {
+    "n_bars": 35,
+    "max_abs_diff_vs_tables": 0.1,
+    "chance_percent_fig3": {
+      "Gender (unseen ops)": 50.0,
+      "Re-ID Top-1": 0.191,
+      "Re-ID Top-5": 0.957,
+      "Linkage": 50.0
+    },
+    "implied_N_for_reid_chance": 523.6,
+    "implied_N_for_top5_chance": 522.5,
+    "mean_predictor_medae_fig3": {
+      "Age MedAE (yr)": 5.109,
+      "Height MedAE (cm)": 5.618,
+      "Weight MedAE (kg)": 10.399
+    },
+    "models_worse_than_mean_predictor": {
+      "Height MedAE (cm)": {
+        "GaitGraph": 6.1
+      }
+    }
+  },
+  "V4": {
+    "age": {
+      "n": 492,
+      "min_bin": 17,
+      "max_bin_upper": 71,
+      "mean": 29.93,
+      "median": 27.0,
+      "sd": 10.1,
+      "mode_bin": 25,
+      "mode_count": 106,
+      "share_24_to_28": 0.608
+    },
+    "height": {
+      "n": 492,
+      "min_bin": 145,
+      "max_bin_upper": 199,
+      "mean": 174.73,
+      "median": 174.0,
+      "sd": 8.37,
+      "mode_bin": 169,
+      "mode_count": 55
+    },
+    "weight": {
+      "n": 492,
+      "min_bin": 38,
+      "max_bin_upper": 145,
+      "mean": 71.89,
+      "median": 69.0,
+      "sd": 15.44,
+      "mode_bin": 61,
+      "mode_count": 39
+    },
+    "gender": {
+      "F": 241.0,
+      "M": 251.0,
+      "majority_share": 0.5102
+    },
+    "total_vs_text": {
+      "figA1_total": 492,
+      "text_operators": 522,
+      "code_eligible": 492
+    }
+  },
+  "V5": {
+    "age": {
+      "population_492": {
+        "mean_predictor_medae": 4.931,
+        "median_predictor_medae": 2.0,
+        "best_constant": 25.5,
+        "best_constant_medae": 1.5,
+        "mean_predictor_mae": 6.409,
+        "median_predictor_mae": 5.431
+      },
+      "split_99_test_R": 2000,
+      "simulated": {
+        "mean_medae": {
+          "median": 4.828,
+          "p2.5": 3.766,
+          "p97.5": 5.323
+        },
+        "best_medae": {
+          "median": 1.58,
+          "p2.5": 1.5,
+          "p97.5": 2.58
+        },
+        "median_mae": {
+          "median": 5.414,
+          "p2.5": 3.889,
+          "p97.5": 7.081
+        },
+        "mean_mae": {
+          "median": 6.408,
+          "p2.5": 5.275,
+          "p97.5": 7.704
+        },
+        "best_medae_jitter": {
+          "median": 1.973,
+          "p2.5": 1.534,
+          "p97.5": 2.591
+        },
+        "best_medae_clipweighted": {
+          "median": 1.92,
+          "p2.5": 1.42,
+          "p97.5": 2.58
+        }
+      },
+      "unveil_unseen_medae": 2.1,
+      "fig3_mean_predictor_medae": 5.109,
+      "baselines_unseen_medae": {
+        "MLP": 3.2,
+        "GaitGraph": 3.3,
+        "SGN": 2.5,
+        "DSGCN": 2.2
+      },
+      "share_of_splits_where_best_constant_worse_than_unveil": 0.403,
+      "unveil_reduction_vs_fig3_mean_predictor_pct": 58.9,
+      "unveil_reduction_vs_best_constant_pct": -32.9
+    },
+    "height": {
+      "population_492": {
+        "mean_predictor_medae": 5.734,
+        "median_predictor_medae": 5.0,
+        "best_constant": 172.51,
+        "best_constant_medae": 4.51,
+        "mean_predictor_mae": 6.585,
+        "median_predictor_mae": 6.555
+      },
+      "split_99_test_R": 2000,
+      "simulated": {
+        "mean_medae": {
+          "median": 5.753,
+          "p2.5": 4.839,
+          "p97.5": 6.458
+        },
+        "best_medae": {
+          "median": 4.58,
+          "p2.5": 4.41,
+          "p97.5": 6.58
+        },
+        "median_mae": {
+          "median": 6.545,
+          "p2.5": 5.657,
+          "p97.5": 7.505
+        },
+        "mean_mae": {
+          "median": 6.579,
+          "p2.5": 5.69,
+          "p97.5": 7.534
+        },
+        "best_medae_jitter": {
+          "median": 4.715,
+          "p2.5": 4.114,
+          "p97.5": 5.987
+        },
+        "best_medae_clipweighted": {
+          "median": 4.58,
+          "p2.5": 3.58,
+          "p97.5": 6.58
+        }
+      },
+      "unveil_unseen_medae": 3.9,
+      "fig3_mean_predictor_medae": 5.618,
+      "baselines_unseen_medae": {
+        "MLP": 5.1,
+        "GaitGraph": 6.1,
+        "SGN": 4.7,
+        "DSGCN": 4.4
+      },
+      "share_of_splits_where_best_constant_worse_than_unveil": 0.991,
+      "unveil_reduction_vs_fig3_mean_predictor_pct": 30.6,
+      "unveil_reduction_vs_best_constant_pct": 14.8
+    },
+    "weight": {
+      "population_492": {
+        "mean_predictor_medae": 10.114,
+        "median_predictor_medae": 9.0,
+        "best_constant": 65.52,
+        "best_constant_medae": 8.52,
+        "mean_predictor_mae": 11.793,
+        "median_predictor_mae": 11.744
+      },
+      "split_99_test_R": 2000,
+      "simulated": {
+        "mean_medae": {
+          "median": 10.379,
+          "p2.5": 8.745,
+          "p97.5": 11.422
+        },
+        "best_medae": {
+          "median": 9.41,
+          "p2.5": 8.0,
+          "p97.5": 11.41
+        },
+        "median_mae": {
+          "median": 11.854,
+          "p2.5": 10.111,
+          "p97.5": 13.849
+        },
+        "mean_mae": {
+          "median": 11.852,
+          "p2.5": 10.153,
+          "p97.5": 13.716
+        },
+        "best_medae_jitter": {
+          "median": 9.27,
+          "p2.5": 7.954,
+          "p97.5": 11.71
+        },
+        "best_medae_clipweighted": {
+          "median": 9.09,
+          "p2.5": 7.59,
+          "p97.5": 12.41
+        }
+      },
+      "unveil_unseen_medae": 5.3,
+      "fig3_mean_predictor_medae": 10.399,
+      "baselines_unseen_medae": {
+        "MLP": 7.4,
+        "GaitGraph": 8.7,
+        "SGN": 6.9,
+        "DSGCN": 7.1
+      },
+      "share_of_splits_where_best_constant_worse_than_unveil": 1.0,
+      "unveil_reduction_vs_fig3_mean_predictor_pct": 49.0,
+      "unveil_reduction_vs_best_constant_pct": 43.7
+    }
+  },
+  "V6": {
+    "assumption": "operator-level accuracy = clip-level accuracy, one vote per operator, n = 99 (code split)",
+    "rows": {
+      "UNVEIL (SOMA)": {
+        "acc": 83.4,
+        "k_of_99": 83,
+        "wilson95_operator": [
+          75.3,
+          89.8
+        ]
+      },
+      "OmniRetarget": {
+        "acc": 80.9,
+        "k_of_99": 80,
+        "wilson95_operator": [
+          72.0,
+          87.4
+        ],
+        "fisher_p_vs_unveil": 0.7099
+      },
+      "GMR": {
+        "acc": 76.1,
+        "k_of_99": 75,
+        "wilson95_operator": [
+          66.5,
+          83.1
+        ],
+        "fisher_p_vs_unveil": 0.215
+      },
+      "MLP": {
+        "acc": 79.4,
+        "k_of_99": 79,
+        "wilson95_operator": [
+          70.8,
+          86.5
+        ],
+        "fisher_p_vs_unveil": 0.5809
+      },
+      "GaitGraph": {
+        "acc": 74.8,
+        "k_of_99": 74,
+        "wilson95_operator": [
+          65.4,
+          82.3
+        ],
+        "fisher_p_vs_unveil": 0.1601
+      },
+      "SGN": {
+        "acc": 78.2,
+        "k_of_99": 77,
+        "wilson95_operator": [
+          68.6,
+          84.8
+        ],
+        "fisher_p_vs_unveil": 0.3671
+      },
+      "DSGCN": {
+        "acc": 79.0,
+        "k_of_99": 78,
+        "wilson95_operator": [
+          69.7,
+          85.7
+        ],
+        "fisher_p_vs_unveil": 0.4662
+      },
+      "w/o kinematic encoding": {
+        "acc": 81.2,
+        "k_of_99": 80,
+        "wilson95_operator": [
+          72.0,
+          87.4
+        ],
+        "fisher_p_vs_unveil": 0.7099
+      },
+      "w/o hierarchical graph": {
+        "acc": 81.3,
+        "k_of_99": 80,
+        "wilson95_operator": [
+          72.0,
+          87.4
+        ],
+        "fisher_p_vs_unveil": 0.7099
+      },
+      "w/o temporal aggregation": {
+        "acc": 76.9,
+        "k_of_99": 76,
+        "wilson95_operator": [
+          67.5,
+          84.0
+        ],
+        "fisher_p_vs_unveil": 0.2836
+      },
+      "anonymized (Tab. 4)": {
+        "acc": 51.8,
+        "k_of_99": 51,
+        "wilson95_operator": [
+          41.8,
+          61.1
+        ],
+        "fisher_p_vs_unveil": 0.0
+      }
+    },
+    "clip_level_if_independent": {
+      "n": 15002,
+      "wilson95": [
+        82.8,
+        83.99
+      ]
+    },
+    "n20_acc51.8": {
+      "k": 10,
+      "wilson95": [
+        29.9,
+        70.1
+      ]
+    },
+    "n20_acc83.4": {
+      "k": 17,
+      "wilson95": [
+        64.0,
+        94.8
+      ]
+    },
+    "unveil_minus_mlp_needed_for_p05": 12.5
+  },
+  "V7": {
+    "UNVEIL": {
+      "seen_gender": 96.0,
+      "seen_reid_top1": 97.2,
+      "gender_minus_reid": -1.2,
+      "lookup_gender_lower_bound": 97.2,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 1.9,
+        "height": 1.9,
+        "age": 1.6
+      }
+    },
+    "OmniRetarget": {
+      "seen_gender": 94.6,
+      "seen_reid_top1": 90.5,
+      "gender_minus_reid": 4.1,
+      "lookup_gender_lower_bound": 90.5,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 4.3,
+        "height": 3.2,
+        "age": 1.7
+      }
+    },
+    "GMR": {
+      "seen_gender": 91.0,
+      "seen_reid_top1": 90.8,
+      "gender_minus_reid": 0.2,
+      "lookup_gender_lower_bound": 90.8,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 4.2,
+        "height": 4.1,
+        "age": 1.9
+      }
+    },
+    "MLP": {
+      "seen_gender": 87.6,
+      "seen_reid_top1": 85.3,
+      "gender_minus_reid": 2.3,
+      "lookup_gender_lower_bound": 85.3,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 4.9,
+        "height": 2.8,
+        "age": 2.1
+      }
+    },
+    "GaitGraph": {
+      "seen_gender": 83.4,
+      "seen_reid_top1": 88.4,
+      "gender_minus_reid": -5.0,
+      "lookup_gender_lower_bound": 88.4,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 6.9,
+        "height": 5.3,
+        "age": 2.7
+      }
+    },
+    "SGN": {
+      "seen_gender": 81.4,
+      "seen_reid_top1": 80.0,
+      "gender_minus_reid": 1.4,
+      "lookup_gender_lower_bound": 80.0,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 3.0,
+        "height": 3.1,
+        "age": 2.2
+      }
+    },
+    "DSGCN": {
+      "seen_gender": 82.8,
+      "seen_reid_top1": 95.9,
+      "gender_minus_reid": -13.1,
+      "lookup_gender_lower_bound": 95.9,
+      "lookup_regression_medae_if_top1_over_50": 0.0,
+      "seen_medae_reported": {
+        "weight": 4.8,
+        "height": 2.8,
+        "age": 1.7
+      }
+    }
+  },
+  "V8": {
+    "actor_partition_reproduced_from_code_fractions": true,
+    "per_actor_originals": {
+      "seen_val": 153.9,
+      "unseen_test": 151.5
+    },
+    "A_code_as_written": {
+      "test_mirrors_plus_skipped_rows": 15361,
+      "skipped_rows_if_every_test_original_has_mirror": 359,
+      "pure_train_originals_per_actor_if_full_mirror": 138.4
+    },
+    "B_train_excludes_seen_val": {
+      "rows_left_for_all_unused_mirrors_and_skipped": 128,
+      "pure_train_originals_per_actor_if_full_mirror": 190.2,
+      "total_if_every_original_has_mirror": 172327
+    },
+    "seen_ops_eval_rows_approx": 3047,
+    "train_rows_per_epoch_in_code": 124043
+  },
+  "V9": {
+    "acc_ratio": 0.5,
+    "jerk_ratio": 0.3325,
+    "action_drop_pp": 8.7,
+    "tracking_drop_pp": 19.5,
+    "tableA4_deltas_match": true,
+    "tableA4_overall_vs_unweighted_mean_of_six": {
+      "original": [
+        91.8,
+        91.77
+      ],
+      "anonymized": [
+        72.3,
+        72.33
+      ]
+    },
+    "tableA4_overall_delta_match": true,
+    "regression_increase_pct": {
+      "age": 157.1,
+      "height": 97.4,
+      "weight": 60.4
+    },
+    "original_row_protocols": {
+      "reid": "seen-ops (Tab.1)",
+      "linkage": "seen-ops (Tab.1)",
+      "gender": "unseen-ops (Tab.1)",
+      "age/height/weight": "unseen-ops (Tab.1)"
+    },
+    "reid_chance_by_gallery": {
+      "393-way classifier": 0.25,
+      "10 val actors (code subset)": 10.0,
+      "20 actors": 5.0
+    }
+  },
+  "V10": {
+    "gaps_match": true,
+    "implied_overall_0.9mid_0.1tails": {
+      "BC-RNN / original": {
+        "Age": 47.64,
+        "Height": 44.73,
+        "Weight": 44.34
+      },
+      "BC-RNN / anonymized": {
+        "Age": 42.39,
+        "Height": 40.99,
+        "Weight": 40.34
+      },
+      "BC-Trans. / original": {
+        "Age": 72.26,
+        "Height": 69.71,
+        "Weight": 68.79
+      },
+      "BC-Trans. / anonymized": {
+        "Age": 69.27,
+        "Height": 67.36,
+        "Weight": 66.13
+      }
+    },
+    "implied_overall_spread_across_attributes": {
+      "BC-RNN / original": 3.3,
+      "BC-RNN / anonymized": 2.05,
+      "BC-Trans. / original": 3.47,
+      "BC-Trans. / anonymized": 3.14
+    },
+    "shifts": {
+      "BC-RNN": {
+        "Age": {
+          "gap_change": -8.5,
+          "mid_change": -6.1,
+          "tails_change": 2.4,
+          "share_of_gap_reduction_from_mid_drop": 0.72
+        },
+        "Height": {
+          "gap_change": -5.6,
+          "mid_change": -4.3,
+          "tails_change": 1.3,
+          "share_of_gap_reduction_from_mid_drop": 0.77
+        },
+        "Weight": {
+          "gap_change": -8.0,
+          "mid_change": -4.8,
+          "tails_change": 3.2,
+          "share_of_gap_reduction_from_mid_drop": 0.6
+        }
+      },
+      "BC-Trans.": {
+        "Age": {
+          "gap_change": -6.1,
+          "mid_change": -3.6,
+          "tails_change": 2.5,
+          "share_of_gap_reduction_from_mid_drop": 0.59
+        },
+        "Height": {
+          "gap_change": -7.5,
+          "mid_change": -3.1,
+          "tails_change": 4.4,
+          "share_of_gap_reduction_from_mid_drop": 0.41
+        },
+        "Weight": {
+          "gap_change": -1.4,
+          "mid_change": -2.8,
+          "tails_change": -1.4,
+          "share_of_gap_reduction_from_mid_drop": 2.0
+        }
+      }
+    }
+  },
+  "V11": {
+    "believed_conceals_73_of_100_wilson95": [
+      63.6,
+      80.7
+    ],
+    "withdrew_63pct_feasible_W_count": 56,
+    "withdrew_63pct_smallest_W": [
+      8,
+      [
+        5
+      ]
+    ],
+    "withdrew_examples": {
+      "30": {
+        "k": 19,
+        "wilson95": [
+          45.5,
+          78.1
+        ]
+      },
+      "46": {
+        "k": 29,
+        "wilson95": [
+          48.6,
+          75.5
+        ]
+      },
+      "60": {
+        "k": 38,
+        "wilson95": [
+          50.7,
+          74.4
+        ]
+      },
+      "73": {
+        "k": 46,
+        "wilson95": [
+          51.5,
+          73.2
+        ]
+      }
+    },
+    "guarantee_75pct_feasible_U_count": 50,
+    "guarantee_75pct_smallest_U": [
+      4,
+      [
+        3
+      ]
+    ]
+  },
+  "V12": {
+    "max_r2": 0.0961,
+    "rows": {
+      "Age:waist_rom": {
+        "r": -0.3,
+        "r_partial": -0.25,
+        "r2": 0.09,
+        "shrink_pct": 16.7,
+        "p_single_activity_n30": 0.107,
+        "p_single_activity_n100": 0.0024
+      },
+      "Age:hip_peak_vel": {
+        "r": -0.29,
+        "r_partial": -0.28,
+        "r2": 0.084,
+        "shrink_pct": 3.4,
+        "p_single_activity_n30": 0.12,
+        "p_single_activity_n100": 0.0034
+      },
+      "Age:waist_mean_vel": {
+        "r": -0.27,
+        "r_partial": -0.23,
+        "r2": 0.073,
+        "shrink_pct": 14.8,
+        "p_single_activity_n30": 0.149,
+        "p_single_activity_n100": 0.0066
+      },
+      "Height:root_translate_rom": {
+        "r": -0.25,
+        "r_partial": -0.25,
+        "r2": 0.062,
+        "shrink_pct": 0.0,
+        "p_single_activity_n30": 0.183,
+        "p_single_activity_n100": 0.0121
+      },
+      "Height:root_translate_peak_vel": {
+        "r": -0.19,
+        "r_partial": -0.18,
+        "r2": 0.036,
+        "shrink_pct": 5.3,
+        "p_single_activity_n30": 0.315,
+        "p_single_activity_n100": 0.0583
+      },
+      "Height:ankle_peak_vel": {
+        "r": -0.16,
+        "r_partial": -0.14,
+        "r2": 0.026,
+        "shrink_pct": 12.5,
+        "p_single_activity_n30": 0.398,
+        "p_single_activity_n100": 0.1118
+      },
+      "Weight:root_translate_peak_vel": {
+        "r": -0.25,
+        "r_partial": -0.2,
+        "r2": 0.062,
+        "shrink_pct": 20.0,
+        "p_single_activity_n30": 0.183,
+        "p_single_activity_n100": 0.0121
+      },
+      "Weight:waist_rom": {
+        "r": -0.2,
+        "r_partial": -0.14,
+        "r2": 0.04,
+        "shrink_pct": 30.0,
+        "p_single_activity_n30": 0.289,
+        "p_single_activity_n100": 0.046
+      },
+      "Weight:wrist_mean_vel": {
+        "r": -0.15,
+        "r_partial": -0.08,
+        "r2": 0.022,
+        "shrink_pct": 46.7,
+        "p_single_activity_n30": 0.429,
+        "p_single_activity_n100": 0.1363
+      },
+      "Gender:ankle_rom": {
+        "r": -0.31,
+        "r_partial": -0.18,
+        "r2": 0.096,
+        "shrink_pct": 41.9,
+        "p_single_activity_n30": 0.095,
+        "p_single_activity_n100": 0.0017
+      },
+      "Gender:wrist_rom": {
+        "r": -0.14,
+        "r_partial": -0.13,
+        "r2": 0.02,
+        "shrink_pct": 7.1,
+        "p_single_activity_n30": 0.461,
+        "p_single_activity_n100": 0.1648
+      },
+      "Gender:shoulder_rom": {
+        "r": -0.11,
+        "r_partial": -0.1,
+        "r2": 0.012,
+        "shrink_pct": 9.1,
+        "p_single_activity_n30": 0.563,
+        "p_single_activity_n100": 0.2759
+      }
+    }
+  }
+}

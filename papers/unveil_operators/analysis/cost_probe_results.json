@@ -1,0 +1,34 @@
+{
+  "threads": 4,
+  "torch": "2.15.0",
+  "K1_params": {
+    "reid_head_393": 4422165,
+    "gender_head_2": 4271630
+  },
+  "K2_cpu_timing": {
+    "batch": 8,
+    "T": 256,
+    "step_seconds_b8": 0.792,
+    "all_steps_s": [
+      0.855,
+      0.758,
+      0.823,
+      0.797
+    ],
+    "assumed_linear_in_batch_step_b32_s": 3.17,
+    "clips_per_epoch": 124043,
+    "iters_per_epoch_b32": 3876,
+    "epoch_hours_cpu_est": 3.41,
+    "paper_epoch_seconds_rtx4090": 2000,
+    "slowdown_vs_4090": 6.1,
+    "days_for_100_epochs_cpu_est": 14.2
+  },
+  "K3_memory": {
+    "assumed_total_hours": 288.0,
+    "train_fraction_of_clips": 0.872,
+    "train_frames_30fps": 27128627,
+    "preloaded_streams_GB": 11.4,
+    "g1_cache_120fps_float32_GB_all_clips": 17.4,
+    "g1_tar_gz_GB": 23.5
+  }
+}
