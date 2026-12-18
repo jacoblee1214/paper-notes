@@ -1,0 +1,341 @@
+{
+ "V1_table1": {
+  "Platformer": {
+   "loss": {
+    "ZoBG": 9.29,
+    "FoBG": 100.7,
+    "CFoBG": 9.29
+   },
+   "auc": {
+    "ZoBG": 80.0,
+    "FoBG": 0.0,
+    "CFoBG": 80.0
+   },
+   "ZoBG_over_CFoBG": 1.0,
+   "FoBG_loss_over_CFoBG_loss": 10.839612486544674
+  },
+  "Hopper": {
+   "loss": {
+    "ZoBG": 0.085,
+    "FoBG": 0.055,
+    "CFoBG": 0.056
+   },
+   "auc": {
+    "ZoBG": 9.05,
+    "FoBG": 0.0014,
+    "CFoBG": 0.0026
+   },
+   "ZoBG_over_CFoBG": 3480.7692307692314,
+   "ZoBG_over_FoBG": 6464.285714285715,
+   "CFoBG_over_FoBG": 1.857142857142857,
+   "orders_ZoBG_over_CFoBG": 3.5416752312343855,
+   "orders_ZoBG_over_FoBG": 3.810520543526965,
+   "loss_rel_diff_CFoBG_vs_FoBG_percent": 1.81818181818182,
+   "loss_rel_diff_ZoBG_vs_CFoBG_percent": 51.78571428571429
+  },
+  "Hopper land&jump": {
+   "loss": {
+    "ZoBG": 0.153,
+    "FoBG": 0.107,
+    "CFoBG": 0.105
+   },
+   "auc": {
+    "ZoBG": 16.0,
+    "FoBG": 0.00085,
+    "CFoBG": 0.0018
+   },
+   "ZoBG_over_CFoBG": 8888.888888888889,
+   "ZoBG_over_FoBG": 18823.529411764706,
+   "CFoBG_over_FoBG": 2.1176470588235294,
+   "orders_ZoBG_over_CFoBG": 3.9488474775526186,
+   "orders_ZoBG_over_FoBG": 4.274701056941632,
+   "loss_rel_diff_CFoBG_vs_FoBG_percent": -1.8691588785046747,
+   "loss_rel_diff_ZoBG_vs_CFoBG_percent": 45.714285714285715
+  }
+ },
+ "V2_table2": {
+  "Tennis": {
+   "best_median": 3.211,
+   "estimators_at_best": [
+    "ZoBG",
+    "AoBG",
+    "CFoBG"
+   ],
+   "AoBG_identical_to_ZoBG": true,
+   "CFoBG_identical_to_ZoBG": true,
+   "CFoBG_identical_to_FoBG": false,
+   "CFoBG_minus_ZoBG": 0.0,
+   "CFoBG_minus_ZoBG_percent": 0.0,
+   "IQR_overlap_CFoBG_ZoBG": true,
+   "approx_test_assuming_normal_independent": {
+    "sd_ZoBG": 0.0037064492216455844,
+    "sd_CFoBG": 0.0037064492216455844,
+    "se_median_diff": 0.0006569436092372728,
+    "z": 0.0,
+    "two_sided_p": 1.0,
+    "effect_in_sd": 0.0
+   }
+  },
+  "Friction": {
+   "best_median": 8.853,
+   "estimators_at_best": [
+    "CFoBG"
+   ],
+   "AoBG_identical_to_ZoBG": true,
+   "CFoBG_identical_to_ZoBG": false,
+   "CFoBG_identical_to_FoBG": false,
+   "CFoBG_minus_ZoBG": -0.005,
+   "CFoBG_minus_ZoBG_percent": -0.05644615037255341,
+   "IQR_overlap_CFoBG_ZoBG": true,
+   "approx_test_assuming_normal_independent": {
+    "sd_ZoBG": 0.003706449221644926,
+    "sd_CFoBG": 0.005189028910303687,
+    "se_median_diff": 0.0007992063941574104,
+    "z": -6.25620620224416,
+    "two_sided_p": 3.944551349956659e-10,
+    "effect_in_sd": -0.9635714285716241
+   }
+  },
+  "Pushing (soft; N=4)": {
+   "best_median": 7.028,
+   "estimators_at_best": [
+    "FoBG",
+    "CFoBG"
+   ],
+   "AoBG_identical_to_ZoBG": true,
+   "CFoBG_identical_to_ZoBG": false,
+   "CFoBG_identical_to_FoBG": true,
+   "CFoBG_minus_ZoBG": -0.036,
+   "CFoBG_minus_ZoBG_percent": -0.5096262740656919,
+   "IQR_overlap_CFoBG_ZoBG": false,
+   "approx_test_assuming_normal_independent": {
+    "sd_ZoBG": 0.007412898443291827,
+    "sd_CFoBG": 0.0,
+    "se_median_diff": 0.0009290585618977647,
+    "z": -38.748902896351524,
+    "two_sided_p": 0.0,
+    "effect_in_sd": -4.856399999999737
+   }
+  },
+  "Pushing (soft; N=100)": {
+   "best_median": 7.028,
+   "estimators_at_best": [
+    "FoBG",
+    "CFoBG"
+   ],
+   "AoBG_identical_to_ZoBG": true,
+   "CFoBG_identical_to_ZoBG": false,
+   "CFoBG_identical_to_FoBG": true,
+   "CFoBG_minus_ZoBG": -0.001,
+   "CFoBG_minus_ZoBG_percent": -0.014226774790159822,
+   "IQR_overlap_CFoBG_ZoBG": false
+  }
+ },
+ "V3_closed_forms": {
+  "heaviside_grad_at_0_sigma1": 0.3989422804014327,
+  "composition_HH_p": 0.022750131948179198,
+  "composition_Hp_Hp": 0.5090752066718985,
+  "composition_ratio": 22.376802377739274,
+  "kappa_n": {
+   "1": 0.09084505690810465,
+   "2": 0.3408450569081046,
+   "3": 0.5908450569081046,
+   "6": 1.3408450569081047,
+   "12": 2.8408450569081047
+  },
+  "relative_sd_at_jump_1d_sigma_to_0": {
+   "2": 0.5342266966349101,
+   "4": 0.3777553198814335,
+   "16": 0.18887765994071676,
+   "100": 0.0755510639762867
+  },
+  "note_rel_sd": "1차원 순수 계단, σ→0에서 sqrt(Var)/|∇f_p| = sqrt((π/2 - 1)/N), σ와 무관"
+ },
+ "V4_N_dependence": {
+  "theory_1d_cubic_CFoBG_over_FoBG": {
+   "2": 6.333333333333334,
+   "4": 3.666666666666667,
+   "8": 2.904761904761905,
+   "16": 2.6,
+   "32": 2.4623655913978495
+  },
+  "fig9_jump": {
+   "N": [
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ],
+   "ratio": [
+    5.511362692007901,
+    2.4430755715643855,
+    1.6212563978066243,
+    1.3469361300949103,
+    1.2134538515709847
+   ],
+   "fit": {
+    "a": 1.0196949751154005,
+    "b": 4.467996838913145,
+    "max_abs_resid": 0.06595168318872968
+   }
+  },
+  "fig9_land_jump": {
+   "N": [
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0
+   ],
+   "ratio": [
+    5.4898950914052085,
+    2.5904495415231055,
+    1.482478533831015,
+    1.4593343976399877,
+    1.1484887349107786
+   ],
+   "fit": {
+    "a": 1.0254562170913968,
+    "b": 4.471650823306391,
+    "max_abs_resid": 0.18178494373272347
+   }
+  },
+  "general_formula": "Var(CFoBG) = [E‖β‖² + ((n+1) tr Σ_a + τ)/(N-1)] / N,  Var(FoBG_anti) = tr Σ_a / N"
+ },
+ "V5_equal_cost": {
+  "fig9_jump": {
+   "var_ratio_ZoBG_over_CFoBG_N4": 2388.849863275831,
+   "equal_cost": {
+    "1": 2388.849863275831,
+    "2": 1194.4249316379155,
+    "3": 796.2832877586103,
+    "5": 477.7699726551662
+   }
+  },
+  "fig9_land_jump": {
+   "var_ratio_ZoBG_over_CFoBG_N4": 6800.2825409594425,
+   "equal_cost": {
+    "1": 6800.2825409594425,
+    "2": 3400.1412704797212,
+    "3": 2266.760846986481,
+    "5": 1360.0565081918885
+   }
+  }
+ },
+ "V6_fig9_samples": {
+  "fig9_jump": {
+   "ZoBG_pairs_to_match_CFoBG_N4": 9555.399453103324,
+   "ZoBG_pairs_to_match_FoBG_N4": 23344.56298041642,
+   "function_evals_CFoBG_match": 19110.798906206648
+  },
+  "fig9_land_jump": {
+   "ZoBG_pairs_to_match_CFoBG_N4": 27201.13016383777,
+   "ZoBG_pairs_to_match_FoBG_N4": 70463.15516182387,
+   "function_evals_CFoBG_match": 54402.26032767554
+  }
+ },
+ "V7_sigma_grid": {
+  "sigma_grid_read": [
+   0.3460191810958088,
+   0.20354106538819275,
+   0.11973030749660936,
+   0.07042975090010614,
+   0.04142934067364128,
+   0.024370244771801983,
+   0.014335464204367746,
+   0.00843264135748415
+  ],
+  "ratio": 0.5882364368454442,
+  "one_over_1p7": 0.5882352941176471,
+  "sigma_1_over_1p7_pow": [
+   1.0,
+   0.5882352941176471,
+   0.34602076124567477,
+   0.20354162426216163,
+   0.11973036721303627,
+   0.07042962777237427,
+   0.04142919280727898,
+   0.024370113416046463,
+   0.014335360832968507,
+   0.008432565195863828
+  ],
+  "levels_from_1": 9.000015928185508,
+  "last_level": 0.00843264135748415,
+  "text_says": "annealed from 1 to 0.01"
+ },
+ "V8_fig3": {
+  "Cylinder": {
+   "ZoBG_time_to_1e-2_us": 780.0702006948384,
+   "ZoBG_time_range_us": [
+    10.749908240519424,
+    20066.075639636263
+   ],
+   "ZoBG_err_range": [
+    0.0017734310905701254,
+    0.1403623527656907
+   ],
+   "ZoBG_slope_err_vs_time": -0.5761383502958659,
+   "QFoBG_time_to_1e-5_us": 0.45912287265699464,
+   "QFoBG_time_range_us": [
+    0.25999689683246563,
+    0.6082242257717929
+   ],
+   "QFoBG_points_clipped_below_axes": 1
+  },
+  "Suction cup": {
+   "ZoBG_time_to_1e-2_us": 803.0322103250681,
+   "ZoBG_time_range_us": [
+    6.5748950909955415,
+    20129.80960522994
+   ],
+   "ZoBG_err_range": [
+    0.002535783768723433,
+    0.12409753139457542
+   ],
+   "ZoBG_slope_err_vs_time": -0.4985598701834603,
+   "QFoBG_time_to_1e-5_us": 3.105880767810496,
+   "QFoBG_time_range_us": [
+    2.710976047673387,
+    3.179406867391839
+   ],
+   "QFoBG_points_clipped_below_axes": 1
+  },
+  "Rubik's cube": {
+   "ZoBG_time_to_1e-2_us": 1311.9348922640309,
+   "ZoBG_time_range_us": [
+    6.412851644136525,
+    20430.104035350654
+   ],
+   "ZoBG_err_range": [
+    0.002442676449008766,
+    0.17563644928748007
+   ],
+   "ZoBG_slope_err_vs_time": -0.5171732048859291,
+   "QFoBG_time_to_1e-5_us": 3.140285306042613,
+   "QFoBG_time_range_us": [
+    2.7719699097516326,
+    3.1944027091800153
+   ],
+   "QFoBG_points_clipped_below_axes": 1
+  },
+  "Elephant": {
+   "ZoBG_time_to_1e-2_us": null,
+   "ZoBG_time_range_us": [
+    6.536941130391429,
+    20222.58810643658
+   ],
+   "ZoBG_err_range": [
+    0.010307272706737338,
+    0.5367911561775461
+   ],
+   "ZoBG_slope_err_vs_time": -0.5060072445153974,
+   "QFoBG_time_to_1e-5_us": 3.9883594350995124,
+   "QFoBG_time_range_us": [
+    3.6099633412938315,
+    4.03357440536086
+   ],
+   "QFoBG_points_clipped_below_axes": 1
+  }
+ }
+}
