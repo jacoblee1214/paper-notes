@@ -1,0 +1,60 @@
+{
+ "lora": {
+  "rank": 32,
+  "alpha": 64,
+  "tensors": 496,
+  "elements": 86556672,
+  "per_layer": {
+   "linear": 2754560,
+   "full": 2555904
+  },
+  "loader_assert": {
+   "tensors": 496,
+   "elements": 86556672
+  },
+  "match": true,
+  "fp32_MB": 346.2,
+  "share_of_base_percent": 0.897
+ },
+ "mtp": {
+  "computed_one_layer": 424699392,
+  "rewarder_minus_captioner": 424699392,
+  "match": true,
+  "note": "Rewarder는 BF16+F32 합(U8 1,024개 제외), Captioner는 F32 전체. config의 mtp_num_hidden_layers는 1과 0"
+ },
+ "rewarder_fp32_elements": {
+  "computed_gdn": 10752,
+  "hf_reported": 10752,
+  "match": true
+ },
+ "visual_tokens": {
+  "768x576 (4시점, 64프레임)": {
+   "per_frame_pair": 432,
+   "clip": 13824
+  },
+  "1152x288 (3시점, 64프레임)": {
+   "per_frame_pair": 324,
+   "clip": 10368
+  },
+  "최대 (14,336 상한)": {
+   "per_frame_pair": 448,
+   "clip": 14336
+  }
+ },
+ "cell_pixels_384x288": 110592,
+ "downloads_GB": {
+  "TempSeg 경로 (Qwen3.5-9B + 어댑터)": 19.7,
+  "Captioner (F32)": 109.45,
+  "Captioner를 BF16으로 저장했을 때 (추정)": 54.7,
+  "주석 파이프라인 합 (README '약 130 GB')": 129.2,
+  "Rewarder (README '56 GB')": 55.59
+ },
+ "bf16_weight_GiB": {
+  "9B": 18.0,
+  "27B (Rewarder)": 51.7
+ },
+ "this_mac": {
+  "memory_GiB": 24,
+  "cuda": false
+ }
+}

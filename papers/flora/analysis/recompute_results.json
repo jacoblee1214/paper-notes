@@ -1,0 +1,585 @@
+{
+ "V1_averages": {
+  "checked": 99,
+  "mismatch": []
+ },
+ "V2_cross_tables": {
+  "table1_cells_checked": 126,
+  "table1_mismatch": [],
+  "fig3_cells_checked": 30,
+  "fig3_mismatch": [],
+  "fig4_mismatch_vs_table8": [],
+  "table9_rows_equal": {
+   "Pegasus 1.5": true,
+   "Flora": true,
+   "Common(G3.8) = 표 2 Gemini 3.8 Flash": true
+  }
+ },
+ "V3_text_claims": {
+  "Human joint F1 Flora - Astra (본문 7.7)": 7.7,
+  "WGO seg F1 Flora - Refiner (본문 16.9)": 16.9,
+  "WGO joint F1 Flora - Refiner (본문 7.3)": 7.3,
+  "RoboReward MAE 상대 감소 vs Astra (본문 27.8%)": 27.8,
+  "Refiner joint F1 G3.5→G3.8 (본문 27.2→36.4)": [
+   27.2,
+   36.4
+  ],
+  "WGO 분할 F1 Flora 순위 (본문: 선두)": 1,
+  "WGO 결합 F1 Flora 순위 (본문: Astra 다음)": 2,
+  "WGO 캡션 정확도 Flora 순위 (본문: Astra, Gemini 3.8 Flash 아래)": 3,
+  "Robot200 세 지표 Flora 순위 (본문: Astra 다음)": [
+   2,
+   2,
+   2
+  ],
+  "Human100 세 지표 Flora 순위 (본문: 셋 모두 선두)": [
+   1,
+   1,
+   1
+  ],
+  "Dex 분할 F1 Flora 순위": 2,
+  "DenseRewardBench 네 지표 최고 (본문: 모두 Flora)": {
+   "macro": "Flora",
+   "balanced": "Flora",
+   "bad_action": "Flora",
+   "failure": "Flora"
+  },
+  "실패 재현율 기준선 최대 (본문: 11.7 이하)": 11.7,
+  "RubricBench L1에서 Flora가 앞선 일반 모델 수 (본문: 10개 중 9)": "9/10",
+  "표 4 전용 보상 모델 대비 (본문: 모두 넘음)": {
+   "MAE": {
+    "best_specialized": 66.5,
+    "flora": 40.0,
+    "flora_better": true
+   },
+   "OOD Kendall": {
+    "best_specialized": 67.5,
+    "flora": 72.0,
+    "flora_better": true
+   },
+   "ID VOC": {
+    "best_specialized": 92.0,
+    "flora": 98.9,
+    "flora_better": true
+   },
+   "OOD VOC": {
+    "best_specialized": 94.0,
+    "flora": 99.6,
+    "flora_better": true
+   }
+  }
+ },
+ "V4_abstract_scope": {
+  "rows": [
+   {
+    "group": "WGO-Bench",
+    "metric": "Segmentation F1@0.75",
+    "kind": "공개",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 50.3,
+    "astra": 46.0,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 33.7,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "WGO-Bench",
+    "metric": "Gold-window accuracy",
+    "kind": "공개",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 64.7,
+    "astra": 77.4,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 70.9,
+    "flora_beats_all_non_astra": false
+   },
+   {
+    "group": "WGO-Bench",
+    "metric": "Joint semantic F1@0.75",
+    "kind": "공개",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 34.5,
+    "astra": 39.0,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 24.6,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Human100",
+    "metric": "Segmentation F1@0.5",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 54.6,
+    "astra": 44.2,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 33.5,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Human100",
+    "metric": "Caption point quality",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 66.5,
+    "astra": 60.3,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 46.7,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Human100",
+    "metric": "Joint point F1@0.5",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 37.4,
+    "astra": 29.7,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 17.7,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Robot200",
+    "metric": "Segmentation F1@0.5",
+    "kind": "내부",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 66.9,
+    "astra": 71.9,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 45.9,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Robot200",
+    "metric": "Caption point quality",
+    "kind": "내부",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 73.7,
+    "astra": 80.2,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 69.6,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseCaptionBench Robot200",
+    "metric": "Joint point F1@0.5",
+    "kind": "내부",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 51.0,
+    "astra": 57.9,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 33.6,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "RoboRewardBench",
+    "metric": "MAE",
+    "kind": "공개",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 40.0,
+    "astra": 55.4,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 68.2,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "RobometerBench",
+    "metric": "OOD Kendall",
+    "kind": "공개",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 72.0,
+    "astra": 82.3,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 64.2,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "RobometerBench",
+    "metric": "ID VOC",
+    "kind": "공개",
+    "leaders": [
+     "Flora",
+     "GPT-6 Astra"
+    ],
+    "flora": 98.9,
+    "astra": 98.9,
+    "vs_astra": "tie",
+    "best_other_non_astra": 97.2,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "RobometerBench",
+    "metric": "OOD VOC",
+    "kind": "공개",
+    "leaders": [
+     "GPT-6 Astra",
+     "Kimi K3"
+    ],
+    "flora": 99.6,
+    "astra": 99.7,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 99.7,
+    "flora_beats_all_non_astra": false
+   },
+   {
+    "group": "DenseRewardBench",
+    "metric": "Macro F1",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 46.2,
+    "astra": 40.7,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 38.8,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseRewardBench",
+    "metric": "Balanced accuracy",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 54.2,
+    "astra": 44.1,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 40.2,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseRewardBench",
+    "metric": "Bad-action F1",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 47.7,
+    "astra": 44.8,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 31.3,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "DenseRewardBench",
+    "metric": "Failure recall",
+    "kind": "내부",
+    "leaders": [
+     "Flora"
+    ],
+    "flora": 53.3,
+    "astra": 0.0,
+    "vs_astra": "Flora",
+    "best_other_non_astra": 11.7,
+    "flora_beats_all_non_astra": true
+   },
+   {
+    "group": "RubricBench",
+    "metric": "Pooled L1",
+    "kind": "내부",
+    "leaders": [
+     "GPT-6 Astra"
+    ],
+    "flora": 6.5,
+    "astra": 3.6,
+    "vs_astra": "Astra",
+    "best_other_non_astra": 8.4,
+    "flora_beats_all_non_astra": true
+   }
+  ],
+  "flora_vs_astra_rows": {
+   "Flora": 9,
+   "Astra": 8,
+   "tie": 1
+  },
+  "by_kind": {
+   "공개": {
+    "Flora": 2,
+    "Astra": 4,
+    "tie": 1
+   },
+   "내부": {
+    "Flora": 7,
+    "Astra": 4,
+    "tie": 0
+   }
+  },
+  "rows_flora_beats_all_non_astra": "16/18",
+  "full_table_ranks": {
+   "WGO Segmentation F1@0.75": {
+    "rank": 1,
+    "ahead_of_flora": []
+   },
+   "WGO Gold-window accuracy": {
+    "rank": 3,
+    "ahead_of_flora": [
+     "GPT-6 Astra",
+     "Gemini 3.8 Flash"
+    ]
+   },
+   "WGO Joint semantic F1@0.75": {
+    "rank": 2,
+    "ahead_of_flora": [
+     "GPT-6 Astra"
+    ]
+   },
+   "표 4 MAE": {
+    "rank": 1,
+    "ahead_of_flora": [],
+    "tied": []
+   },
+   "표 4 OOD Kendall": {
+    "rank": 2,
+    "ahead_of_flora": [
+     "GPT-6 Astra"
+    ],
+    "tied": []
+   },
+   "표 4 ID VOC": {
+    "rank": 1,
+    "ahead_of_flora": [],
+    "tied": [
+     "GPT-6 Astra"
+    ]
+   },
+   "표 4 OOD VOC": {
+    "rank": 3,
+    "ahead_of_flora": [
+     "GPT-6 Astra",
+     "Kimi K3"
+    ],
+    "tied": []
+   }
+  }
+ },
+ "V5_cost": {
+  "H_hours": 1.24543,
+  "cost_reference": 0.7224,
+  "cost_scenarios": [
+   0.5102,
+   1.26
+  ],
+  "ratio_vs_astra": 122.49,
+  "ratio_scenario_range": [
+   70.2,
+   173.4
+  ],
+  "ratio_label_in_paper": 125,
+  "label_over_calc_percent": 2.0,
+  "ratio_from_rounded_fig2": 122.9,
+  "S_needed_for_exact_125x": 1.26021,
+  "gpu_price_sensitivity": {
+   "p=5": {
+    "cost": 0.3612,
+    "ratio": 245.0
+   },
+   "p=10": {
+    "cost": 0.7224,
+    "ratio": 122.5
+   },
+   "p=15": {
+    "cost": 1.0836,
+    "ratio": 81.7
+   },
+   "p=20": {
+    "cost": 1.4448,
+    "ratio": 61.2
+   }
+  },
+  "api_cost_ratio_vs_flora_fig2": {
+   "GPT-6 Astra": 122.9,
+   "Claude Opus 5": 57.9,
+   "Gemini 3.8 Flash": 11.8
+  },
+  "quality_minus_astra_rounded": 3.4,
+  "unpriced_attempt_share": 0.015
+ },
+ "V6_throughput": {
+  "per_replica_h_per_min": 1.8456,
+  "12_replicas_h_per_min": 22.15,
+  "12_replicas_usd_per_min": 16.0,
+  "512_gpus_h_per_day_reference": 170095,
+  "512_gpus_h_per_day_scenarios": [
+   97521,
+   240845
+  ],
+  "claim_h_per_day": 200000,
+  "claim_over_reference_percent": 17.6,
+  "S_needed_for_200k": 1.4521,
+  "S_reference": 1.23495,
+  "S_scenarios": [
+   0.70804,
+   1.74862
+  ],
+  "gpu_cost_per_day_512_at_10usd": 122880,
+  "cost_per_h_at_200k": 0.6144,
+  "source_seconds_per_gpu_second_reference": 13.84
+ },
+ "V7_dense": {
+  "failure_recall_feasible_k_of_300": {
+   "GPT-6 Astra": [
+    0
+   ],
+   "GPT-5.6 Sol": [
+    3
+   ],
+   "GPT-5.6 Luna": [
+    7
+   ],
+   "Gemini 3.8 Flash": [
+    35
+   ],
+   "Gemini 3.1 Pro": [
+    9
+   ],
+   "Claude Opus 5": [
+    1
+   ],
+   "Claude Sonnet 5": [
+    1
+   ],
+   "Qwen3.5-27B": [
+    17
+   ],
+   "Qwen3.5-397B-A17B": [
+    10
+   ],
+   "Kimi K3": [
+    1
+   ],
+   "Flora": [
+    160
+   ]
+  },
+  "precision_bound": {
+   "normal_to_failure_range": [
+    414,
+    453
+   ],
+   "failure_precision_upper": [
+    0.261,
+    0.2787
+   ],
+   "failure_base_rate": 0.0617
+  },
+  "assumption": "나쁜 행동 F1 = 정상 대 비정상 이진 F1, 정상→실패 비율 10.5–11.5%",
+  "n_solutions": 295148,
+  "failure_precision_range": [
+   0.1863,
+   0.2312
+  ],
+  "predicted_failure_steps_range": [
+   692,
+   859
+  ],
+  "suboptimal_recall_range": [
+   0.3716,
+   0.4039
+  ],
+  "suboptimal_precision_range": [
+   0.2086,
+   0.2614
+  ],
+  "normal_recall_range": [
+   0.6903,
+   0.7202
+  ],
+  "normal_to_suboptimal_share_range": [
+   0.1649,
+   0.2047
+  ],
+  "wilson_failure_recall_step_level": {
+   "Flora": [
+    0.4768,
+    0.589
+   ],
+   "Gemini 3.8 Flash": [
+    0.0851,
+    0.1579
+   ],
+   "Qwen3.5-27B": [
+    0.0357,
+    0.0889
+   ]
+  },
+  "fisher_flora_vs_gemini_step_level_p": 9.32342014465151e-29,
+  "note": "시간 단계는 40개 일화 안에서 서로 독립이 아니므로 단계 단위 구간과 검정은 불확실성을 작게 잡는다"
+ },
+ "V8_rubric": {
+  "unserved_episode_error_range_x100": [
+   0.0,
+   3.65
+  ],
+  "zero_error_imputation_value": 3.6075,
+  "if_unserved_scored_error_25": 4.232,
+  "note": "일화 평균이라고 보면, 응답하지 못한 1편이 더한 오차는 0 이상 3.65 미만이어야 40편 값 3.6이 나온다"
+ },
+ "V9_workload": {
+  "mean_episode_s": 89.67,
+  "core_windows_bounds": [
+   373.6,
+   424
+  ],
+  "assumed_windows": 660,
+  "assumed_over_bounds": [
+   1.56,
+   1.77
+  ],
+  "expected_reference_intervals_in_cohort": 892.5,
+  "assumed_captions": 890
+ },
+ "V10_windows": {
+  "reported_windows": 508,
+  "expected_range": [
+   487.1,
+   527.1
+  ],
+  "midpoint": 507.1,
+  "mean_episode_s_approx": 121.5,
+  "note": "일화마다 창 수 = ceil((T-9.75)/10) + 1 (T > 9.75 s). ceil이 0–1을 더하므로 합은 위 범위 안"
+ },
+ "V11_quality_table3": {
+  "quality_full_table3": {
+   "GPT-6 Astra": 61.58,
+   "Flora": 60.18,
+   "Gemini 3.8 Flash": 42.86,
+   "GPT-5.6 Sol": 42.38,
+   "Claude Opus 5": 33.34,
+   "GPT-5.6 Luna": 31.69,
+   "Kimi K3": 31.32,
+   "Qwen3.5-397B-A17B": 29.88,
+   "Gemini 3.1 Pro": 29.63,
+   "Qwen3.5-27B": 28.28,
+   "Claude Sonnet 5": 24.46
+  },
+  "flora_rank": 2,
+  "fig2_cohort_values": {
+   "Flora": 57.1,
+   "GPT-6 Astra": 53.7,
+   "Claude Opus 5": 30.4,
+   "Gemini 3.8 Flash": 38.3
+  },
+  "note": "그림 2는 50편 부분 표본, 최대 추론 설정, 다른 기준 스냅숏. 표 3의 Astra는 xhigh(표 7)"
+ }
+}
