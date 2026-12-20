@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(456편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(457편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (24) · IROS 2026 워크숍 (2) · NeurIPS 2026 (20) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · IROS 2026 (24) · IROS 2026 워크숍 (2) · NeurIPS 2026 (21) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -258,10 +258,11 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-11 | [미분 가능 시뮬레이터의 기울기를 믿을 수 있는가: MPM 식별의 수치 신뢰도](papers/mpm_gradient_reliability/) | 미분 가능 MPM 식별에서 GPU 원자 덧셈 순서, 유한차분 검사의 롤아웃 길이, 손실 설계가 기울기를 어떻게 바꾸는지 보고한 워크숍 논문을 재계산과 CPU toy로 점검했습니다. 부호 반전은 앙상블 분산이 없어 판단할 수 없습니다. 2D 축소 MPM에서는 항복 분기가 바뀌는 섭동이 0.15 규모의 FD 불일치를 만들었고 SVD 간격은 영향이 없었습니다. 다만 논문의 0.34 원인은 확정하지 못했습니다. |
 | 2026-11-10 | [DexTouch-WM: 사람 촉각 데이터는 로봇 세계모델을 돕는가](papers/dextouch_wm/) | 사람 장갑 촉각을 로봇 세계모델에 섞는 DexTouch-WM의 스케일링 결과를 재계산하고, 정책 평가 통계와 전이 조건을 토이로 점검했습니다. |
 
-## NeurIPS 2026 (20)
+## NeurIPS 2026 (21)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
+| 2026-12-20 | [힘을 전역 조건으로 넣는 흐름 매칭 정책: ForceFlow 다시 읽기](papers/forceflow/) | NeurIPS 2026 논문 ForceFlow를 표 재계산, 그림 안 글자 값의 검정, 공식 코드 정적 대조, 직접 짠 1축 토이로 읽었습니다. ForceVLA 대비 '37%'는 평균의 %p 차이(36.67, 상대 81.5%)이고 합산 우위는 분명하지만, 과제별로 가장 강한 외부 기준선과 갈리는 과제는 여섯 중 둘입니다. 'lower cost'는 힘 MAE이고 분산이 없으며, 힘 자기 조절의 근거는 시행 간 흩어짐(분산비 6–42배)입니다. 공간 OOD는 V2F를 붙여도 ID의 11–50%이고 포인팅 몫과 힘 정책 몫은 나눌 수 없습니다. 공식 코드는 최적화·배치·사전학습 설정이 논문과 다르고, 32걸음 열린 루프로 1.15초마다 힘을 다시 읽습니다. 토이에서 AdaLN 융합의 이점은 영상에 지름길이 있을 때만 나타났습니다. |
 | 2026-12-18 | [휴머노이드 궤적에 남는 운영자 정보: UNVEIL의 두 프로토콜, 공개 분할, 상수 기준선 읽기](papers/unveil_operators/) | NeurIPS 2026 포스터 UNVEIL을 표·본문 재계산, 그림 벡터 판독, 공식 코드 정적 대조, 합성 토이로 읽었습니다. 초록의 재식별 97.2%와 성별 96.0%는 학습에 나온 운영자의 다른 시연에서, 성별 83.4%와 나이·키·몸무게 오차는 처음 보는 운영자에서 잰 값입니다. 공개 분할 코드에서는 같은 운영자 평가 행이 학습 목록에도 들어 있고, 처음 보는 운영자의 나이 MedAE 2.1년은 상수 하나로 얻는 1.6–2.0년과 비슷합니다(그림 판독 값). 몸무게와 성별 신호는 이 기준에서도 분명합니다. |
 | 2026-12-18 | [불연속을 지나는 1차 평활 기울기: Unbiased First-Order Randomized Smoothing 다시 읽기](papers/unbiased_rs_grad/) | NeurIPS 2026 포스터 'Unbiased First-Order Randomized Smoothing for Differentiable Simulators'를 정리 유도, 토이, 원문 벡터 그림 판독, 표 재계산으로 읽었습니다. 정리 1과 명제 1–3은 다시 유도되고 토이에서도 맞습니다. CFoBG는 반대 표본 ZoBG에 평균 0인 제어 변량을 더한 꼴이라 편향이 없고, 논문 설정 N = 4에서 매끄러운 곳의 분산은 FoBG의 2–4배입니다. 그림 1의 '불연속 상쇄'는 적분 규칙에 따라 달라지고, 표 1의 분산 AUC는 그림 8 곡선의 적분과 다르며, 표 2의 AoBG 열은 ZoBG 열과 같습니다. |
 | 2026-12-18 | [ForceLDM 읽기: 미래 힘·광류 증류의 표, 시행 수, 공식 코드 설정](papers/forceldm/) | NeurIPS 2026 포스터 ForceLDM을 표·본문 재계산, 공식 코드 정적 대조, 합성 토이로 읽었습니다. 평균의 우위는 과제를 묶은 검정에서 분명하지만, 과제별로 가장 강한 기준선과 갈리는 것은 VGA 하나입니다. 소거 표의 OOD 칸은 두 조건을 합친 30회로 읽히고, 잡음 주입을 뺀 효과는 OOD에서만 보입니다. 공식 코드의 기본 학습 설정은 잡음 주입을 끄고, 공개 데이터셋 카드는 표 7보다 54편 많은 여섯 과제를 적습니다. |
