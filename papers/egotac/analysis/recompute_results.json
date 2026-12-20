@@ -1,0 +1,2079 @@
+{
+ "paper": "EgoTac: In-the-wild Tactile Prediction from Egocentric Vision, arXiv:2608.15060 v2 (2026-10-16)",
+ "V1_table2": {
+  "rows": {
+   "EgoTac": {
+    "MAE": 0.004,
+    "MAE_act": 0.056,
+    "TempPearson": 0.506,
+    "MAE_act_over_threshold_0.05": 1.12
+   },
+   "w/o temporal context": {
+    "MAE": 0.005,
+    "MAE_act": 0.056,
+    "TempPearson": 0.463,
+    "MAE_act_over_threshold_0.05": 1.12
+   },
+   "w/o active-region loss": {
+    "MAE": 0.004,
+    "MAE_act": 0.097,
+    "TempPearson": 0.482,
+    "MAE_act_over_threshold_0.05": 1.94
+   },
+   "w/o force supervision": {
+    "MAE": 0.322,
+    "MAE_act": 0.108,
+    "TempPearson": 0.24,
+    "MAE_act_over_threshold_0.05": 2.16
+   }
+  },
+  "active_fraction_upper_bound": 0.0811,
+  "active_fraction_note": "MAE = a*MAE_act + (1-a)*MAE_inactive >= a*MAE_act 이므로 a <= MAE/MAE_act (반올림 폭 포함)",
+  "wo_force_supervision_inactive_error_range_N": [
+   0.322,
+   0.351
+  ],
+  "MAE_act_change_without_active_loss_pct": 73.2,
+  "temporal_pearson_gain_from_temporal_context": 0.043,
+  "MAE_act_same_with_and_without_temporal_context": true
+ },
+ "V2_contact_bounds": {
+  "assumption": "P, R, F1, IoU를 같은 단위(프레임 또는 배치)마다 계산해 평균했다고 본다. 그러면 단위마다 IoU = F1/(2-F1) <= F1, F1 <= (P+R)/2 가 성립하고 평균에도 g(평균 F1) <= 평균 IoU <= 평균 F1, 평균 F1 <= (평균 P + 평균 R)/2 가 남는다.",
+  "rows": [
+   {
+    "row": "표3 HOT3D EgoTac-i",
+    "IoU_lower_bound_g(F1)": 0.5408,
+    "IoU": 0.587,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7135,
+    "harmonic_of_means_minus_F1": 0.0069
+   },
+   {
+    "row": "표3 HOT3D EgoTac",
+    "IoU_lower_bound_g(F1)": 0.5456,
+    "IoU": 0.593,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.717,
+    "harmonic_of_means_minus_F1": 0.0075
+   },
+   {
+    "row": "표3 H2O EgoTac-i",
+    "IoU_lower_bound_g(F1)": 0.6353,
+    "IoU": 0.647,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7855,
+    "harmonic_of_means_minus_F1": 0.0038
+   },
+   {
+    "row": "표3 H2O EgoTac",
+    "IoU_lower_bound_g(F1)": 0.7391,
+    "IoU": 0.743,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.854,
+    "harmonic_of_means_minus_F1": 0.0011
+   },
+   {
+    "row": "표3 ARCTIC EgoTac-i",
+    "IoU_lower_bound_g(F1)": 0.6529,
+    "IoU": 0.676,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.8105,
+    "harmonic_of_means_minus_F1": 0.0095
+   },
+   {
+    "row": "표3 ARCTIC EgoTac",
+    "IoU_lower_bound_g(F1)": 0.6598,
+    "IoU": 0.669,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.8145,
+    "harmonic_of_means_minus_F1": 0.0111
+   },
+   {
+    "row": "표X7 TACO EgoTac-i",
+    "IoU_lower_bound_g(F1)": 0.6502,
+    "IoU": 0.657,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7935,
+    "harmonic_of_means_minus_F1": 0.0007
+   },
+   {
+    "row": "표X7 TACO EgoTac",
+    "IoU_lower_bound_g(F1)": 0.6488,
+    "IoU": 0.656,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7935,
+    "harmonic_of_means_minus_F1": 0.0013
+   },
+   {
+    "row": "표X7 HOI4D EgoTac-i",
+    "IoU_lower_bound_g(F1)": 0.5625,
+    "IoU": 0.575,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7375,
+    "harmonic_of_means_minus_F1": 0.0064
+   },
+   {
+    "row": "표X7 HOI4D EgoTac",
+    "IoU_lower_bound_g(F1)": 0.5674,
+    "IoU": 0.579,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7375,
+    "harmonic_of_means_minus_F1": 0.0047
+   },
+   {
+    "row": "표4 OAKINK2 BSTRO",
+    "IoU_lower_bound_g(F1)": 0.0718,
+    "IoU": 0.076,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.1555,
+    "harmonic_of_means_minus_F1": 0.0197
+   },
+   {
+    "row": "표4 OAKINK2 DECO",
+    "IoU_lower_bound_g(F1)": 0.1383,
+    "IoU": 0.144,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.31,
+    "harmonic_of_means_minus_F1": 0.0658
+   },
+   {
+    "row": "표4 OAKINK2 HACO",
+    "IoU_lower_bound_g(F1)": 0.25,
+    "IoU": 0.259,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.462,
+    "harmonic_of_means_minus_F1": 0.0377
+   },
+   {
+    "row": "표4 OAKINK2 EgoTac",
+    "IoU_lower_bound_g(F1)": 0.278,
+    "IoU": 0.285,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.4695,
+    "harmonic_of_means_minus_F1": 0.0328
+   },
+   {
+    "row": "표4 FPHA BSTRO",
+    "IoU_lower_bound_g(F1)": 0.0163,
+    "IoU": 0.017,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.0565,
+    "harmonic_of_means_minus_F1": 0.0147
+   },
+   {
+    "row": "표4 FPHA DECO",
+    "IoU_lower_bound_g(F1)": 0.039,
+    "IoU": 0.041,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.1265,
+    "harmonic_of_means_minus_F1": 0.0421
+   },
+   {
+    "row": "표4 FPHA HACO",
+    "IoU_lower_bound_g(F1)": 0.1547,
+    "IoU": 0.16,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.4515,
+    "harmonic_of_means_minus_F1": 0.0285
+   },
+   {
+    "row": "표4 FPHA EgoTac",
+    "IoU_lower_bound_g(F1)": 0.1696,
+    "IoU": 0.178,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.3525,
+    "harmonic_of_means_minus_F1": 0.0558
+   },
+   {
+    "row": "표5 1 datasets",
+    "IoU_lower_bound_g(F1)": 0.0638,
+    "IoU": 0.065,
+    "IoU_between_g(F1)_and_F1": true
+   },
+   {
+    "row": "표5 4 datasets",
+    "IoU_lower_bound_g(F1)": 0.2555,
+    "IoU": 0.263,
+    "IoU_between_g(F1)_and_F1": true
+   },
+   {
+    "row": "표5 6 datasets",
+    "IoU_lower_bound_g(F1)": 0.278,
+    "IoU": 0.285,
+    "IoU_between_g(F1)_and_F1": true
+   },
+   {
+    "row": "표X4 EgoTac-SC only",
+    "IoU_lower_bound_g(F1)": 0.0638,
+    "IoU": 0.07,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.215,
+    "harmonic_of_means_minus_F1": 0.0102
+   },
+   {
+    "row": "표X4 Contact-only HOI",
+    "IoU_lower_bound_g(F1)": 0.2821,
+    "IoU": 0.29,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.48,
+    "harmonic_of_means_minus_F1": 0.0381
+   },
+   {
+    "row": "표X4 EgoTac-SC + Contact-only HOI",
+    "IoU_lower_bound_g(F1)": 0.2821,
+    "IoU": 0.29,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.47,
+    "harmonic_of_means_minus_F1": 0.0281
+   },
+   {
+    "row": "표X8 HOT3D 10%",
+    "IoU_lower_bound_g(F1)": 0.355,
+    "IoU": 0.392,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.555,
+    "harmonic_of_means_minus_F1": 0.0293
+   },
+   {
+    "row": "표X8 HOT3D 20%",
+    "IoU_lower_bound_g(F1)": 0.4094,
+    "IoU": 0.454,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.603,
+    "harmonic_of_means_minus_F1": 0.022
+   },
+   {
+    "row": "표X8 HOT3D 50%",
+    "IoU_lower_bound_g(F1)": 0.4903,
+    "IoU": 0.539,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7025,
+    "harmonic_of_means_minus_F1": 0.0378
+   },
+   {
+    "row": "표X8 HOT3D 100%",
+    "IoU_lower_bound_g(F1)": 0.5408,
+    "IoU": 0.587,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7135,
+    "harmonic_of_means_minus_F1": 0.0069
+   },
+   {
+    "row": "표X8 H2O 10%",
+    "IoU_lower_bound_g(F1)": 0.297,
+    "IoU": 0.323,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.517,
+    "harmonic_of_means_minus_F1": 0.0545
+   },
+   {
+    "row": "표X8 H2O 20%",
+    "IoU_lower_bound_g(F1)": 0.4025,
+    "IoU": 0.425,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.6195,
+    "harmonic_of_means_minus_F1": 0.0454
+   },
+   {
+    "row": "표X8 H2O 50%",
+    "IoU_lower_bound_g(F1)": 0.5456,
+    "IoU": 0.567,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7225,
+    "harmonic_of_means_minus_F1": 0.0162
+   },
+   {
+    "row": "표X8 H2O 100%",
+    "IoU_lower_bound_g(F1)": 0.6353,
+    "IoU": 0.647,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7855,
+    "harmonic_of_means_minus_F1": 0.0038
+   },
+   {
+    "row": "표X8 ARCTIC 10%",
+    "IoU_lower_bound_g(F1)": 0.2353,
+    "IoU": 0.236,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.409,
+    "harmonic_of_means_minus_F1": 0.0211
+   },
+   {
+    "row": "표X8 ARCTIC 20%",
+    "IoU_lower_bound_g(F1)": 0.3158,
+    "IoU": 0.33,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.5005,
+    "harmonic_of_means_minus_F1": 0.0199
+   },
+   {
+    "row": "표X8 ARCTIC 50%",
+    "IoU_lower_bound_g(F1)": 0.4663,
+    "IoU": 0.475,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.651,
+    "harmonic_of_means_minus_F1": 0.0142
+   },
+   {
+    "row": "표X8 ARCTIC 100%",
+    "IoU_lower_bound_g(F1)": 0.6529,
+    "IoU": 0.676,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.8105,
+    "harmonic_of_means_minus_F1": 0.0095
+   },
+   {
+    "row": "표X8 TACO 10%",
+    "IoU_lower_bound_g(F1)": 0.4925,
+    "IoU": 0.51,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.668,
+    "harmonic_of_means_minus_F1": 0.0073
+   },
+   {
+    "row": "표X8 TACO 20%",
+    "IoU_lower_bound_g(F1)": 0.548,
+    "IoU": 0.564,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7145,
+    "harmonic_of_means_minus_F1": 0.0054
+   },
+   {
+    "row": "표X8 TACO 50%",
+    "IoU_lower_bound_g(F1)": 0.6247,
+    "IoU": 0.634,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.775,
+    "harmonic_of_means_minus_F1": 0.0021
+   },
+   {
+    "row": "표X8 TACO 100%",
+    "IoU_lower_bound_g(F1)": 0.6502,
+    "IoU": 0.657,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7935,
+    "harmonic_of_means_minus_F1": 0.0007
+   },
+   {
+    "row": "표X8 HOI4D 10%",
+    "IoU_lower_bound_g(F1)": 0.4286,
+    "IoU": 0.449,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.6335,
+    "harmonic_of_means_minus_F1": 0.0335
+   },
+   {
+    "row": "표X8 HOI4D 20%",
+    "IoU_lower_bound_g(F1)": 0.4749,
+    "IoU": 0.493,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.6705,
+    "harmonic_of_means_minus_F1": 0.0252
+   },
+   {
+    "row": "표X8 HOI4D 50%",
+    "IoU_lower_bound_g(F1)": 0.5302,
+    "IoU": 0.547,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7145,
+    "harmonic_of_means_minus_F1": 0.0145
+   },
+   {
+    "row": "표X8 HOI4D 100%",
+    "IoU_lower_bound_g(F1)": 0.5625,
+    "IoU": 0.575,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.7375,
+    "harmonic_of_means_minus_F1": 0.0064
+   }
+  ],
+  "n_rows": 44,
+  "n_fail_IoU_bounds": 0,
+  "n_fail_F1_le_mean_PR": 0,
+  "v1_hot3d_rows": [
+   {
+    "row": "v1 표X8 HOT3D 50% (재현율 0.711)",
+    "IoU_lower_bound_g(F1)": 0.4903,
+    "IoU": 0.539,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": true,
+    "mean_of_P_and_R": 0.6725,
+    "harmonic_of_means_minus_F1": 0.0123
+   },
+   {
+    "row": "v1 표X8 HOT3D 100% (재현율 0.711)",
+    "IoU_lower_bound_g(F1)": 0.5408,
+    "IoU": 0.587,
+    "IoU_between_g(F1)_and_F1": true,
+    "F1_le_mean_of_P_and_R": false,
+    "mean_of_P_and_R": 0.6835,
+    "harmonic_of_means_minus_F1": -0.0196
+   }
+  ]
+ },
+ "V3_cross_tables": {
+  "checks": [
+   {
+    "what": "표4 EgoTac(OAKINK2) = 표5 6 datasets (AUROC, IoU, F1)",
+    "ok": true
+   },
+   {
+    "what": "표4 EgoTac(OAKINK2) 반올림 = 표6 Mixed (AUROC, IoU, F1)",
+    "ok": true
+   },
+   {
+    "what": "표4 EgoTac(OAKINK2) 반올림 = 표X4 SC + HOI (P, R)",
+    "ok": true
+   },
+   {
+    "what": "표5 1 dataset 반올림 = 표6·표X4 EgoTac-SC only (AUROC, IoU, F1)",
+    "ok": true
+   },
+   {
+    "what": "표6 OpenTouch = 표X5 (SC only, Mixed)",
+    "ok": true
+   },
+   {
+    "what": "표X5 Mixed = 표X6 EgoTac (여섯 지표)",
+    "ok": true
+   },
+   {
+    "what": "표3 EgoTac-i HOT3D = 표X8 HOT3D 100% (v2)",
+    "ok": true
+   },
+   {
+    "what": "표3 EgoTac-i H2O = 표X8 H2O 100% (v2)",
+    "ok": true
+   },
+   {
+    "what": "표3 EgoTac-i ARCTIC = 표X8 ARCTIC 100% (v2)",
+    "ok": true
+   },
+   {
+    "what": "표X7 EgoTac-i TACO = 표X8 TACO 100%",
+    "ok": true
+   },
+   {
+    "what": "표X7 EgoTac-i HOI4D = 표X8 HOI4D 100%",
+    "ok": true
+   },
+   {
+    "what": "v1: 표3 EgoTac-i HOT3D 재현율 0.771 대 표X8 100% 재현율 0.711",
+    "ok": false
+   }
+  ],
+  "opentouch_egotac_i_100pct_better_than_egotac": {
+   "n": 6,
+   "of": 6,
+   "rows": [
+    {
+     "metric": "Force-Cosine",
+     "EgoTac-i_100%": 0.787,
+     "EgoTac": 0.777
+    },
+    {
+     "metric": "Rise-F1",
+     "EgoTac-i_100%": 0.419,
+     "EgoTac": 0.403
+    },
+    {
+     "metric": "Fall-F1",
+     "EgoTac-i_100%": 0.417,
+     "EgoTac": 0.403
+    },
+    {
+     "metric": "DFT-Pearson",
+     "EgoTac-i_100%": 0.771,
+     "EgoTac": 0.756
+    },
+    {
+     "metric": "Spec-Conv",
+     "EgoTac-i_100%": 0.641,
+     "EgoTac": 0.693
+    },
+    {
+     "metric": "Dom-Freq-Err",
+     "EgoTac-i_100%": 0.119,
+     "EgoTac": 0.127
+    }
+   ]
+  },
+  "egotac_sc_egotac_better_than_egotac_i": {
+   "n": 6,
+   "of": 6
+  },
+  "mixed_vs_sc_only_opentouch": [
+   {
+    "metric": "Force-Cosine",
+    "SC_only": 0.745,
+    "Mixed": 0.777,
+    "mixed_better": true
+   },
+   {
+    "metric": "Rise-F1",
+    "SC_only": 0.404,
+    "Mixed": 0.403,
+    "mixed_better": false
+   },
+   {
+    "metric": "Fall-F1",
+    "SC_only": 0.385,
+    "Mixed": 0.403,
+    "mixed_better": true
+   },
+   {
+    "metric": "DFT-Pearson",
+    "SC_only": 0.767,
+    "Mixed": 0.756,
+    "mixed_better": false
+   },
+   {
+    "metric": "Spec-Conv",
+    "SC_only": 0.656,
+    "Mixed": 0.693,
+    "mixed_better": false
+   },
+   {
+    "metric": "Dom-Freq-Err",
+    "SC_only": 0.142,
+    "Mixed": 0.127,
+    "mixed_better": true
+   }
+  ],
+  "lcons_effect_opentouch": [
+   {
+    "metric": "Force-Cosine",
+    "wo_Lcons": 0.759,
+    "with_Lcons": 0.777,
+    "with_better": true
+   },
+   {
+    "metric": "Rise-F1",
+    "wo_Lcons": 0.398,
+    "with_Lcons": 0.403,
+    "with_better": true
+   },
+   {
+    "metric": "Fall-F1",
+    "wo_Lcons": 0.4,
+    "with_Lcons": 0.403,
+    "with_better": true
+   },
+   {
+    "metric": "DFT-Pearson",
+    "wo_Lcons": 0.753,
+    "with_Lcons": 0.756,
+    "with_better": true
+   },
+   {
+    "metric": "Spec-Conv",
+    "wo_Lcons": 0.672,
+    "with_Lcons": 0.693,
+    "with_better": false
+   },
+   {
+    "metric": "Dom-Freq-Err",
+    "wo_Lcons": 0.131,
+    "with_Lcons": 0.127,
+    "with_better": true
+   }
+  ],
+  "temporal_context_in_domain_contact_F1_gain": {
+   "HOT3D": 0.004,
+   "H2O": 0.073,
+   "ARCTIC": 0.005,
+   "TACO": -0.001,
+   "HOI4D": 0.004
+  }
+ },
+ "V4_versions": {
+  "source": "paper_v1.txt 와 paper.txt 직접 비교 (체크리스트 앞까지)",
+  "lines_v1": 1135,
+  "lines_v2": 1178,
+  "numeric_lines_only_in_v1": [
+   "arXiv:2608.15060v1 [cs.CV] 15 Aug 2026",
+   "50% 0.958 0.539 0.634 0.711 0.658",
+   "100% 0.976 0.587 0.656 0.711 0.702"
+  ],
+  "numeric_lines_only_in_v2": [
+   "arXiv:2608.15060v2 [cs.CV] 16 Oct 2026",
+   "EgoTac-SC only 0.60 0.07 0.12 0.745 0.404 0.385",
+   "Contact-only HOI 0.84 0.29 0.44 – – –",
+   "Mixed 0.84 0.29 0.44 0.777 0.403 0.403",
+   "from 0.12 to 0.44. This demonstrates that diverse bare-hand HOI data provide valuable visual and",
+   "EgoTac-SC with contact-only datasets further improves force cosine from 0.745 to 0.777, indicating",
+   "50% 0.958 0.539 0.634 0.771 0.658",
+   "100% 0.976 0.587 0.656 0.771 0.702"
+  ],
+  "tables_only_in_v2": [
+   "Table 6"
+  ],
+  "tables_only_in_v1": [],
+  "recorded": {
+   "numeric_lines_changed": [
+    {
+     "v1": "50% 0.958 0.539 0.634 0.711 0.658",
+     "v2": "50% 0.958 0.539 0.634 0.771 0.658"
+    },
+    {
+     "v1": "100% 0.976 0.587 0.656 0.711 0.702",
+     "v2": "100% 0.976 0.587 0.656 0.771 0.702"
+    }
+   ],
+   "source": "기록값 (2026-12-18 두 판 비교)"
+  }
+ },
+ "V5_table4_power": {
+  "assumption": "논문에 단위별 값이 없어, EgoTac - HACO 짝 차이의 표준편차 sd_d를 0.05-0.3으로 가정. 필요 n = ((z_alpha + z_beta) sd_d / 차이)^2, 검정력 0.8, 양측. 열 비교 Holm 가장 엄한 단계(0.005)와 단일 비교(0.05).",
+  "z_alpha_holm_first": 2.807,
+  "rows": [
+   {
+    "dataset": "OAKINK2",
+    "metric": "AUROC",
+    "EgoTac": 0.844,
+    "HACO": 0.772,
+    "diff": 0.072,
+    "n_needed_holm": {
+     "0.05": 7,
+     "0.1": 26,
+     "0.15": 58,
+     "0.2": 103,
+     "0.3": 232
+    },
+    "n_needed_single": {
+     "0.05": 4,
+     "0.1": 16,
+     "0.15": 35,
+     "0.2": 61,
+     "0.3": 137
+    }
+   },
+   {
+    "dataset": "OAKINK2",
+    "metric": "IoU",
+    "EgoTac": 0.285,
+    "HACO": 0.259,
+    "diff": 0.026,
+    "n_needed_holm": {
+     "0.05": 50,
+     "0.1": 197,
+     "0.15": 444,
+     "0.2": 788,
+     "0.3": 1773
+    },
+    "n_needed_single": {
+     "0.05": 30,
+     "0.1": 117,
+     "0.15": 262,
+     "0.2": 465,
+     "0.3": 1045
+    }
+   },
+   {
+    "dataset": "OAKINK2",
+    "metric": "Precision",
+    "EgoTac": 0.498,
+    "HACO": 0.356,
+    "diff": 0.142,
+    "n_needed_holm": {
+     "0.05": 2,
+     "0.1": 7,
+     "0.15": 15,
+     "0.2": 27,
+     "0.3": 60
+    },
+    "n_needed_single": {
+     "0.05": 1,
+     "0.1": 4,
+     "0.15": 9,
+     "0.2": 16,
+     "0.3": 36
+    }
+   },
+   {
+    "dataset": "OAKINK2",
+    "metric": "Recall",
+    "EgoTac": 0.441,
+    "HACO": 0.568,
+    "diff": -0.127,
+    "n_needed_holm": {
+     "0.05": 3,
+     "0.1": 9,
+     "0.15": 19,
+     "0.2": 34,
+     "0.3": 75
+    },
+    "n_needed_single": {
+     "0.05": 2,
+     "0.1": 5,
+     "0.15": 11,
+     "0.2": 20,
+     "0.3": 44
+    }
+   },
+   {
+    "dataset": "OAKINK2",
+    "metric": "F1",
+    "EgoTac": 0.435,
+    "HACO": 0.4,
+    "diff": 0.035,
+    "n_needed_holm": {
+     "0.05": 28,
+     "0.1": 109,
+     "0.15": 245,
+     "0.2": 435,
+     "0.3": 979
+    },
+    "n_needed_single": {
+     "0.05": 17,
+     "0.1": 65,
+     "0.15": 145,
+     "0.2": 257,
+     "0.3": 577
+    }
+   },
+   {
+    "dataset": "FPHA",
+    "metric": "AUROC",
+    "EgoTac": 0.758,
+    "HACO": 0.699,
+    "diff": 0.059,
+    "n_needed_holm": {
+     "0.05": 10,
+     "0.1": 39,
+     "0.15": 87,
+     "0.2": 153,
+     "0.3": 345
+    },
+    "n_needed_single": {
+     "0.05": 6,
+     "0.1": 23,
+     "0.15": 51,
+     "0.2": 91,
+     "0.3": 203
+    }
+   },
+   {
+    "dataset": "FPHA",
+    "metric": "IoU",
+    "EgoTac": 0.178,
+    "HACO": 0.16,
+    "diff": 0.018,
+    "n_needed_holm": {
+     "0.05": 103,
+     "0.1": 411,
+     "0.15": 925,
+     "0.2": 1644,
+     "0.3": 3698
+    },
+    "n_needed_single": {
+     "0.05": 61,
+     "0.1": 243,
+     "0.15": 546,
+     "0.2": 969,
+     "0.3": 2181
+    }
+   },
+   {
+    "dataset": "FPHA",
+    "metric": "Precision",
+    "EgoTac": 0.304,
+    "HACO": 0.187,
+    "diff": 0.117,
+    "n_needed_holm": {
+     "0.05": 3,
+     "0.1": 10,
+     "0.15": 22,
+     "0.2": 39,
+     "0.3": 88
+    },
+    "n_needed_single": {
+     "0.05": 2,
+     "0.1": 6,
+     "0.15": 13,
+     "0.2": 23,
+     "0.3": 52
+    }
+   },
+   {
+    "dataset": "FPHA",
+    "metric": "Recall",
+    "EgoTac": 0.401,
+    "HACO": 0.716,
+    "diff": -0.315,
+    "n_needed_holm": {
+     "0.05": 1,
+     "0.1": 2,
+     "0.15": 4,
+     "0.2": 6,
+     "0.3": 13
+    },
+    "n_needed_single": {
+     "0.05": 1,
+     "0.1": 1,
+     "0.15": 2,
+     "0.2": 4,
+     "0.3": 8
+    }
+   },
+   {
+    "dataset": "FPHA",
+    "metric": "F1",
+    "EgoTac": 0.29,
+    "HACO": 0.268,
+    "diff": 0.022,
+    "n_needed_holm": {
+     "0.05": 69,
+     "0.1": 276,
+     "0.15": 619,
+     "0.2": 1101,
+     "0.3": 2476
+    },
+    "n_needed_single": {
+     "0.05": 41,
+     "0.1": 163,
+     "0.15": 365,
+     "0.2": 649,
+     "0.3": 1460
+    }
+   }
+  ],
+  "reference_units": {
+   "OAKINK2_sequences_table1": 627,
+   "note": "표 1의 OakInk2 클립 수. 평가에 쓴 시퀀스·프레임 수는 논문에 없음. FPHA는 물체 자세·메시가 없는 시퀀스를 변환기가 건너뜀."
+  },
+  "haco_protocol_note": "HACO 논문(arXiv:2505.11152, 5.2절)은 접촉이 전혀 없는 손을 평가에서 뺀다고 적는다. EgoTac 본문에는 비접촉 프레임 처리 규칙이 없다.",
+  "haco_training_sets": [
+   "ObMan",
+   "DexYCB",
+   "MOW",
+   "HO3D",
+   "H2O3D",
+   "ARCTIC",
+   "HOI4D",
+   "H2O",
+   "InterHand2.6M",
+   "HIC",
+   "PROX",
+   "RICH",
+   "Decaf",
+   "Hi4D"
+  ]
+ },
+ "V6_diversity": {
+  "increments": {
+   "1->4": [
+    0.229,
+    0.198,
+    0.287
+   ],
+   "4->6": [
+    0.012,
+    0.022,
+    0.028
+   ]
+  },
+  "share_of_total_gain_reached_at_4": {
+   "AUROC": 0.95,
+   "IoU": 0.9,
+   "F1": 0.911
+  },
+  "contact_only_5_sources_equals_6_sources_at_2dp": true,
+  "note": "표 5의 '4 datasets' 구성은 논문에 없다. '1 dataset'은 표 6·X4의 EgoTac-SC only와 반올림이 맞는다. EgoTac-SC를 뺀 접촉 전용 5개 원천이 6개 원천과 OAKINK2 접촉에서 소수 둘째 자리까지 같다."
+ },
+ "V7_scaling": {
+  "note": "점 4개(10, 20, 50, 100%)에 두 매개변수 곡선을 맞춘다. 자유도가 2뿐이라 R2는 참고용이다. 시드 반복과 오차 막대는 논문에 없다.",
+  "tableX8": {
+   "HOT3D": {
+    "AUROC": {
+     "loglin_slope_per_decade": 0.0625,
+     "loglin_R2": 0.9997,
+     "power_exponent_on_error": 0.5504,
+     "power_R2_logspace": 0.9721,
+     "loglin_first3_predict_last": 0.9767,
+     "loglin_first3_residual_last": -0.0007,
+     "slope_10_20_per_decade": 0.0598,
+     "slope_50_100_per_decade": 0.0598,
+     "monotone": true,
+     "n_points": 4
+    },
+    "IoU": {
+     "loglin_slope_per_decade": 0.1975,
+     "loglin_R2": 0.9968,
+     "power_exponent_on_error": 0.1702,
+     "power_R2_logspace": 0.9988,
+     "loglin_first3_predict_last": 0.602,
+     "loglin_first3_residual_last": -0.015,
+     "slope_10_20_per_decade": 0.206,
+     "slope_50_100_per_decade": 0.1595,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Precision": {
+     "loglin_slope_per_decade": 0.0711,
+     "loglin_R2": 0.9964,
+     "power_exponent_on_error": 0.0816,
+     "power_R2_logspace": 0.9939,
+     "loglin_first3_predict_last": 0.6538,
+     "loglin_first3_residual_last": 0.0022,
+     "slope_10_20_per_decade": 0.0565,
+     "slope_50_100_per_decade": 0.0731,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Recall": {
+     "loglin_slope_per_decade": 0.2709,
+     "loglin_R2": 0.9208,
+     "power_exponent_on_error": 0.3564,
+     "power_R2_logspace": 0.9129,
+     "loglin_first3_predict_last": 0.8706,
+     "loglin_first3_residual_last": -0.0996,
+     "slope_10_20_per_decade": 0.2624,
+     "slope_50_100_per_decade": 0.0,
+     "monotone": false,
+     "n_points": 4
+    },
+    "F1": {
+     "loglin_slope_per_decade": 0.1801,
+     "loglin_R2": 0.9969,
+     "power_exponent_on_error": 0.2059,
+     "power_R2_logspace": 0.9989,
+     "loglin_first3_predict_last": 0.7155,
+     "loglin_first3_residual_last": -0.0135,
+     "slope_10_20_per_decade": 0.1893,
+     "slope_50_100_per_decade": 0.1462,
+     "monotone": true,
+     "n_points": 4
+    }
+   },
+   "H2O": {
+    "AUROC": {
+     "loglin_slope_per_decade": 0.053,
+     "loglin_R2": 0.9975,
+     "power_exponent_on_error": 0.7512,
+     "power_R2_logspace": 0.9645,
+     "loglin_first3_predict_last": 0.9921,
+     "loglin_first3_residual_last": -0.0031,
+     "slope_10_20_per_decade": 0.0598,
+     "slope_50_100_per_decade": 0.0465,
+     "monotone": true,
+     "n_points": 4
+    },
+    "IoU": {
+     "loglin_slope_per_decade": 0.3285,
+     "loglin_R2": 0.9969,
+     "power_exponent_on_error": 0.2865,
+     "power_R2_logspace": 0.9973,
+     "loglin_first3_predict_last": 0.6713,
+     "loglin_first3_residual_last": -0.0243,
+     "slope_10_20_per_decade": 0.3388,
+     "slope_50_100_per_decade": 0.2658,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Precision": {
+     "loglin_slope_per_decade": 0.1663,
+     "loglin_R2": 0.9622,
+     "power_exponent_on_error": 0.2089,
+     "power_R2_logspace": 0.9717,
+     "loglin_first3_predict_last": 0.7694,
+     "loglin_first3_residual_last": -0.0444,
+     "slope_10_20_per_decade": 0.2026,
+     "slope_50_100_per_decade": 0.0565,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Recall": {
+     "loglin_slope_per_decade": 0.3681,
+     "loglin_R2": 0.9924,
+     "power_exponent_on_error": 0.5217,
+     "power_R2_logspace": 0.9802,
+     "loglin_first3_predict_last": 0.8594,
+     "loglin_first3_residual_last": -0.0134,
+     "slope_10_20_per_decade": 0.4784,
+     "slope_50_100_per_decade": 0.3621,
+     "monotone": true,
+     "n_points": 4
+    },
+    "F1": {
+     "loglin_slope_per_decade": 0.3207,
+     "loglin_R2": 0.9914,
+     "power_exponent_on_error": 0.3883,
+     "power_R2_logspace": 0.999,
+     "loglin_first3_predict_last": 0.8151,
+     "loglin_first3_residual_last": -0.0381,
+     "slope_10_20_per_decade": 0.3853,
+     "slope_50_100_per_decade": 0.2359,
+     "monotone": true,
+     "n_points": 4
+    }
+   },
+   "ARCTIC": {
+    "AUROC": {
+     "loglin_slope_per_decade": 0.1618,
+     "loglin_R2": 0.989,
+     "power_exponent_on_error": 0.7981,
+     "power_R2_logspace": 0.8862,
+     "loglin_first3_predict_last": 0.9513,
+     "loglin_first3_residual_last": 0.0207,
+     "slope_10_20_per_decade": 0.1196,
+     "slope_50_100_per_decade": 0.206,
+     "monotone": true,
+     "n_points": 4
+    },
+    "IoU": {
+     "loglin_slope_per_decade": 0.4297,
+     "loglin_R2": 0.9705,
+     "power_exponent_on_error": 0.358,
+     "power_R2_logspace": 0.9184,
+     "loglin_first3_predict_last": 0.5757,
+     "loglin_first3_residual_last": 0.1003,
+     "slope_10_20_per_decade": 0.3123,
+     "slope_50_100_per_decade": 0.6677,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Precision": {
+     "loglin_slope_per_decade": 0.2691,
+     "loglin_R2": 0.9555,
+     "power_exponent_on_error": 0.2886,
+     "power_R2_logspace": 0.9423,
+     "loglin_first3_predict_last": 0.6871,
+     "loglin_first3_residual_last": 0.0289,
+     "slope_10_20_per_decade": 0.0698,
+     "slope_50_100_per_decade": 0.2923,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Recall": {
+     "loglin_slope_per_decade": 0.5275,
+     "loglin_R2": 0.9825,
+     "power_exponent_on_error": 0.7759,
+     "power_R2_logspace": 0.8678,
+     "loglin_first3_predict_last": 0.8171,
+     "loglin_first3_residual_last": 0.0879,
+     "slope_10_20_per_decade": 0.5382,
+     "slope_50_100_per_decade": 0.7674,
+     "monotone": true,
+     "n_points": 4
+    },
+    "F1": {
+     "loglin_slope_per_decade": 0.4067,
+     "loglin_R2": 0.992,
+     "power_exponent_on_error": 0.4585,
+     "power_R2_logspace": 0.9449,
+     "loglin_first3_predict_last": 0.7432,
+     "loglin_first3_residual_last": 0.0468,
+     "slope_10_20_per_decade": 0.3289,
+     "slope_50_100_per_decade": 0.5116,
+     "monotone": true,
+     "n_points": 4
+    }
+   },
+   "TACO": {
+    "AUROC": {
+     "loglin_slope_per_decade": 0.0419,
+     "loglin_R2": 0.9731,
+     "power_exponent_on_error": 0.4244,
+     "power_R2_logspace": 0.9919,
+     "loglin_first3_predict_last": 0.9833,
+     "loglin_first3_residual_last": -0.0093,
+     "slope_10_20_per_decade": 0.0532,
+     "slope_50_100_per_decade": 0.0199,
+     "monotone": true,
+     "n_points": 4
+    },
+    "IoU": {
+     "loglin_slope_per_decade": 0.151,
+     "loglin_R2": 0.978,
+     "power_exponent_on_error": 0.1598,
+     "power_R2_logspace": 0.9856,
+     "loglin_first3_predict_last": 0.6876,
+     "loglin_first3_residual_last": -0.0306,
+     "slope_10_20_per_decade": 0.1794,
+     "slope_50_100_per_decade": 0.0764,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Precision": {
+     "loglin_slope_per_decade": 0.0851,
+     "loglin_R2": 0.9583,
+     "power_exponent_on_error": 0.1204,
+     "power_R2_logspace": 0.9705,
+     "loglin_first3_predict_last": 0.7533,
+     "loglin_first3_residual_last": -0.0213,
+     "slope_10_20_per_decade": 0.1296,
+     "slope_50_100_per_decade": 0.0399,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Recall": {
+     "loglin_slope_per_decade": 0.1732,
+     "loglin_R2": 0.9775,
+     "power_exponent_on_error": 0.3477,
+     "power_R2_logspace": 0.9856,
+     "loglin_first3_predict_last": 0.8891,
+     "loglin_first3_residual_last": -0.0341,
+     "slope_10_20_per_decade": 0.1794,
+     "slope_50_100_per_decade": 0.083,
+     "monotone": true,
+     "n_points": 4
+    },
+    "F1": {
+     "loglin_slope_per_decade": 0.1315,
+     "loglin_R2": 0.9753,
+     "power_exponent_on_error": 0.2121,
+     "power_R2_logspace": 0.9855,
+     "loglin_first3_predict_last": 0.8162,
+     "loglin_first3_residual_last": -0.0282,
+     "slope_10_20_per_decade": 0.1595,
+     "slope_50_100_per_decade": 0.0631,
+     "monotone": true,
+     "n_points": 4
+    }
+   },
+   "HOI4D": {
+    "AUROC": {
+     "loglin_slope_per_decade": 0.0274,
+     "loglin_R2": 0.9933,
+     "power_exponent_on_error": 0.2325,
+     "power_R2_logspace": 0.9981,
+     "loglin_first3_predict_last": 0.964,
+     "loglin_first3_residual_last": -0.003,
+     "slope_10_20_per_decade": 0.0299,
+     "slope_50_100_per_decade": 0.0199,
+     "monotone": true,
+     "n_points": 4
+    },
+    "IoU": {
+     "loglin_slope_per_decade": 0.1273,
+     "loglin_R2": 0.9926,
+     "power_exponent_on_error": 0.1141,
+     "power_R2_logspace": 0.9967,
+     "loglin_first3_predict_last": 0.5896,
+     "loglin_first3_residual_last": -0.0146,
+     "slope_10_20_per_decade": 0.1462,
+     "slope_50_100_per_decade": 0.093,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Precision": {
+     "loglin_slope_per_decade": 0.0088,
+     "loglin_R2": 0.9968,
+     "power_exponent_on_error": 0.0107,
+     "power_R2_logspace": 0.9967,
+     "loglin_first3_predict_last": 0.6467,
+     "loglin_first3_residual_last": 0.0003,
+     "slope_10_20_per_decade": 0.01,
+     "slope_50_100_per_decade": 0.01,
+     "monotone": true,
+     "n_points": 4
+    },
+    "Recall": {
+     "loglin_slope_per_decade": 0.201,
+     "loglin_R2": 0.9911,
+     "power_exponent_on_error": 0.3379,
+     "power_R2_logspace": 0.999,
+     "loglin_first3_predict_last": 0.8531,
+     "loglin_first3_residual_last": -0.0251,
+     "slope_10_20_per_decade": 0.2359,
+     "slope_50_100_per_decade": 0.1428,
+     "monotone": true,
+     "n_points": 4
+    },
+    "F1": {
+     "loglin_slope_per_decade": 0.1204,
+     "loglin_R2": 0.9914,
+     "power_exponent_on_error": 0.1558,
+     "power_R2_logspace": 0.9978,
+     "loglin_first3_predict_last": 0.734,
+     "loglin_first3_residual_last": -0.014,
+     "slope_10_20_per_decade": 0.1462,
+     "slope_50_100_per_decade": 0.0897,
+     "monotone": true,
+     "n_points": 4
+    }
+   }
+  },
+  "tableX8_monotone_count_of5": {
+   "AUROC": 5,
+   "IoU": 5,
+   "Precision": 5,
+   "Recall": 4,
+   "F1": 5
+  },
+  "tableX8_accelerating_in_log_x_count": {
+   "n": 3,
+   "of": 15,
+   "what": "AUROC·IoU·F1 x 5 데이터셋 중 50->100 기울기가 10->20 기울기보다 큰 경우"
+  },
+  "tableX3": {
+   "Force-Cosine": {
+    "loglin_slope_per_decade": 0.0285,
+    "loglin_R2": 0.6228,
+    "power_exponent_on_error": 0.054,
+    "power_R2_logspace": 0.6197,
+    "loglin_first3_predict_last": 0.7571,
+    "loglin_first3_residual_last": 0.0299,
+    "slope_10_20_per_decade": 0.0066,
+    "slope_50_100_per_decade": 0.103,
+    "monotone": false,
+    "n_points": 4,
+    "values": [
+     0.754,
+     0.756,
+     0.756,
+     0.787
+    ]
+   },
+   "Rise-F1": {
+    "loglin_slope_per_decade": 0.0207,
+    "loglin_R2": 0.9527,
+    "power_exponent_on_error": 0.0152,
+    "power_R2_logspace": 0.9546,
+    "loglin_first3_predict_last": 0.4209,
+    "loglin_first3_residual_last": -0.0019,
+    "slope_10_20_per_decade": 0.0365,
+    "slope_50_100_per_decade": 0.0199,
+    "monotone": true,
+    "n_points": 4,
+    "values": [
+     0.397,
+     0.408,
+     0.413,
+     0.419
+    ]
+   },
+   "Fall-F1": {
+    "loglin_slope_per_decade": 0.0185,
+    "loglin_R2": 0.72,
+    "power_exponent_on_error": 0.0135,
+    "power_R2_logspace": 0.7205,
+    "loglin_first3_predict_last": 0.4123,
+    "loglin_first3_residual_last": 0.0047,
+    "slope_10_20_per_decade": 0.0498,
+    "slope_50_100_per_decade": 0.0399,
+    "monotone": false,
+    "n_points": 4,
+    "values": [
+     0.394,
+     0.409,
+     0.405,
+     0.417
+    ]
+   },
+   "DFT-Pearson": {
+    "loglin_slope_per_decade": 0.0068,
+    "loglin_R2": 0.058,
+    "power_exponent_on_error": 0.0128,
+    "power_R2_logspace": 0.0644,
+    "loglin_first3_predict_last": 0.7439,
+    "loglin_first3_residual_last": 0.0271,
+    "slope_10_20_per_decade": 0.0432,
+    "slope_50_100_per_decade": 0.0897,
+    "monotone": false,
+    "n_points": 4,
+    "values": [
+     0.754,
+     0.767,
+     0.744,
+     0.771
+    ]
+   },
+   "Spec-Conv": {
+    "loglin_slope_per_decade": -0.0215,
+    "loglin_R2": 0.1306,
+    "power_exponent_on_error": 0.0143,
+    "power_R2_logspace": 0.138,
+    "loglin_first3_predict_last": 0.6976,
+    "loglin_first3_residual_last": -0.0566,
+    "slope_10_20_per_decade": -0.0897,
+    "slope_50_100_per_decade": -0.1927,
+    "monotone": false,
+    "n_points": 4,
+    "values": [
+     0.683,
+     0.656,
+     0.699,
+     0.641
+    ]
+   },
+   "Dom-Freq-Err": {
+    "loglin_slope_per_decade": 0.001,
+    "loglin_R2": 0.0019,
+    "power_exponent_on_error": -0.0044,
+    "power_R2_logspace": 0.0027,
+    "loglin_first3_predict_last": 0.1276,
+    "loglin_first3_residual_last": -0.0086,
+    "slope_10_20_per_decade": -0.0631,
+    "slope_50_100_per_decade": -0.0399,
+    "monotone": false,
+    "n_points": 4,
+    "values": [
+     0.127,
+     0.108,
+     0.131,
+     0.119
+    ]
+   }
+  },
+  "tableX3_monotone_metrics": [
+   "Rise-F1"
+  ],
+  "tableX3_force_cosine_10_to_50_change": 0.002,
+  "tableX3_force_cosine_50_to_100_change": 0.031
+ },
+ "V8_corpus": {
+  "EgoTac_SC": {
+   "frames_table1": 3900000.0,
+   "clips_table1": 857,
+   "frames_per_clip": 4550.8,
+   "seconds_per_clip_at_30fps": 151.7,
+   "hours_total_at_30fps": 36.11,
+   "manifest_recordings": 857,
+   "manifest_bytes": 458229180085,
+   "manifest_GB": 458.23,
+   "manifest_bytes_match_card": true,
+   "bytes_per_frame_if_3.9M": 117495.0,
+   "manifest_days": 24,
+   "manifest_first_day": "2025-11-20",
+   "manifest_last_day": "2025-12-30",
+   "sensors_total": 264,
+   "sensors_per_hand": 132,
+   "code_patch_grid_cells": 135,
+   "code_palm_padding_cells": 3
+  },
+  "corpus": {
+   "claimed_samples_M": 5.7,
+   "table1_frames_sum_9_sources_M": 20.326,
+   "table1_frames_sum_train_6_sources_M": 15.671,
+   "EgoTac_SC_share_of_5.7M_if_all_frames": 0.684,
+   "other_8_sources_at_most_M": 1.8,
+   "note": "표 1 프레임은 원 데이터셋의 전체(여러 시점 포함) 크기라 5.7M의 몫이 아니다. 원천별 몫과 학습에 쓴 표본 수는 논문에 없다."
+  },
+  "temperature_sampling_examples": {
+   "sources": [
+    "EgoTac-SC",
+    "HOT3D",
+    "HOI4D",
+    "TACO",
+    "H2O",
+    "ARCTIC"
+   ],
+   "tau": 0.5,
+   "min_quota": [
+    0.1,
+    0.05,
+    0.05,
+    0.05,
+    0.03,
+    0.03
+   ],
+   "scenarios": {
+    "SC_0.5": {
+     "pool_share": [
+      0.5,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "epoch_share": [
+      0.309,
+      0.138,
+      0.138,
+      0.138,
+      0.138,
+      0.138
+     ]
+    },
+    "SC_0.68": {
+     "pool_share": [
+      0.68,
+      0.064,
+      0.064,
+      0.064,
+      0.064,
+      0.064
+     ],
+     "epoch_share": [
+      0.395,
+      0.121,
+      0.121,
+      0.121,
+      0.121,
+      0.121
+     ]
+    },
+    "SC_0.8": {
+     "pool_share": [
+      0.8,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04
+     ],
+     "epoch_share": [
+      0.472,
+      0.106,
+      0.106,
+      0.106,
+      0.106,
+      0.106
+     ]
+    },
+    "table1_frames_as_pool": {
+     "pool_share": [
+      0.249,
+      0.096,
+      0.153,
+      0.332,
+      0.036,
+      0.134
+     ],
+     "epoch_share": [
+      0.214,
+      0.133,
+      0.168,
+      0.247,
+      0.082,
+      0.157
+     ]
+    }
+   },
+   "note": "원천 크기는 가정이다. EgoTac-SC 몫 s와 나머지 다섯의 균등 분배를 두거나, 표 1 프레임 수를 그대로 썼다."
+  }
+ },
+ "V9_split": {
+  "pre_split_length_frames": 150,
+  "seconds_per_chunk_at_30fps": 5.0,
+  "mean_chunks_per_recording": 30.34,
+  "adjacency_by_use_ratio": [
+   {
+    "use_ratio": 0.1,
+    "P_val_chunk_has_adjacent_train_chunk": 0.1719,
+    "P_val_chunk_both_neighbors_in_train": 0.0081
+   },
+   {
+    "use_ratio": 0.2,
+    "P_val_chunk_has_adjacent_train_chunk": 0.3276,
+    "P_val_chunk_both_neighbors_in_train": 0.0324
+   },
+   {
+    "use_ratio": 0.5,
+    "P_val_chunk_has_adjacent_train_chunk": 0.6975,
+    "P_val_chunk_both_neighbors_in_train": 0.2025
+   },
+   {
+    "use_ratio": 1.0,
+    "P_val_chunk_has_adjacent_train_chunk": 0.99,
+    "P_val_chunk_both_neighbors_in_train": 0.81
+   }
+  ],
+  "recordings_with_val_chunk_expected_share": 0.9111,
+  "recordings_in_both_splits_expected_share": 0.9111,
+  "recordings_only_val_expected": 0.0,
+  "chunks_per_recording_quantiles_assumed": [
+   8.0,
+   22.0,
+   31.0,
+   37.0,
+   46.0
+  ],
+  "note": "코드(vt_dataset.py)는 긴 에피소드를 150프레임 조각으로 자른 뒤 조각 단위로 9:1을 무작위로 나눈다. 녹화별 프레임 수는 묶음 크기 비례로 가정했다(바이트가 프레임 수에 비례한다는 가정)."
+ },
+ "V10_claims": {
+  "MAE_act_below_0.06": true,
+  "global_MAE": 0.004,
+  "AUROC_gt_0.97_table3": true,
+  "AUROC_gt_0.97_incl_X7": {
+   "HOT3D EgoTac-i": true,
+   "HOT3D EgoTac": true,
+   "H2O EgoTac-i": true,
+   "H2O EgoTac": true,
+   "ARCTIC EgoTac-i": true,
+   "ARCTIC EgoTac": true,
+   "TACO EgoTac-i": true,
+   "TACO EgoTac": true,
+   "HOI4D EgoTac-i": false,
+   "HOI4D EgoTac": false
+  },
+  "F1_gt_0.70_all_in_domain": true,
+  "egotac_minus_haco": {
+   "OAKINK2": {
+    "AUROC": 0.072,
+    "IoU": 0.026,
+    "Precision": 0.142,
+    "Recall": -0.127,
+    "F1": 0.035
+   },
+   "FPHA": {
+    "AUROC": 0.059,
+    "IoU": 0.018,
+    "Precision": 0.117,
+    "Recall": -0.315,
+    "F1": 0.022
+   }
+  },
+  "egotac_wins_metrics_per_dataset": {
+   "OAKINK2": [
+    "AUROC",
+    "IoU",
+    "Precision",
+    "F1"
+   ],
+   "FPHA": [
+    "AUROC",
+    "IoU",
+    "Precision",
+    "F1"
+   ]
+  },
+  "opentouch_rise_fall_above_0.4_x3": {
+   "0.1": [
+    false,
+    false
+   ],
+   "0.2": [
+    true,
+    true
+   ],
+   "0.5": [
+    true,
+    true
+   ],
+   "1.0": [
+    true,
+    true
+   ]
+  },
+  "opentouch_cosine_above_0.7_x3": {
+   "0.1": true,
+   "0.2": true,
+   "0.5": true,
+   "1.0": true
+  }
+ },
+ "V11_param_count": {
+  "assumption": "모듈 정의를 읽어 센 값. timm 판에 따라 수천 개 차이가 날 수 있다. 저장 dtype은 fp32로 가정.",
+  "parts": {
+   "vit_dinov2_b14": 85724928,
+   "frame_pool_map": 7087104,
+   "temporal_pool": 6498048,
+   "decoder_input_emb_pos_cond": 1787136,
+   "decoder_adaln_mlps": 84989952,
+   "decoder_blocks": 42551808,
+   "decoder_ln_f": 1536,
+   "heads_force_contact": 4755496,
+   "learnable_query_tokens": 1556
+  },
+  "total_params": 233397564,
+  "share_of_total": {
+   "vit_dinov2_b14": 0.3673,
+   "frame_pool_map": 0.0304,
+   "temporal_pool": 0.0278,
+   "decoder_input_emb_pos_cond": 0.0077,
+   "decoder_adaln_mlps": 0.3641,
+   "decoder_blocks": 0.1823,
+   "decoder_ln_f": 0.0,
+   "heads_force_contact": 0.0204,
+   "learnable_query_tokens": 0.0
+  },
+  "decoder_params": 129330432,
+  "adaln_share_of_decoder": 0.6572,
+  "normalizer_floats": 9354,
+  "fp32_bytes_params_plus_normalizer": 933627672,
+  "checkpoint_bytes": {
+   "egotac_base_h4": 933773086,
+   "egotac_base_h1": 933773086
+  },
+  "checkpoint_minus_fp32_bytes": 145414,
+  "relative_gap": 0.000156,
+  "h4_equals_h1_bytes": true,
+  "note": "남는 바이트는 state_dict 키 이름, torch 저장 형식(zip)의 머리와 정렬, 함께 저장된 정책 설정(payload['policy'])의 몫으로 본다. 관측 창 T는 파라미터 수를 바꾸지 않으므로 h4와 h1의 크기가 같은 것과 맞는다. K = 1이라 디코더의 질의 토큰은 하나이고, 자기 주의는 자기 자신만 본다."
+ },
+ "tables": {
+  "table2": {
+   "EgoTac": [
+    0.004,
+    0.056,
+    0.506
+   ],
+   "w/o temporal context": [
+    0.005,
+    0.056,
+    0.463
+   ],
+   "w/o active-region loss": [
+    0.004,
+    0.097,
+    0.482
+   ],
+   "w/o force supervision": [
+    0.322,
+    0.108,
+    0.24
+   ]
+  },
+  "table3": {
+   "HOT3D": {
+    "EgoTac-i": [
+     0.976,
+     0.587,
+     0.656,
+     0.771,
+     0.702
+    ],
+    "EgoTac": [
+     0.976,
+     0.593,
+     0.667,
+     0.767,
+     0.706
+    ]
+   },
+   "H2O": {
+    "EgoTac-i": [
+     0.989,
+     0.647,
+     0.725,
+     0.846,
+     0.777
+    ],
+    "EgoTac": [
+     0.989,
+     0.743,
+     0.804,
+     0.904,
+     0.85
+    ]
+   },
+   "ARCTIC": {
+    "EgoTac-i": [
+     0.972,
+     0.676,
+     0.716,
+     0.905,
+     0.79
+    ],
+    "EgoTac": [
+     0.977,
+     0.669,
+     0.732,
+     0.897,
+     0.795
+    ]
+   }
+  },
+  "tableX7": {
+   "TACO": {
+    "EgoTac-i": [
+     0.974,
+     0.657,
+     0.732,
+     0.855,
+     0.788
+    ],
+    "EgoTac": [
+     0.973,
+     0.656,
+     0.729,
+     0.858,
+     0.787
+    ]
+   },
+   "HOI4D": {
+    "EgoTac-i": [
+     0.961,
+     0.575,
+     0.647,
+     0.828,
+     0.72
+    ],
+    "EgoTac": [
+     0.959,
+     0.579,
+     0.657,
+     0.818,
+     0.724
+    ]
+   }
+  },
+  "table4": {
+   "OAKINK2": {
+    "BSTRO": [
+     0.537,
+     0.076,
+     0.172,
+     0.139,
+     0.134
+    ],
+    "DECO": [
+     0.655,
+     0.144,
+     0.291,
+     0.329,
+     0.243
+    ],
+    "HACO": [
+     0.772,
+     0.259,
+     0.356,
+     0.568,
+     0.4
+    ],
+    "EgoTac": [
+     0.844,
+     0.285,
+     0.498,
+     0.441,
+     0.435
+    ]
+   },
+   "FPHA": {
+    "BSTRO": [
+     0.535,
+     0.017,
+     0.08,
+     0.033,
+     0.032
+    ],
+    "DECO": [
+     0.635,
+     0.041,
+     0.161,
+     0.092,
+     0.075
+    ],
+    "HACO": [
+     0.699,
+     0.16,
+     0.187,
+     0.716,
+     0.268
+    ],
+    "EgoTac": [
+     0.758,
+     0.178,
+     0.304,
+     0.401,
+     0.29
+    ]
+   }
+  },
+  "table5": {
+   "1": [
+    0.603,
+    0.065,
+    0.12
+   ],
+   "4": [
+    0.832,
+    0.263,
+    0.407
+   ],
+   "6": [
+    0.844,
+    0.285,
+    0.435
+   ]
+  },
+  "tableX2": {
+   "EgoTac-i": [
+    0.829,
+    0.396,
+    0.391,
+    0.831,
+    0.684,
+    0.206
+   ],
+   "EgoTac": [
+    0.844,
+    0.424,
+    0.397,
+    0.86,
+    0.645,
+    0.184
+   ]
+  },
+  "tableX3": {
+   "0.1": [
+    0.754,
+    0.397,
+    0.394,
+    0.754,
+    0.683,
+    0.127
+   ],
+   "0.2": [
+    0.756,
+    0.408,
+    0.409,
+    0.767,
+    0.656,
+    0.108
+   ],
+   "0.5": [
+    0.756,
+    0.413,
+    0.405,
+    0.744,
+    0.699,
+    0.131
+   ],
+   "1.0": [
+    0.787,
+    0.419,
+    0.417,
+    0.771,
+    0.641,
+    0.119
+   ]
+  },
+  "tableX5": {
+   "EgoTac-SC only": [
+    0.745,
+    0.404,
+    0.385,
+    0.767,
+    0.656,
+    0.142
+   ],
+   "EgoTac-SC + Contact-only HOI": [
+    0.777,
+    0.403,
+    0.403,
+    0.756,
+    0.693,
+    0.127
+   ]
+  },
+  "tableX6": {
+   "EgoTac w/o Lcons": [
+    0.759,
+    0.398,
+    0.4,
+    0.753,
+    0.672,
+    0.131
+   ],
+   "EgoTac": [
+    0.777,
+    0.403,
+    0.403,
+    0.756,
+    0.693,
+    0.127
+   ]
+  },
+  "tableX8": {
+   "HOT3D": [
+    [
+     0.914,
+     0.392,
+     0.586,
+     0.524,
+     0.524
+    ],
+    [
+     0.932,
+     0.454,
+     0.603,
+     0.603,
+     0.581
+    ],
+    [
+     0.958,
+     0.539,
+     0.634,
+     0.771,
+     0.658
+    ],
+    [
+     0.976,
+     0.587,
+     0.656,
+     0.771,
+     0.702
+    ]
+   ],
+   "H2O": [
+    [
+     0.936,
+     0.323,
+     0.565,
+     0.469,
+     0.458
+    ],
+    [
+     0.954,
+     0.425,
+     0.626,
+     0.613,
+     0.574
+    ],
+    [
+     0.975,
+     0.567,
+     0.708,
+     0.737,
+     0.706
+    ],
+    [
+     0.989,
+     0.647,
+     0.725,
+     0.846,
+     0.777
+    ]
+   ],
+   "ARCTIC": [
+    [
+     0.81,
+     0.236,
+     0.462,
+     0.356,
+     0.381
+    ],
+    [
+     0.846,
+     0.33,
+     0.483,
+     0.518,
+     0.48
+    ],
+    [
+     0.91,
+     0.475,
+     0.628,
+     0.674,
+     0.636
+    ],
+    [
+     0.972,
+     0.676,
+     0.716,
+     0.905,
+     0.79
+    ]
+   ],
+   "TACO": [
+    [
+     0.933,
+     0.51,
+     0.647,
+     0.689,
+     0.66
+    ],
+    [
+     0.949,
+     0.564,
+     0.686,
+     0.743,
+     0.708
+    ],
+    [
+     0.968,
+     0.634,
+     0.72,
+     0.83,
+     0.769
+    ],
+    [
+     0.974,
+     0.657,
+     0.732,
+     0.855,
+     0.788
+    ]
+   ],
+   "HOI4D": [
+    [
+     0.934,
+     0.449,
+     0.638,
+     0.629,
+     0.6
+    ],
+    [
+     0.943,
+     0.493,
+     0.641,
+     0.7,
+     0.644
+    ],
+    [
+     0.955,
+     0.547,
+     0.644,
+     0.785,
+     0.693
+    ],
+    [
+     0.961,
+     0.575,
+     0.647,
+     0.828,
+     0.72
+    ]
+   ]
+  },
+  "ratios": [
+   0.1,
+   0.2,
+   0.5,
+   1.0
+  ],
+  "dyn_keys": [
+   "Force-Cosine",
+   "Rise-F1",
+   "Fall-F1",
+   "DFT-Pearson",
+   "Spec-Conv",
+   "Dom-Freq-Err"
+  ]
+ }
+}
