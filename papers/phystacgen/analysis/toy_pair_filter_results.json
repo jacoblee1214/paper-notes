@@ -1,0 +1,206 @@
+{
+ "seed": 0,
+ "n_pairs": 1500,
+ "n_env": 10,
+ "p_mismatch": 0.2,
+ "shift_sd_px": 2.0,
+ "drop_fraction": 0.3,
+ "n_splits": 20,
+ "image_size": 64,
+ "predictors": [
+  "translator",
+  "blurred_translator",
+  "text_only",
+  "mean_image"
+ ],
+ "score_noise_levels": [
+  0.0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "all_pairs": {
+  "n_test_per_split": 150,
+  "mismatch_rate_test": 0.22,
+  "translator": {
+   "mean": 0.3724,
+   "sd_over_splits": 0.0242
+  },
+  "blurred_translator": {
+   "mean": 0.4241,
+   "sd_over_splits": 0.0167
+  },
+  "text_only": {
+   "mean": 0.1951,
+   "sd_over_splits": 0.008
+  },
+  "mean_image": {
+   "mean": 0.3604,
+   "sd_over_splits": 0.0121
+  }
+ },
+ "filtered": {
+  "0.0": {
+   "n_test_per_split": 105,
+   "mismatch_rate_test": 0.0,
+   "translator": {
+    "mean": 0.4258,
+    "sd_over_splits": 0.0313
+   },
+   "blurred_translator": {
+    "mean": 0.4717,
+    "sd_over_splits": 0.0192
+   },
+   "text_only": {
+    "mean": 0.2029,
+    "sd_over_splits": 0.0126
+   },
+   "mean_image": {
+    "mean": 0.3556,
+    "sd_over_splits": 0.0117
+   },
+   "filter": {
+    "mismatch_auc": 0.9998,
+    "kept": 1050,
+    "mismatch_rate_all": 0.2167,
+    "mismatch_rate_kept": 0.0,
+    "mismatch_removed_share": 1.0,
+    "matched_removed_share": 0.1064,
+    "shift_mean_matched_all": 2.505,
+    "shift_mean_matched_kept": 2.514,
+    "spearman_score_vs_translator_ssim": 0.3037
+   },
+   "gain_from_filter": {
+    "translator": 0.0534,
+    "blurred_translator": 0.0476,
+    "text_only": 0.0078,
+    "mean_image": -0.0048
+   },
+   "gap_translator_minus_mean": 0.0702,
+   "gap_translator_minus_text": 0.2229
+  },
+  "0.5": {
+   "n_test_per_split": 105,
+   "mismatch_rate_test": 0.0195,
+   "translator": {
+    "mean": 0.4375,
+    "sd_over_splits": 0.0245
+   },
+   "blurred_translator": {
+    "mean": 0.4804,
+    "sd_over_splits": 0.0168
+   },
+   "text_only": {
+    "mean": 0.2053,
+    "sd_over_splits": 0.0145
+   },
+   "mean_image": {
+    "mean": 0.3659,
+    "sd_over_splits": 0.0218
+   },
+   "filter": {
+    "mismatch_auc": 0.9692,
+    "kept": 1050,
+    "mismatch_rate_all": 0.2167,
+    "mismatch_rate_kept": 0.019,
+    "mismatch_removed_share": 0.9385,
+    "matched_removed_share": 0.1234,
+    "shift_mean_matched_all": 2.505,
+    "shift_mean_matched_kept": 2.477,
+    "spearman_score_vs_translator_ssim": 0.2454
+   },
+   "gain_from_filter": {
+    "translator": 0.0651,
+    "blurred_translator": 0.0563,
+    "text_only": 0.0102,
+    "mean_image": 0.0055
+   },
+   "gap_translator_minus_mean": 0.0716,
+   "gap_translator_minus_text": 0.2322
+  },
+  "1.0": {
+   "n_test_per_split": 105,
+   "mismatch_rate_test": 0.0543,
+   "translator": {
+    "mean": 0.4211,
+    "sd_over_splits": 0.0369
+   },
+   "blurred_translator": {
+    "mean": 0.464,
+    "sd_over_splits": 0.0285
+   },
+   "text_only": {
+    "mean": 0.2012,
+    "sd_over_splits": 0.0144
+   },
+   "mean_image": {
+    "mean": 0.3638,
+    "sd_over_splits": 0.0169
+   },
+   "filter": {
+    "mismatch_auc": 0.8974,
+    "kept": 1050,
+    "mismatch_rate_all": 0.2167,
+    "mismatch_rate_kept": 0.0638,
+    "mismatch_removed_share": 0.7938,
+    "matched_removed_share": 0.1634,
+    "shift_mean_matched_all": 2.505,
+    "shift_mean_matched_kept": 2.535,
+    "spearman_score_vs_translator_ssim": 0.2039
+   },
+   "gain_from_filter": {
+    "translator": 0.0487,
+    "blurred_translator": 0.0399,
+    "text_only": 0.0061,
+    "mean_image": 0.0034
+   },
+   "gap_translator_minus_mean": 0.0573,
+   "gap_translator_minus_text": 0.2199
+  },
+  "2.0": {
+   "n_test_per_split": 105,
+   "mismatch_rate_test": 0.111,
+   "translator": {
+    "mean": 0.4035,
+    "sd_over_splits": 0.0345
+   },
+   "blurred_translator": {
+    "mean": 0.4429,
+    "sd_over_splits": 0.023
+   },
+   "text_only": {
+    "mean": 0.1932,
+    "sd_over_splits": 0.0112
+   },
+   "mean_image": {
+    "mean": 0.3597,
+    "sd_over_splits": 0.0148
+   },
+   "filter": {
+    "mismatch_auc": 0.778,
+    "kept": 1050,
+    "mismatch_rate_all": 0.2167,
+    "mismatch_rate_kept": 0.119,
+    "mismatch_removed_share": 0.6154,
+    "matched_removed_share": 0.2128,
+    "shift_mean_matched_all": 2.505,
+    "shift_mean_matched_kept": 2.495,
+    "spearman_score_vs_translator_ssim": 0.1278
+   },
+   "gain_from_filter": {
+    "translator": 0.0311,
+    "blurred_translator": 0.0188,
+    "text_only": -0.0019,
+    "mean_image": -0.0007
+   },
+   "gap_translator_minus_mean": 0.0438,
+   "gap_translator_minus_text": 0.2103
+  }
+ },
+ "all_pairs_gaps": {
+  "translator_minus_mean": 0.012,
+  "translator_minus_text": 0.1773
+ },
+ "runtime_s": 6.1,
+ "note": "합성 쌍의 생성 규칙, 어긋남 비율 20%, 이동 SD 2화소, 기술자는 우리가 정한 것. 방향과 크기를 보는 결과이며 SSVTP 수치가 아님. 번역기·문구만 예측은 쌍마다 한 번 계산하고, 평균 영상만 분할마다 학습 쪽에서 다시 구함"
+}

@@ -1,0 +1,688 @@
+{
+ "paper": "arXiv:2610.08068 v1",
+ "seed": 0,
+ "V1_table1": {
+  "rows": [
+   {
+    "method": "Pix2Pix",
+    "condition": "RGB",
+    "kind": "외부",
+    "ssim_gap": 0.858,
+    "lpips_gap": 0.26,
+    "nfd_gap": 0.551,
+    "ssim_rel_to_ours": 0.89,
+    "lpips_rel_to_ours": 0.4651,
+    "nfd_rel_to_ours": 1.982,
+    "ssim_gap_exceeds_5pct": true,
+    "lpips_gap_exceeds_5pct": true
+   },
+   {
+    "method": "Pix2Pix-Turbo",
+    "condition": "RGB + generic prompt",
+    "kind": "외부",
+    "ssim_gap": 0.547,
+    "lpips_gap": 0.133,
+    "nfd_gap": 0.35,
+    "ssim_rel_to_ours": 0.5674,
+    "lpips_rel_to_ours": 0.2379,
+    "nfd_rel_to_ours": 1.259,
+    "ssim_gap_exceeds_5pct": true,
+    "lpips_gap_exceeds_5pct": true
+   },
+   {
+    "method": "VisGel (adapted)",
+    "condition": "RGB + train reference",
+    "kind": "외부",
+    "ssim_gap": 0.249,
+    "lpips_gap": 0.07,
+    "nfd_gap": 0.155,
+    "ssim_rel_to_ours": 0.2583,
+    "lpips_rel_to_ours": 0.1252,
+    "nfd_rel_to_ours": 0.5576,
+    "ssim_gap_exceeds_5pct": true,
+    "lpips_gap_exceeds_5pct": true
+   },
+   {
+    "method": "SDXL baseline",
+    "condition": "physical text only",
+    "kind": "변형",
+    "ssim_gap": 0.774,
+    "lpips_gap": 0.3,
+    "nfd_gap": 0.56,
+    "ssim_rel_to_ours": 0.8029,
+    "lpips_rel_to_ours": 0.5367,
+    "nfd_rel_to_ours": 2.0144,
+    "ssim_gap_exceeds_5pct": true,
+    "lpips_gap_exceeds_5pct": true
+   },
+   {
+    "method": "Mix-Fusion",
+    "condition": "RGB + depth, physical text",
+    "kind": "변형",
+    "ssim_gap": 0.026,
+    "lpips_gap": 0.058,
+    "nfd_gap": -0.037,
+    "ssim_rel_to_ours": 0.027,
+    "lpips_rel_to_ours": 0.1038,
+    "nfd_rel_to_ours": -0.1331,
+    "ssim_gap_exceeds_5pct": false,
+    "lpips_gap_exceeds_5pct": true
+   },
+   {
+    "method": "Four-channel",
+    "condition": "RGB + depth, generic text",
+    "kind": "변형",
+    "ssim_gap": 0.056,
+    "lpips_gap": 0.078,
+    "nfd_gap": 0.071,
+    "ssim_rel_to_ours": 0.0581,
+    "lpips_rel_to_ours": 0.1395,
+    "nfd_rel_to_ours": 0.2554,
+    "ssim_gap_exceeds_5pct": true,
+    "lpips_gap_exceeds_5pct": true
+   }
+  ],
+  "claims": {
+   "highest_ssim": "PhysTacGen",
+   "lowest_lpips": "PhysTacGen",
+   "lowest_nfd": "Mix-Fusion"
+  },
+  "ranks": {
+   "ssim": {
+    "PhysTacGen": 1,
+    "Mix-Fusion": 2,
+    "Four-channel": 3,
+    "VisGel (adapted)": 4,
+    "Pix2Pix-Turbo": 5,
+    "SDXL baseline": 6,
+    "Pix2Pix": 7
+   },
+   "lpips": {
+    "PhysTacGen": 1,
+    "Mix-Fusion": 2,
+    "VisGel (adapted)": 3,
+    "Four-channel": 4,
+    "Pix2Pix-Turbo": 5,
+    "Pix2Pix": 6,
+    "SDXL baseline": 7
+   },
+   "nfd": {
+    "Mix-Fusion": 1,
+    "PhysTacGen": 2,
+    "Four-channel": 3,
+    "VisGel (adapted)": 4,
+    "Pix2Pix-Turbo": 5,
+    "Pix2Pix": 6,
+    "SDXL baseline": 7
+   }
+  },
+  "spearman": {
+   "ssim_vs_neg_lpips": 0.9286,
+   "ssim_vs_neg_nfd": 0.9286,
+   "lpips_vs_nfd": 0.9286
+  },
+  "ssim_range": [
+   0.106,
+   0.964
+  ],
+  "lpips_range": [
+   0.559,
+   0.859
+  ],
+  "ssim_max_over_min": 9.09,
+  "lpips_max_over_min": 1.54,
+  "fold_bound_abs": {
+   "ssim": 0.0482,
+   "lpips": 0.028,
+   "nfd": 0.0139
+  },
+  "note": "상대 차이는 PhysTacGen 값으로 나눔. 5%는 §4.3의 '두 9:1 분할 모델의 SSIM/LPIPS 차이 5% 미만'을 같은 크기로 옮긴 비교선"
+ },
+ "V2_table2": {
+  "gtpo_minus_sft": {
+   "ssim": 0.016,
+   "lpips": -0.011,
+   "nfd": 0.023,
+   "ssim_rel_to_gtpo": 0.0166,
+   "lpips_rel_to_gtpo": -0.0197,
+   "nfd_rel_to_gtpo": 0.0827
+  },
+  "gtpo_minus_classifier": {
+   "ssim": 0.045,
+   "lpips": 0.002,
+   "nfd": -0.027,
+   "ssim_rel_to_gtpo": 0.0467,
+   "lpips_rel_to_gtpo": 0.0036,
+   "nfd_rel_to_gtpo": -0.0971
+  },
+  "text_checks": {
+   "ssim_0948_to_0964": true,
+   "lpips_0570_to_0559": true,
+   "sft_lower_nfd": true,
+   "classifier_lpips_lower_by": 0.002,
+   "gtpo_better_nfd_than_classifier": true
+  },
+  "same_as_table1_physTacGen": true,
+  "four_text_variants_order_ssim_low_to_high": [
+   "generic text (표 1)",
+   "7-label classifier",
+   "SFT",
+   "GTPO"
+  ],
+  "four_text_variants_order_lpips_worst_to_best": [
+   "generic text (표 1)",
+   "SFT",
+   "GTPO",
+   "7-label classifier"
+  ],
+  "kendall_tau_ssim_vs_neg_lpips": 0.3333,
+  "kendall_tau_ssim_vs_neg_nfd": 0.6667,
+  "all_table2_gaps_below_5pct": {
+   "ssim": true,
+   "lpips": true
+  }
+ },
+ "V3_counts": {
+  "original_pairs": 4587,
+  "retained": 3210.9,
+  "discarded": 1376.1,
+  "split_9to1_train_pairs": 2889.8,
+  "split_9to1_test_pairs": 321.1,
+  "aug_factor_train": 4.5,
+  "aug_factor_test": 3.74,
+  "instance_ratio": 10.83,
+  "instance_ratio_range_if_rounded": [
+   10.0,
+   11.74
+  ],
+  "ratio_if_equal_aug": 9.0,
+  "benchmark_452": {
+   "over_test_pairs": 1.41,
+   "over_original": 0.0985,
+   "over_retained": 0.1408
+  },
+  "note": "9:1은 §4.3의 '두 최종 생성기의 9:1 분할'에서 가져온 가정. 증강 배수는 '약 13k', '약 1.2k'를 그대로 쓴 값."
+ },
+ "V4_contradiction": {
+  "rates_pct": {
+   "classifier": 7.6,
+   "SFT": 3.2,
+   "GTPO": 1.3
+  },
+  "feasible_denominators_100_to_3000": {
+   "count": 2246,
+   "smallest": [
+    157,
+    158,
+    314,
+    315,
+    316,
+    317,
+    380,
+    462,
+    463,
+    471,
+    472,
+    473
+   ],
+   "includes_452": false,
+   "includes_321": false,
+   "includes_1200": true
+  },
+  "k_at": {
+   "321": {
+    "classifier": null,
+    "SFT": null,
+    "GTPO": null
+   },
+   "452": {
+    "classifier": null,
+    "SFT": null,
+    "GTPO": 6
+   },
+   "1200": {
+    "classifier": 91,
+    "SFT": 38,
+    "GTPO": 16
+   },
+   "9944": {
+    "classifier": 755,
+    "SFT": 317,
+    "GTPO": 128
+   }
+  },
+  "assumed_N": 1200,
+  "counts_at_assumed_N": {
+   "classifier": 91,
+   "SFT": 38,
+   "GTPO": 16
+  },
+  "fisher": [
+   {
+    "a": "GTPO",
+    "b": "SFT",
+    "p": 0.00346
+   },
+   {
+    "a": "GTPO",
+    "b": "classifier",
+    "p": 1.91e-14
+   },
+   {
+    "a": "SFT",
+    "b": "classifier",
+    "p": 1.86e-06
+   }
+  ],
+  "holm": [
+   0.00346,
+   5.73e-14,
+   3.72e-06
+  ],
+  "note": "한 자리 반올림 값이 k/N으로 나오는 N만 남김. N = 1,200은 시험 인스턴스 수(약 1.2k)를 쓴 가정이고, 증강 인스턴스가 같은 쌍에서 나오면 독립이 아님"
+ },
+ "V5_human": {
+  "reading": "표 4 캡션의 '452쌍'과 '영상마다 한 번 선택', 본문의 '평가한 영상마다 22명 모두'를 함께 읽어 22 x 452 선택으로 둠(가정)",
+  "n_choices": 9944,
+  "counts": {
+   "classifier": 1591,
+   "SFT": 2685,
+   "GTPO": 5668
+  },
+  "wilson95": {
+   "classifier": [
+    0.1529,
+    0.1673
+   ],
+   "SFT": [
+    0.2614,
+    0.2788
+   ],
+   "GTPO": [
+    0.5602,
+    0.5797
+   ]
+  },
+  "chisq_uniform": {
+   "stat": 2686.8,
+   "p": "< 1e-300"
+  },
+  "gtpo_vs_sft_conditional": {
+   "share": 0.6786,
+   "n": 8353,
+   "wilson95": [
+    0.6685,
+    0.6885
+   ]
+  },
+  "participant_design_effect": {
+   "0.0": {
+    "design_effect": 1.0,
+    "n_eff": 9944.0,
+    "ci95": [
+     0.5603,
+     0.5797
+    ]
+   },
+   "0.01": {
+    "design_effect": 5.51,
+    "n_eff": 1804.7,
+    "ci95": [
+     0.5472,
+     0.5928
+    ]
+   },
+   "0.05": {
+    "design_effect": 23.55,
+    "n_eff": 422.3,
+    "ci95": [
+     0.5228,
+     0.6172
+    ]
+   },
+   "0.1": {
+    "design_effect": 46.1,
+    "n_eff": 215.7,
+    "ci95": [
+     0.5039,
+     0.6361
+    ]
+   },
+   "0.3": {
+    "design_effect": 136.3,
+    "n_eff": 73.0,
+    "ci95": [
+     0.4564,
+     0.6836
+    ]
+   },
+   "1.0": {
+    "design_effect": 452.0,
+    "n_eff": 22.0,
+    "ci95": [
+     0.3631,
+     0.7769
+    ]
+   }
+  },
+  "participant_level_t": {
+   "0.05": {
+    "ci95": [
+     0.5478,
+     0.5922
+    ],
+    "t_vs_chance": 22.2,
+    "p_vs_chance": 4.6e-16
+   },
+   "0.1": {
+    "ci95": [
+     0.5257,
+     0.6143
+    ],
+    "t_vs_chance": 11.1,
+    "p_vs_chance": 3.02e-10
+   },
+   "0.2": {
+    "ci95": [
+     0.4813,
+     0.6587
+    ],
+    "t_vs_chance": 5.55,
+    "p_vs_chance": 1.65e-05
+   },
+   "0.3": {
+    "ci95": [
+     0.437,
+     0.703
+    ],
+    "t_vs_chance": 3.7,
+    "p_vs_chance": 0.00133
+   }
+  },
+  "between_participant_sd_needed_to_lose_significance": 0.534,
+  "min_images_if_each_image_one_unit": 9,
+  "shares_sum": 1.0
+ },
+ "V6_table3": {
+  "rows": {
+   "RGB only": {
+    "mean": 0.1455,
+    "sd": 0.00212,
+    "table_mean": 0.1455,
+    "table_sd": 0.0021,
+    "mean_ok": true,
+    "sd_ok": true
+   },
+   "RGB + generated tactile": {
+    "mean": 0.133,
+    "sd": 0.00141,
+    "table_mean": 0.133,
+    "table_sd": 0.0014,
+    "mean_ok": true,
+    "sd_ok": true
+   },
+   "RGB + real tactile (oracle)": {
+    "mean": 0.131,
+    "sd": 0.00141,
+    "table_mean": 0.131,
+    "table_sd": 0.0014,
+    "mean_ok": true,
+    "sd_ok": true
+   }
+  },
+  "relative_reduction_vs_rgb": {
+   "generated": 0.0859,
+   "oracle": 0.0997
+  },
+  "share_of_oracle_gain_recovered": 0.862,
+  "per_run_gap_to_oracle": [
+   0.002,
+   0.002
+  ],
+  "per_run_gain_over_rgb": [
+   0.012,
+   0.013
+  ],
+  "paired_t_rgb_vs_generated": {
+   "t": 25.0,
+   "df": 1,
+   "p_two_sided": 0.0255,
+   "p_range_if_table_values_rounded": [
+    6.1e-17,
+    0.076
+   ],
+   "note": "표 값이 소수 셋째 자리 반올림이라 각 값을 +-0.0005 안 11점 격자로 움직여 본 범위"
+  },
+  "welch_rgb_vs_generated": {
+   "t": 6.93,
+   "df": 1.74,
+   "p_two_sided": 0.0286
+  },
+  "constant_predictor": {
+   "target_range": [
+    0.1,
+    0.9
+   ],
+   "max_variance_any_distribution": 0.16000000000000003,
+   "max_variance_two_disclosed_rules_grid": 0.0213,
+   "argmax": {
+    "base": 0.39,
+    "p_slippery": 0.5,
+    "p_soft": 0.5
+   },
+   "max_variance_two_rules_any_joint": 0.04,
+   "two_rules_note": "두 속성이 독립인 격자에서는 최대 0.0213(빈도 각 0.5). 두 속성이 완전히 엇갈리면(soft만 반, slippery만 반) 0.04",
+   "needed": {
+    "RGB only": {
+     "mse": 0.1455,
+     "var_needed_to_beat_constant": 0.1455,
+     "share_of_max_var": 0.909,
+     "endpoint_mass_needed": 0.909
+    },
+    "RGB + generated tactile": {
+     "mse": 0.133,
+     "var_needed_to_beat_constant": 0.133,
+     "share_of_max_var": 0.831,
+     "endpoint_mass_needed": 0.831
+    },
+    "RGB + real tactile (oracle)": {
+     "mse": 0.131,
+     "var_needed_to_beat_constant": 0.131,
+     "share_of_max_var": 0.819,
+     "endpoint_mass_needed": 0.819
+    }
+   },
+   "note": "상수(표지 평균) 예측의 MSE는 Var(y)이고, [0.1, 0.9] 위 분포의 분산은 0.16(Popoviciu)을 넘지 못함. 공개된 두 규칙만 있으면 값의 폭이 0.4라 0.04 이하. 끝점 질량은 0.1과 0.9에 반씩, 나머지는 0.5에 두는 혼합 기준"
+  },
+  "alternative_readings": {
+   "RGB only": {
+    "if_rmse_then_mse": 0.0212,
+    "if_standardized_target_r2": 0.8545
+   },
+   "RGB + generated tactile": {
+    "if_rmse_then_mse": 0.0177,
+    "if_standardized_target_r2": 0.867
+   },
+   "RGB + real tactile (oracle)": {
+    "if_rmse_then_mse": 0.0172,
+    "if_standardized_target_r2": 0.869
+   }
+  }
+ },
+ "V7_gtpo": {
+  "r_sem_range": [
+   0.0,
+   1.65
+  ],
+  "upper_clip_reachable": false,
+  "r_sem_zero_below_cos": -0.1,
+  "r_fmt_values": [
+   0.0,
+   0.5,
+   1.0
+  ],
+  "r_vocab_range": [
+   0.0,
+   0.5
+  ],
+  "r_total_max": 3.15,
+  "scales_match_section_4_1": {
+   "fmt_max": 1.0,
+   "sem_slope": 1.5,
+   "vocab_max": 0.5,
+   "stated": [
+    1.0,
+    1.5,
+    0.5
+   ]
+  },
+  "advantage_examples": {
+   "small_spread": {
+    "rewards": [
+     3.0,
+     3.01,
+     3.02,
+     3.03
+    ],
+    "adv": [
+     -1.33,
+     -0.443,
+     0.443,
+     1.33
+    ]
+   },
+   "one_outlier": {
+    "rewards": [
+     3.0,
+     3.0,
+     3.0,
+     3.1
+    ],
+    "adv": [
+     -0.576,
+     -0.576,
+     -0.576,
+     1.728
+    ]
+   },
+   "wide": {
+    "rewards": [
+     1.0,
+     2.0,
+     3.0,
+     3.15
+    ],
+    "adv": [
+     -1.489,
+     -0.332,
+     0.824,
+     0.997
+    ]
+   }
+  },
+  "advantage_facts": {
+   "G": 4,
+   "sum_of_squares": 4,
+   "max_abs": 1.732,
+   "note": "모집단 SD(1/G)로 나누면 묶음마다 이점의 제곱합이 G이고 |A| 최대는 sqrt(G - 1). 보상 폭이 0.01이어도 0.1이어도 같은 크기"
+  },
+  "shift_invariance": "R_sem 안의 +0.1(곱하면 +0.15)은 묶음 평균에서 빠져 이점을 바꾸지 않음. cos < -0.1에서 0으로 잘릴 때만 영향",
+  "missing": [
+   "한 단계의 프롬프트 수(batch)",
+   "묶음당 정책 갱신 횟수",
+   "LoRA rank",
+   "SFT 데이터와 단계 수",
+   "생성 길이와 온도",
+   "문장 인코더 E의 이름",
+   "V_phys 단어 목록"
+  ]
+ },
+ "V8_contact_loss": {
+  "weight_inside_square": 25.0,
+  "weight_if_outside": 5.0,
+  "loss_weight_share_on_boosted": {
+   "0.1": {
+    "as_written_M_inside_square": 0.735,
+    "if_M_times_squared_error": 0.357
+   },
+   "0.3": {
+    "as_written_M_inside_square": 0.915,
+    "if_M_times_squared_error": 0.682
+   },
+   "0.5": {
+    "as_written_M_inside_square": 0.962,
+    "if_M_times_squared_error": 0.833
+   },
+   "0.7": {
+    "as_written_M_inside_square": 0.983,
+    "if_M_times_squared_error": 0.921
+   }
+  },
+  "boosted_fraction_after_minmax": {
+   "flat_noise": {
+    "mean": 0.505,
+    "sd": 0.087
+   },
+   "tilted_plane_plus_noise": {
+    "mean": 0.5,
+    "sd": 0.006
+   },
+   "central_bump_r0.2": {
+    "mean": 0.172,
+    "sd": 0.002
+   },
+   "single_ridge": {
+    "mean": 0.125,
+    "sd": 0.0
+   }
+  },
+  "trials_per_case": 200,
+  "seed": 0,
+  "note": "식 (8)은 M을 제곱 노름 안에 두므로 문턱 위 화소의 제곱 오차 가중은 25. 깊이는 영상마다 최소-최대로 [0, 1]에 펴므로 평평한 면도 문턱 0.5 위가 절반 안팎"
+ },
+ "V9_nfd": {
+  "assumed_n_eval": 1200,
+  "frechet_distance_if_nfd_times_n": {
+   "Pix2Pix": 994.8,
+   "Pix2Pix-Turbo": 753.6,
+   "VisGel (adapted)": 519.6,
+   "SDXL baseline": 1005.6,
+   "Mix-Fusion": 289.2,
+   "Four-channel": 418.8,
+   "PhysTacGen": 333.6
+  },
+  "covariance_rank_max": 1199,
+  "inception_dim": 2048,
+  "note": "nFD = FD / 평가 수(§4.1). 같은 N이면 순위는 FD와 같음. 특징망 이름은 논문에 없고, Inception pool3(2048차원)이면 N = 1,200의 표본 공분산은 계수가 최대 1,199"
+ },
+ "V10_init": {
+  "response_norm_ratio_if_depth_equals_gray": 1.26,
+  "note": "깊이 채널 가중을 RGB 가중의 평균으로 두면, 깊이가 회색조와 비슷할 때 첫 층 응답이 커짐(같은 필터면 4/3). 0으로 두는 초기화와 달리 처음부터 회색조 같은 기여가 있음"
+ },
+ "T4": {
+  "7-label classifier": {
+   "SES": 0.732,
+   "BLEU": 29.3,
+   "ROUGE": 52.7,
+   "PPL": 12.9,
+   "Judge": 2.94,
+   "Human": 16
+  },
+  "SFT Qwen": {
+   "SES": 0.461,
+   "BLEU": 18.4,
+   "ROUGE": 32.7,
+   "PPL": 14.3,
+   "Judge": 3.42,
+   "Human": 27
+  },
+  "GTPO Qwen": {
+   "SES": 0.586,
+   "BLEU": 26.8,
+   "ROUGE": 44.5,
+   "PPL": 10.8,
+   "Judge": 4.65,
+   "Human": 57
+  }
+ }
+}
