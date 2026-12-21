@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(463편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(464편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (27) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (28) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -222,10 +222,11 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-22 | [목표는 맞고 몸이 다르다: 고정 VLA의 액추에이션 시프트 읽기](papers/right_goal_wrong_body/) | 가중치를 고정한 VLA가 배포 때 지연과 이득이 바뀌어도 성공하는지 보는 ReGround를 읽었습니다. 표 2의 과제별 값으로 표 1을 다시 맞추고, 회복률 주장과 복합 시프트의 Oracle 정의를 확인했습니다. 재현은 하지 않았습니다. |
 | 2026-11-21 | [Right Checkpoint: 다지 손 VLA 미세조정에서 SFT 성공률을 믿어도 되는가](papers/dexvla_checkpoint/) | π0.5를 LEAP 16자유도 손에 맞출 때, SFT 롤아웃 성공률로 체크포인트를 고르는 관행이 잠재 잡음 조종 후 성능을 예측하는지 표 수치로 재계산했습니다. 공식 코드는 없습니다. |
 
-## NeurIPS 2026 (27)
+## NeurIPS 2026 (28)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
+| 2026-12-21 | [손이 물체에 얼마나 깊이 들어갔는지 남기는 접촉 표현: VolCo 다시 읽기](papers/volco/) | NeurIPS 2026 논문 VolCo를 표 재계산과 유의성 검정, 공식 코드 정적 대조, CPU toy로 읽었습니다. 'much less severe penetrations'는 PD 평균 1.40–2.76배이고, 물체당 20표본(공식 설정 기본값) 가정에서 PD 개선은 Holm 보정 뒤에도 유의하지만 SD와 GRAB CA 개선은 표준편차보다 훨씬 작습니다. 교차 부피 IV는 GRAB 3위, HO3D 5위이고, 공식 IV 계산은 물체 밖 1 mm 띠의 손 부피도 셉니다. 2차원 toy에서 부피 격자는 관통 깊이를 거의 그대로 남겼고(회귀 기울기 0.97), 같은 점 수의 표면 점 지도는 절반쯤 잃었습니다(0.49). 코드에는 VolumeVAE 100 epoch, 기본 설정의 회전 증강 꺼짐, 맞춤 가중치 값처럼 논문과 다르거나 논문에 없는 설정이 있습니다. |
 | 2026-12-21 | [맞는 동작을 냈다고 원본을 옮긴 것일까: 골격 사이 리타게팅의 비식별성 다시 읽기](papers/retarget_nonident/) | NeurIPS 2026 논문 'Why Cross-Skeleton Retargeting Is Non-Identifiable'을 두 이론 결과의 재유도, 공식 저장소의 결과 파일로 한 표 재계산, CPU 토이로 읽었습니다. 게이지 정리의 증명은 맞고 희소성 없이도 성립하며, 게이지는 논문의 O(d)^K 하한보다 큽니다. 조건부 평균 명제는 자기 포함 균등 짝짓기를 가정하지만 저장소의 합성 사다리와 G1 평균화 목적은 자기 클립을 빼고 뽑아, 베이즈 해가 원본에 따라 바뀝니다. 진단 지표 SIF는 원본 무시는 잘 잡지만 크기에 무관해 붕괴한 출력도 0.3–0.7을 낼 수 있고, 목적 값이 같은 다른 사상(게이지 원소)은 가리지 못합니다. 14개 방법 가운데 9개가 바닥이거나 근처라는 판정은 결과 파일과 Holm 보정으로 그대로 유지됩니다. |
 | 2026-12-21 | [능동 촉각 벤치마크를 시드 5개로 읽기: Tactile MNIST 다시 보기](papers/tactile_mnist/) | NeurIPS 2026 평가·데이터 트랙 논문 Tactile MNIST(v6)를 공식 저장소의 기준선 곡선, 그림 5의 벡터 판독, 코드 정적 대조, CPU 장난감으로 읽었습니다. TactileMNIST에서는 능동 탐색이 무작위보다 분명히 낫지만(최종 87.4% 대 53.2%), 38개 비교 중 시드 5개로 Holm 보정 뒤 구분되는 것은 21–27개이고 TMBS의 Starstruck·PrimitiveGeometries·Toolbox는 세 방법 모두 blind 근처입니다. 표 15의 스텝 제한 두 개(Toolbox 64, TactileMNISTVolume 32)는 코드·곡선의 32·16과 다르고, 실제 데이터 분할은 본문 90/10과 표 3의 500/100이 다릅니다. 부록 H의 sim-to-real 수치는 저장소 곡선으로 소수 첫째 자리까지 다시 나옵니다. |
 | 2026-12-21 | [가지를 잃지 않는 하이브리드 입자 필터: VHyDRO 다시 읽기](papers/contact_mode_filter/) | NeurIPS 2026 포스터 'Support-Safe Variational Hybrid Filtering for Contact-Mode and Sparse-Law Recovery'(VHyDRO)를 증명 재추적, 직접 짠 토이 네 개, 표 재계산으로 읽었습니다. 정리 1–3의 증명은 맞고 토이에서도 성립합니다. 방어 혼합은 1차원 접촉 블록에서 가지 소실을 막지만, 정리 1의 상한은 제안 분포를 쓰지 않아 부트스트랩 필터보다 나은 예산을 인증하지 못하고, 토이에서는 ESS가 가지 소실을 드러내지 못했습니다. 표에서는 경험 상대분산 열이 72행 모두 상대 가중분산의 1/64이고, 기본 방법이 낮은 가림에서 여섯 지표 모두 가장 나쁘며, 분할 지표의 우위는 ARI와 변화점 F1에서만 표의 SEM으로 뚜렷합니다. |

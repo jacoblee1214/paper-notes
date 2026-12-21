@@ -1,0 +1,910 @@
+{
+ "source": "arXiv:2610.10197 v1, paper/paper.txt",
+ "assumptions": {
+  "n_per_method": "물체 수 x 20 (GRAB 6 x 20 = 120, HO3D 10 x 20 = 200). 20은 코드 기본값(test.n_samples)이며 논문에 없음. 기준선도 같은 수로 가정",
+  "pm": "표 2·3의 ±는 표본 표준편차(논문 체크리스트 7번 '1-sigma', 코드 on_test_epoch_end의 np.std over 모든 표본)",
+  "lognormal": "V6의 중앙값은 분포를 로그정규로 가정한 예시 계산",
+  "coverage": "V11의 물체 표면적은 대략 치수를 가정한 상자 근사"
+ },
+ "V1_table1": {
+  "Sparse (64x4^3)": {
+   "computed_pct": [
+    40.13,
+    19.97,
+    5.09,
+    10.57
+   ],
+   "reported_pct": [
+    40.1,
+    20.0,
+    5.1,
+    10.6
+   ],
+   "match_0.05": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "Normal (128x8^3)": {
+   "computed_pct": [
+    43.43,
+    22.08,
+    5.2,
+    11.46
+   ],
+   "reported_pct": [
+    43.4,
+    22.1,
+    5.2,
+    11.4
+   ],
+   "match_0.05": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "sparse_points": 4096,
+  "normal_points": 65536,
+  "loc_table1": 388,
+  "loc_40pct_text": 440
+ },
+ "V2_pct": {
+  "T2": {
+   "SD": {
+    "best_baseline": "FAGrasp",
+    "baseline": 0.61,
+    "ours": 0.52,
+    "computed_pct": 14.754,
+    "table_pct": 14.8,
+    "text_pct": 14.8
+   },
+   "PD": {
+    "best_baseline": "GrabNet",
+    "baseline": 0.4,
+    "ours": 0.27,
+    "computed_pct": 32.5,
+    "table_pct": 32.5,
+    "text_pct": 32.5
+   },
+   "CA": {
+    "best_baseline": "FAGrasp",
+    "baseline": 30.6,
+    "ours": 31.1,
+    "computed_pct": 1.634,
+    "table_pct": 1.6,
+    "text_pct": 1.6
+   }
+  },
+  "T3": {
+   "SD": {
+    "best_baseline": "FAGrasp",
+    "baseline": 1.21,
+    "ours": 1.06,
+    "computed_pct": 12.397,
+    "table_pct": 12.3,
+    "text_pct": 12.3
+   },
+   "PD": {
+    "best_baseline": "ContactGen",
+    "baseline": 0.98,
+    "ours": 0.7,
+    "computed_pct": 28.571,
+    "table_pct": 28.6,
+    "text_pct": 28.5
+   },
+   "CA": {
+    "best_baseline": "FAGrasp",
+    "baseline": 38.4,
+    "ours": 45.4,
+    "computed_pct": 18.229,
+    "table_pct": 18.2,
+    "text_pct": 18.2
+   }
+  },
+  "loc_text_grab": 499,
+  "loc_text_ho3d": 502,
+  "note": "표 3 SD: (1.21-1.06)/1.21 = 12.40%, 표와 본문은 12.3%. 표 3 PD: 28.57%, 표 28.6% 대 본문 28.5%"
+ },
+ "V3_rank": {
+  "T2": {
+   "SD": {
+    "ranking": [
+     "Ours",
+     "FAGrasp",
+     "GrabNet",
+     "ContactGen",
+     "FastGrasp"
+    ],
+    "ours_rank": 1,
+    "n_methods": 5
+   },
+   "PD": {
+    "ranking": [
+     "Ours",
+     "GrabNet",
+     "ContactGen",
+     "FastGrasp",
+     "FAGrasp"
+    ],
+    "ours_rank": 1,
+    "n_methods": 5
+   },
+   "IV": {
+    "ranking": [
+     "FastGrasp",
+     "ContactGen",
+     "Ours",
+     "FAGrasp",
+     "GrabNet"
+    ],
+    "ours_rank": 3,
+    "n_methods": 5
+   },
+   "CA": {
+    "ranking": [
+     "Ours",
+     "FAGrasp",
+     "GrabNet",
+     "ContactGen",
+     "FastGrasp"
+    ],
+    "ours_rank": 1,
+    "n_methods": 5
+   },
+   "Entropy": {
+    "ranking": [
+     "GrabNet",
+     "FastGrasp",
+     "Ours",
+     "ContactGen",
+     "FAGrasp"
+    ],
+    "ours_rank": 3,
+    "values": {
+     "GrabNet": 2.79,
+     "ContactGen": 2.76,
+     "FastGrasp": 2.77,
+     "FAGrasp": 2.65,
+     "Ours": 2.77
+    }
+   },
+   "Cluster Size": {
+    "ranking": [
+     "ContactGen",
+     "FAGrasp",
+     "Ours",
+     "GrabNet",
+     "FastGrasp"
+    ],
+    "ours_rank": 3,
+    "values": {
+     "GrabNet": 2.57,
+     "ContactGen": 4.28,
+     "FastGrasp": 0.41,
+     "FAGrasp": 3.84,
+     "Ours": 3.61
+    }
+   }
+  },
+  "T3": {
+   "SD": {
+    "ranking": [
+     "Ours",
+     "FAGrasp",
+     "GrabNet",
+     "FastGrasp",
+     "ContactGen",
+     "GraspTTA"
+    ],
+    "ours_rank": 1,
+    "n_methods": 6
+   },
+   "PD": {
+    "ranking": [
+     "Ours",
+     "ContactGen",
+     "GrabNet",
+     "GraspTTA",
+     "FastGrasp",
+     "FAGrasp"
+    ],
+    "ours_rank": 1,
+    "n_methods": 6
+   },
+   "IV": {
+    "ranking": [
+     "GraspTTA",
+     "ContactGen",
+     "GrabNet",
+     "FastGrasp",
+     "Ours",
+     "FAGrasp"
+    ],
+    "ours_rank": 5,
+    "n_methods": 6
+   },
+   "CA": {
+    "ranking": [
+     "Ours",
+     "FAGrasp",
+     "GrabNet",
+     "ContactGen",
+     "FastGrasp",
+     "GraspTTA"
+    ],
+    "ours_rank": 1,
+    "n_methods": 6
+   },
+   "Entropy": {
+    "ranking": [
+     "GrabNet",
+     "Ours",
+     "ContactGen",
+     "GraspTTA",
+     "FastGrasp",
+     "FAGrasp"
+    ],
+    "ours_rank": 2,
+    "values": {
+     "GrabNet": 2.87,
+     "GraspTTA": 2.76,
+     "ContactGen": 2.77,
+     "FastGrasp": 2.76,
+     "FAGrasp": 2.76,
+     "Ours": 2.85
+    }
+   },
+   "Cluster Size": {
+    "ranking": [
+     "ContactGen",
+     "FAGrasp",
+     "Ours",
+     "GrabNet",
+     "FastGrasp",
+     "GraspTTA"
+    ],
+    "ours_rank": 3,
+    "values": {
+     "GrabNet": 3.18,
+     "GraspTTA": 0.22,
+     "ContactGen": 4.56,
+     "FastGrasp": 0.34,
+     "FAGrasp": 4.17,
+     "Ours": 3.85
+    }
+   }
+  }
+ },
+ "V4_pd_ratio_baseline_over_ours": {
+  "T2": {
+   "GrabNet": 1.481,
+   "ContactGen": 1.926,
+   "FastGrasp": 1.963,
+   "FAGrasp": 2.704
+  },
+  "T3": {
+   "GrabNet": 1.486,
+   "GraspTTA": 1.6,
+   "ContactGen": 1.4,
+   "FastGrasp": 1.686,
+   "FAGrasp": 2.757
+  }
+ },
+ "V5_welch": {
+  "T2": {
+   "SD": {
+    "vs": "FAGrasp",
+    "n_assumed": 120,
+    "t": -0.652,
+    "df": 168.57809,
+    "p": 0.51529,
+    "cohen_d": -0.08417,
+    "n_needed_per_method_p05": 1085
+   },
+   "PD": {
+    "vs": "GrabNet",
+    "n_assumed": 120,
+    "t": -3.2332,
+    "df": 229.55932,
+    "p": 0.0014,
+    "cohen_d": -0.4174,
+    "n_needed_per_method_p05": 45
+   },
+   "CA": {
+    "vs": "FAGrasp",
+    "n_assumed": 120,
+    "t": 0.32184,
+    "df": 232.81999,
+    "p": 0.74786,
+    "cohen_d": 0.04155,
+    "n_needed_per_method_p05": 4451
+   },
+   "IV": {
+    "vs": "FastGrasp",
+    "n_assumed": 120,
+    "t": 4.18745,
+    "df": 183.11004,
+    "p": 4e-05,
+    "cohen_d": 0.5406,
+    "n_needed_per_method_p05": 27
+   }
+  },
+  "T3": {
+   "SD": {
+    "vs": "FAGrasp",
+    "n_assumed": 200,
+    "t": -0.82904,
+    "df": 390.57873,
+    "p": 0.40759,
+    "cohen_d": -0.0829,
+    "n_needed_per_method_p05": 1118
+   },
+   "PD": {
+    "vs": "ContactGen",
+    "n_assumed": 200,
+    "t": -3.92463,
+    "df": 383.37937,
+    "p": 0.0001,
+    "cohen_d": -0.39246,
+    "n_needed_per_method_p05": 50
+   },
+   "CA": {
+    "vs": "FAGrasp",
+    "n_assumed": 200,
+    "t": 2.71665,
+    "df": 368.25368,
+    "p": 0.00691,
+    "cohen_d": 0.27166,
+    "n_needed_per_method_p05": 105
+   },
+   "IV": {
+    "vs": "GraspTTA",
+    "n_assumed": 200,
+    "t": 3.85576,
+    "df": 205.09943,
+    "p": 0.00015,
+    "cohen_d": 0.38558,
+    "n_needed_per_method_p05": 52
+   }
+  },
+  "holm_family_6": [
+   {
+    "table": "T2",
+    "metric": "SD",
+    "p": 0.51529,
+    "holm": 1.0
+   },
+   {
+    "table": "T2",
+    "metric": "PD",
+    "p": 0.0014,
+    "holm": 0.00702
+   },
+   {
+    "table": "T2",
+    "metric": "CA",
+    "p": 0.74786,
+    "holm": 1.0
+   },
+   {
+    "table": "T3",
+    "metric": "SD",
+    "p": 0.40759,
+    "holm": 1.0
+   },
+   {
+    "table": "T3",
+    "metric": "PD",
+    "p": 0.0001,
+    "holm": 0.00062
+   },
+   {
+    "table": "T3",
+    "metric": "CA",
+    "p": 0.00691,
+    "holm": 0.02762
+   }
+  ],
+  "loc_pm": 497
+ },
+ "V6_skew": {
+  "T2": {
+   "GrabNet": {
+    "SD": {
+     "mean_minus_sd": -1.05,
+     "lognormal_median": 0.451,
+     "lognormal_sigma": 1.278
+    },
+    "IV": {
+     "mean_minus_sd": -2.46,
+     "lognormal_median": 4.463,
+     "lognormal_sigma": 1.01
+    }
+   },
+   "ContactGen": {
+    "SD": {
+     "mean_minus_sd": -1.15,
+     "lognormal_median": 1.289,
+     "lognormal_sigma": 1.084
+    },
+    "IV": {
+     "mean_minus_sd": -0.14,
+     "lognormal_median": 2.299,
+     "lognormal_sigma": 0.857
+    }
+   },
+   "FastGrasp": {
+    "SD": {
+     "mean_minus_sd": -1.16,
+     "lognormal_median": 1.444,
+     "lognormal_sigma": 1.066
+    },
+    "PD": {
+     "mean_minus_sd": -0.13,
+     "lognormal_median": 0.332,
+     "lognormal_sigma": 0.968
+    },
+    "IV": {
+     "mean_minus_sd": -0.17,
+     "lognormal_median": 1.37,
+     "lognormal_sigma": 0.882
+    }
+   },
+   "FAGrasp": {
+    "SD": {
+     "mean_minus_sd": -0.76,
+     "lognormal_median": 0.248,
+     "lognormal_sigma": 1.341
+    }
+   },
+   "Ours": {
+    "SD": {
+     "mean_minus_sd": -0.12,
+     "lognormal_median": 0.328,
+     "lognormal_sigma": 0.96
+    },
+    "PD": {
+     "mean_minus_sd": -0.01,
+     "lognormal_median": 0.187,
+     "lognormal_sigma": 0.855
+    },
+    "IV": {
+     "mean_minus_sd": -0.27,
+     "lognormal_median": 2.579,
+     "lognormal_sigma": 0.874
+    }
+   }
+  },
+  "T3": {
+   "GrabNet": {
+    "SD": {
+     "mean_minus_sd": -1.23,
+     "lognormal_median": 0.794,
+     "lognormal_sigma": 1.189
+    }
+   },
+   "GraspTTA": {
+    "SD": {
+     "mean_minus_sd": -0.04,
+     "lognormal_median": 2.935,
+     "lognormal_sigma": 0.838
+    }
+   },
+   "ContactGen": {
+    "SD": {
+     "mean_minus_sd": -0.9,
+     "lognormal_median": 2.116,
+     "lognormal_sigma": 0.977
+    }
+   },
+   "FastGrasp": {
+    "SD": {
+     "mean_minus_sd": -0.86,
+     "lognormal_median": 1.485,
+     "lognormal_sigma": 1.016
+    },
+    "IV": {
+     "mean_minus_sd": -10.16,
+     "lognormal_median": 4.158,
+     "lognormal_sigma": 1.289
+    }
+   },
+   "FAGrasp": {
+    "SD": {
+     "mean_minus_sd": -0.72,
+     "lognormal_median": 0.643,
+     "lognormal_sigma": 1.125
+    },
+    "IV": {
+     "mean_minus_sd": -48.2,
+     "lognormal_median": 19.813,
+     "lognormal_sigma": 1.288
+    }
+   },
+   "Ours": {
+    "SD": {
+     "mean_minus_sd": -0.62,
+     "lognormal_median": 0.566,
+     "lognormal_sigma": 1.121
+    },
+    "IV": {
+     "mean_minus_sd": -16.4,
+     "lognormal_median": 4.042,
+     "lognormal_sigma": 1.409
+    }
+   }
+  }
+ },
+ "V7_iv_over_ca": {
+  "T2": {
+   "iv_over_ca_cm": {
+    "GrabNet": 0.2914,
+    "ContactGen": 0.1668,
+    "FastGrasp": 0.1519,
+    "FAGrasp": 0.1549,
+    "Ours": 0.1215
+   },
+   "ranking_low_first": [
+    "Ours",
+    "FastGrasp",
+    "FAGrasp",
+    "ContactGen",
+    "GrabNet"
+   ]
+  },
+  "T3": {
+   "iv_over_ca_cm": {
+    "GrabNet": 0.2643,
+    "GraspTTA": 0.2048,
+    "ContactGen": 0.2015,
+    "FastGrasp": 0.5271,
+    "FAGrasp": 1.1823,
+    "Ours": 0.2401
+   },
+   "ranking_low_first": [
+    "ContactGen",
+    "GraspTTA",
+    "Ours",
+    "GrabNet",
+    "FastGrasp",
+    "FAGrasp"
+   ]
+  },
+  "note": "평균의 비. 코드의 IV/CA는 표본별 비의 평균이라 값이 다를 수 있음"
+ },
+ "V8_ablation": {
+  "single_factor_pairs": [
+   {
+    "from": 1,
+    "to": 2,
+    "factor": "VolCo",
+    "delta": {
+     "SD": -0.44,
+     "PD": 0.0,
+     "IV": -2.3,
+     "CR": 0.08,
+     "CA": -5.2
+    }
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "factor": "Stability Loss",
+    "delta": {
+     "SD": -0.04,
+     "PD": -0.03,
+     "IV": -0.23,
+     "CR": 0.0,
+     "CA": -0.4
+    }
+   },
+   {
+    "from": 2,
+    "to": 4,
+    "factor": "Prior Guidance",
+    "delta": {
+     "SD": 0.35,
+     "PD": -0.19,
+     "IV": 1.82,
+     "CR": 0.0,
+     "CA": 7.0
+    }
+   },
+   {
+    "from": 3,
+    "to": 6,
+    "factor": "Prior Guidance",
+    "delta": {
+     "SD": -0.14,
+     "PD": -0.18,
+     "IV": 1.42,
+     "CR": 0.0,
+     "CA": 11.7
+    }
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "factor": "Initialization",
+    "delta": {
+     "SD": -0.85,
+     "PD": 0.03,
+     "IV": -0.55,
+     "CR": 0.0,
+     "CA": 2.0
+    }
+   },
+   {
+    "from": 4,
+    "to": 6,
+    "factor": "Stability Loss",
+    "delta": {
+     "SD": -0.53,
+     "PD": -0.02,
+     "IV": -0.63,
+     "CR": 0.0,
+     "CA": 4.3
+    }
+   },
+   {
+    "from": 5,
+    "to": 7,
+    "factor": "Stability Loss",
+    "delta": {
+     "SD": -0.26,
+     "PD": 0.01,
+     "IV": 0.17,
+     "CR": 0.0,
+     "CA": 2.6
+    }
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "factor": "Initialization",
+    "delta": {
+     "SD": -0.58,
+     "PD": 0.06,
+     "IV": 0.25,
+     "CR": 0.0,
+     "CA": 0.3
+    }
+   }
+  ],
+  "text_pairs": {
+   "VolCo (1->2)": [
+    {
+     "pair": "1->2",
+     "factors_changed": [
+      "VolCo"
+     ],
+     "single_factor": true
+    }
+   ],
+   "Prior guidance (2->4; 3->5)": [
+    {
+     "pair": "2->4",
+     "factors_changed": [
+      "Prior Guidance"
+     ],
+     "single_factor": true
+    },
+    {
+     "pair": "3->5",
+     "factors_changed": [
+      "Prior Guidance",
+      "Stability Loss",
+      "Initialization"
+     ],
+     "single_factor": false
+    }
+   ],
+   "Initialization (4->5; 6->7)": [
+    {
+     "pair": "4->5",
+     "factors_changed": [
+      "Initialization"
+     ],
+     "single_factor": true
+    },
+    {
+     "pair": "6->7",
+     "factors_changed": [
+      "Initialization"
+     ],
+     "single_factor": true
+    }
+   ],
+   "Stability loss (4->6; 5->7)": [
+    {
+     "pair": "4->6",
+     "factors_changed": [
+      "Stability Loss"
+     ],
+     "single_factor": true
+    },
+    {
+     "pair": "5->7",
+     "factors_changed": [
+      "Stability Loss"
+     ],
+     "single_factor": true
+    }
+   ]
+  },
+  "lowest_pd_row": 6,
+  "lowest_pd": 0.21,
+  "loc_text": 586
+ },
+ "V9_table5": {
+  "GrabNet": {
+   "sum": 0.14,
+   "reported_total": 0.14,
+   "match_0.05": true
+  },
+  "GraspTTA": {
+   "sum": 7.0,
+   "reported_total": 7.0,
+   "match_0.05": true
+  },
+  "ContactGen": {
+   "sum": 43.94,
+   "reported_total": 44.0,
+   "match_0.05": false
+  },
+  "FastGrasp": {
+   "sum": 8.6,
+   "reported_total": 8.6,
+   "match_0.05": true
+  },
+  "FAGrasp": {
+   "sum": 39.515,
+   "reported_total": 39.5,
+   "match_0.05": true
+  },
+  "Point-Contact Diff": {
+   "sum": 7.59,
+   "reported_total": 7.59,
+   "match_0.05": true
+  },
+  "VolCoDiff-S": {
+   "sum": 10.37,
+   "reported_total": 10.4,
+   "match_0.05": true
+  },
+  "VolCoDiff": {
+   "sum": 10.67,
+   "reported_total": 10.7,
+   "match_0.05": true
+  },
+  "diffusion_inference_rank": [
+   "Point-Contact Diff",
+   "VolCoDiff",
+   "VolCoDiff-S",
+   "FastGrasp"
+  ],
+  "optimization_time_rank": [
+   "Point-Contact Diff",
+   "VolCoDiff-S",
+   "VolCoDiff",
+   "GraspTTA",
+   "FAGrasp",
+   "ContactGen"
+  ],
+  "volcodiff_opt_rank_all": 3,
+  "volcodiff_opt_rank_excl_S": 2,
+  "batch_1_to_10": {
+   "VolCoDiff": [
+    5.28,
+    5.47,
+    1.036
+   ],
+   "Point-Contact Diff": [
+    2.9,
+    19.57,
+    6.748
+   ]
+  },
+  "params_M": [
+   74.04,
+   24.41
+  ],
+  "tflops": [
+   2.01,
+   13.2
+  ],
+  "loc_text": 621
+ },
+ "V10_cross_table": {
+  "t4_row7_eq_t2_ours": true,
+  "t4_row1_eq_t5_point_contact": true,
+  "t5_eq_t2_baselines": {
+   "GrabNet": true,
+   "ContactGen": true,
+   "FastGrasp": true,
+   "FAGrasp": true
+  },
+  "t5_volcodiff_eq_t2_ours": true,
+  "grasptta_grab_only_in_t5": [
+   3.35,
+   0.64
+  ]
+ },
+ "V11_geometry": {
+  "128x8^3": {
+   "grid_gap_mm": 2.857,
+   "d0_mm": 1.429,
+   "points_total": 65536,
+   "points_per_volume": 512,
+   "contact_at_1gap": 0.25,
+   "contact_at_3mm": 0.227
+  },
+  "64x4^3": {
+   "grid_gap_mm": 6.667,
+   "d0_mm": 3.333,
+   "points_total": 4096,
+   "points_per_volume": 64,
+   "contact_at_1gap": 0.25,
+   "contact_at_3mm": 1.0
+  },
+  "cover": {
+   "volume_cm3": 8.0,
+   "max_planar_area_per_cube_cm2": [
+    4.0,
+    5.196
+   ],
+   "max_cover_128_cm2": [
+    512.0,
+    665.1
+   ],
+   "max_cover_64_cm2": [
+    256.0,
+    332.6
+   ],
+   "box_surface_cm2": {
+    "crackerbox_like_16x21x7cm": 1190,
+    "sugarbox_like_9x17.5x4.5cm": 553.5,
+    "mustard_like_9.5x6x19cm": 703.0,
+    "mug_like_8x8x8cm": 384
+   },
+   "loc_claim": 264
+  }
+ },
+ "V12_data": {
+  "frames_train": 323622,
+  "volumes_total": 331388928,
+  "reported_M": 331.4,
+  "match": true,
+  "train_near_points_per_frame": 282.7,
+  "train_near_points_per_frame_if_far10pct": 257.0,
+  "val_frames_x4": 31028,
+  "test_frames_x64": 64768,
+  "val_near_per_frame": 266.9,
+  "test_near_per_frame": 211.0,
+  "note": "프레임당 근방 부피 수는 시험 프레임 수를 64배 하향 표집 전 수로 되돌린 가정 계산. 코드 grab_local_grid.yaml의 far_point_rate 0.1(손 없는 부피 10% 추가)은 논문에 없음",
+  "loc": 1035
+ },
+ "V13_misc": {
+  "cr_wilson_n120": [
+   0.969,
+   1.0
+  ],
+  "cr_wilson_n200": [
+   0.9812,
+   1.0
+  ],
+  "entropy_max_ln20": 2.9957,
+  "entropy_range_reported": [
+   2.65,
+   2.87
+  ],
+  "entropy_range_over_max": [
+   0.885,
+   0.958
+  ]
+ }
+}
