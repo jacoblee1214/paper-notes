@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(461편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(462편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (25) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (26) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -222,11 +222,12 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-22 | [목표는 맞고 몸이 다르다: 고정 VLA의 액추에이션 시프트 읽기](papers/right_goal_wrong_body/) | 가중치를 고정한 VLA가 배포 때 지연과 이득이 바뀌어도 성공하는지 보는 ReGround를 읽었습니다. 표 2의 과제별 값으로 표 1을 다시 맞추고, 회복률 주장과 복합 시프트의 Oracle 정의를 확인했습니다. 재현은 하지 않았습니다. |
 | 2026-11-21 | [Right Checkpoint: 다지 손 VLA 미세조정에서 SFT 성공률을 믿어도 되는가](papers/dexvla_checkpoint/) | π0.5를 LEAP 16자유도 손에 맞출 때, SFT 롤아웃 성공률로 체크포인트를 고르는 관행이 잠재 잡음 조종 후 성능을 예측하는지 표 수치로 재계산했습니다. 공식 코드는 없습니다. |
 
-## NeurIPS 2026 (25)
+## NeurIPS 2026 (26)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
 | 2026-12-21 | [능동 촉각 벤치마크를 시드 5개로 읽기: Tactile MNIST 다시 보기](papers/tactile_mnist/) | NeurIPS 2026 평가·데이터 트랙 논문 Tactile MNIST(v6)를 공식 저장소의 기준선 곡선, 그림 5의 벡터 판독, 코드 정적 대조, CPU 장난감으로 읽었습니다. TactileMNIST에서는 능동 탐색이 무작위보다 분명히 낫지만(최종 87.4% 대 53.2%), 38개 비교 중 시드 5개로 Holm 보정 뒤 구분되는 것은 21–27개이고 TMBS의 Starstruck·PrimitiveGeometries·Toolbox는 세 방법 모두 blind 근처입니다. 표 15의 스텝 제한 두 개(Toolbox 64, TactileMNISTVolume 32)는 코드·곡선의 32·16과 다르고, 실제 데이터 분할은 본문 90/10과 표 3의 500/100이 다릅니다. 부록 H의 sim-to-real 수치는 저장소 곡선으로 소수 첫째 자리까지 다시 나옵니다. |
+| 2026-12-21 | [가지를 잃지 않는 하이브리드 입자 필터: VHyDRO 다시 읽기](papers/contact_mode_filter/) | NeurIPS 2026 포스터 'Support-Safe Variational Hybrid Filtering for Contact-Mode and Sparse-Law Recovery'(VHyDRO)를 증명 재추적, 직접 짠 토이 네 개, 표 재계산으로 읽었습니다. 정리 1–3의 증명은 맞고 토이에서도 성립합니다. 방어 혼합은 1차원 접촉 블록에서 가지 소실을 막지만, 정리 1의 상한은 제안 분포를 쓰지 않아 부트스트랩 필터보다 나은 예산을 인증하지 못하고, 토이에서는 ESS가 가지 소실을 드러내지 못했습니다. 표에서는 경험 상대분산 열이 72행 모두 상대 가중분산의 1/64이고, 기본 방법이 낮은 가림에서 여섯 지표 모두 가장 나쁘며, 분할 지표의 우위는 ARI와 변화점 F1에서만 표의 SEM으로 뚜렷합니다. |
 | 2026-12-21 | [VLM으로 자리를 잡고 잔차 RL로 꽂기: Semantics-to-Contact 다시 읽기](papers/sem2contact/) | NeurIPS 2026 논문 Semantics-to-Contact(S2C)를 표 재계산과 검정, 일관성 검사, 작은 CPU toy로 읽었습니다. 시각 변화 실험(표 2)에서는 48개 칸 모두 S2C가 기준선보다 유의하게 높지만, 훈련 설정(표 1)에서는 HIL-ConRFT 대비 과제별 3승 2무 1패이고 합계 차이는 Fisher p = 0.62입니다. HIL-ConRFT 평균 91.76%는 칸 값으로 91.67%입니다. 절제에서 물체 중심 증강의 몫은 p ≤ 1.3e-10으로 크고, VLM 1단계의 몫은 두 설정을 합쳐야 p = 0.012로 보입니다. toy에서는 영역 지정이 희소 보상 탐색을 약 100배 줄이지만 고정 목표에서는 시연 초기화가 비슷한 몫을 하고, 포인팅 잡음이 성공 상한을 정합니다. |
 | 2026-12-21 | [RGB에서 광학 촉각 영상을 만드는 PhysTacGen: 표 재계산과 두 가지 토이로 다시 읽기](papers/phystacgen/) | NeurIPS 2026 논문 PhysTacGen을 표 재계산과 합성 데이터 토이 두 개로 읽었습니다. 외부 기준선보다 SSIM·LPIPS가 크게 좋고 사람 선호 57%는 어떤 독립 단위로 봐도 우연 수준 위입니다. 반면 문구 출처 비교(GTPO 대 SFT, SSIM +0.016)는 논문이 적은 분할 사이 변동 폭(5% 미만) 안이고, 대비가 낮은 촉각 영상에서는 입력을 보지 않는 평균 영상도 SSIM이 0.98까지 나와 SSIM 0.9대의 차이를 가를 기준이 필요합니다. 분할 전 교차 모달 고르기는 RGB를 쓰는 예측에 더 유리한 방향이었고, 대리 과제의 MSE는 표지 범위에서 상수 예측이 가질 수 있는 상한의 82–91%라 척도 확인이 필요합니다. |
 | 2026-12-20 | [힘을 전역 조건으로 넣는 흐름 매칭 정책: ForceFlow 다시 읽기](papers/forceflow/) | NeurIPS 2026 논문 ForceFlow를 표 재계산, 그림 안 글자 값의 검정, 공식 코드 정적 대조, 직접 짠 1축 토이로 읽었습니다. ForceVLA 대비 '37%'는 평균의 %p 차이(36.67, 상대 81.5%)이고 합산 우위는 분명하지만, 과제별로 가장 강한 외부 기준선과 갈리는 과제는 여섯 중 둘입니다. 'lower cost'는 힘 MAE이고 분산이 없으며, 힘 자기 조절의 근거는 시행 간 흩어짐(분산비 6–42배)입니다. 공간 OOD는 V2F를 붙여도 ID의 11–50%이고 포인팅 몫과 힘 정책 몫은 나눌 수 없습니다. 공식 코드는 최적화·배치·사전학습 설정이 논문과 다르고, 32걸음 열린 루프로 1.15초마다 힘을 다시 읽습니다. 토이에서 AdaLN 융합의 이점은 영상에 지름길이 있을 때만 나타났습니다. |
