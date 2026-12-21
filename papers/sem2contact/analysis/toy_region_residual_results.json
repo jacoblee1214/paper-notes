@@ -1,0 +1,396 @@
+{
+ "settings": {
+  "workspace_mm": [
+   450.0,
+   300.0
+  ],
+  "capture_radius_mm": 5.0,
+  "exec_noise_sd_mm": 1.0,
+  "episodes_per_iter": 10,
+  "budget_episodes": 5000,
+  "seeds": 50,
+  "seed_base": 0,
+  "vlm_bias_mm": 8.0,
+  "cem_alpha": 0.7,
+  "init_sd_mm": {
+   "global": 100.0,
+   "demo_or_local": 10.0
+  }
+ },
+ "variants": {
+  "global_fixed": {
+   "ceiling": 1.0,
+   "first_success_episodes": {
+    "median": 774.0,
+    "p25": 339.5,
+    "p75": 2007.75
+   },
+   "never_succeeded": 4,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 2070.0,
+    "p25": 1235.0,
+    "p75": 2990.0
+   },
+   "not_reached_within_budget": 4,
+   "final_policy_success_mean": 0.9126
+  },
+  "global_varying": {
+   "ceiling": 0.25,
+   "first_success_episodes": {
+    "median": 1004.0,
+    "p25": 441.5,
+    "p75": 2073.5
+   },
+   "never_succeeded": 3,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 3040.0,
+    "p25": 2507.5,
+    "p75": 3740.0
+   },
+   "not_reached_within_budget": 18,
+   "final_policy_success_mean": 0.1551
+  },
+  "demo_fixed": {
+   "ceiling": 1.0,
+   "first_success_episodes": {
+    "median": 13.0,
+    "p25": 7.0,
+    "p75": 29.75
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 30.0,
+    "p25": 20.0,
+    "p75": 47.5
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.9952
+  },
+  "local_sigma_0": {
+   "ceiling": 1.0,
+   "first_success_episodes": {
+    "median": 8.0,
+    "p25": 3.0,
+    "p75": 13.5
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 20.0,
+    "p25": 10.0,
+    "p75": 30.0
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.9918
+  },
+  "local_sigma_1": {
+   "ceiling": 0.9981,
+   "first_success_episodes": {
+    "median": 13.5,
+    "p25": 5.25,
+    "p75": 18.75
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 30.0,
+    "p25": 20.0,
+    "p75": 37.5
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.9769
+  },
+  "local_sigma_2": {
+   "ceiling": 0.9179,
+   "first_success_episodes": {
+    "median": 9.0,
+    "p25": 5.0,
+    "p75": 16.0
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 40.0,
+    "p25": 20.0,
+    "p75": 57.5
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.8849
+  },
+  "local_sigma_3": {
+   "ceiling": 0.7135,
+   "first_success_episodes": {
+    "median": 8.0,
+    "p25": 6.0,
+    "p75": 17.75
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 40.0,
+    "p25": 22.5,
+    "p75": 60.0
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.6763
+  },
+  "local_sigma_4": {
+   "ceiling": 0.5206,
+   "first_success_episodes": {
+    "median": 8.5,
+    "p25": 4.0,
+    "p75": 18.5
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 70.0,
+    "p25": 30.0,
+    "p75": 552.5
+   },
+   "not_reached_within_budget": 0,
+   "final_policy_success_mean": 0.4838
+  },
+  "local_sigma_6": {
+   "ceiling": 0.2867,
+   "first_success_episodes": {
+    "median": 11.0,
+    "p25": 5.0,
+    "p75": 22.0
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 40.0,
+    "p25": 27.5,
+    "p75": 80.0
+   },
+   "not_reached_within_budget": 2,
+   "final_policy_success_mean": 0.2466
+  },
+  "local_sigma_8": {
+   "ceiling": 0.1749,
+   "first_success_episodes": {
+    "median": 8.5,
+    "p25": 5.25,
+    "p75": 17.0
+   },
+   "never_succeeded": 0,
+   "episodes_to_90pct_of_ceiling": {
+    "median": 70.0,
+    "p25": 20.0,
+    "p75": 460.0
+   },
+   "not_reached_within_budget": 3,
+   "final_policy_success_mean": 0.1421
+  }
+ },
+ "ceiling_curve": {
+  "r_f=3": [
+   0.9889,
+   0.9855,
+   0.9727,
+   0.9439,
+   0.8946,
+   0.8273,
+   0.7496,
+   0.6697,
+   0.5934,
+   0.524,
+   0.4624,
+   0.4088,
+   0.3624,
+   0.3224,
+   0.288,
+   0.2583,
+   0.2326,
+   0.2103,
+   0.1908,
+   0.1739,
+   0.1589,
+   0.1458,
+   0.1341,
+   0.1238,
+   0.1145,
+   0.1062,
+   0.0988,
+   0.0921,
+   0.0861,
+   0.0806,
+   0.0756,
+   0.071,
+   0.0669,
+   0.0631,
+   0.0596,
+   0.0564,
+   0.0534,
+   0.0507,
+   0.0481,
+   0.0458,
+   0.0436,
+   0.0415,
+   0.0396,
+   0.0379,
+   0.0362,
+   0.0347,
+   0.0332,
+   0.0318,
+   0.0306
+  ],
+  "r_f=5": [
+   1.0,
+   1.0,
+   1.0,
+   0.9997,
+   0.9981,
+   0.9924,
+   0.9786,
+   0.9539,
+   0.9179,
+   0.8728,
+   0.8217,
+   0.7677,
+   0.7135,
+   0.6608,
+   0.6107,
+   0.5639,
+   0.5206,
+   0.4809,
+   0.4447,
+   0.4117,
+   0.3817,
+   0.3544,
+   0.3297,
+   0.3072,
+   0.2867,
+   0.268,
+   0.251,
+   0.2354,
+   0.2212,
+   0.2081,
+   0.1961,
+   0.1851,
+   0.1749,
+   0.1656,
+   0.1569,
+   0.1488,
+   0.1414,
+   0.1345,
+   0.128,
+   0.122,
+   0.1164,
+   0.1112,
+   0.1063,
+   0.1017,
+   0.0974,
+   0.0933,
+   0.0895,
+   0.086,
+   0.0826
+  ],
+  "r_f=8": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.9999,
+   0.9996,
+   0.9983,
+   0.9949,
+   0.9879,
+   0.9762,
+   0.9592,
+   0.9372,
+   0.9106,
+   0.8805,
+   0.8478,
+   0.8134,
+   0.7782,
+   0.7428,
+   0.7079,
+   0.6738,
+   0.6408,
+   0.6092,
+   0.5789,
+   0.5501,
+   0.5228,
+   0.497,
+   0.4727,
+   0.4498,
+   0.4282,
+   0.4079,
+   0.3888,
+   0.3708,
+   0.3539,
+   0.3381,
+   0.3231,
+   0.309,
+   0.2958,
+   0.2833,
+   0.2715,
+   0.2604,
+   0.25,
+   0.2401,
+   0.2307,
+   0.2219,
+   0.2135,
+   0.2056,
+   0.198
+  ]
+ },
+ "ceiling_curve_sigma_grid": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  1.75,
+  2.0,
+  2.25,
+  2.5,
+  2.75,
+  3.0,
+  3.25,
+  3.5,
+  3.75,
+  4.0,
+  4.25,
+  4.5,
+  4.75,
+  5.0,
+  5.25,
+  5.5,
+  5.75,
+  6.0,
+  6.25,
+  6.5,
+  6.75,
+  7.0,
+  7.25,
+  7.5,
+  7.75,
+  8.0,
+  8.25,
+  8.5,
+  8.75,
+  9.0,
+  9.25,
+  9.5,
+  9.75,
+  10.0,
+  10.25,
+  10.5,
+  10.75,
+  11.0,
+  11.25,
+  11.5,
+  11.75,
+  12.0
+ ],
+ "table4_rates_to_sigma_mm": {
+  "YOLOE 0/10": "inf",
+  "SAM 3 3/10": 5.83,
+  "Qwen3-VL-8B 5/10": 4.13,
+  "MolmoPoint-8B 10/10 (Wilson 하한 72.2%)": 2.96
+ },
+ "note": "표 4의 성공률은 전체 파이프라인 성공이고 위치 오차만의 함수가 아니다. 환산값은 이 toy의 가정(r_f = 5 mm, 체계 오차 완전 보정, 가우스 잡음) 아래의 참고값이다",
+ "runtime_s": 6.63
+}

@@ -1,0 +1,1461 @@
+{
+ "paper": "arXiv:2611.07532 v1 (2026-11-05)",
+ "assumptions": [
+  "표 1·2·3 칸당 20회, 표 4·5·6 10회(캡션 값). 시행은 서로 독립이라고 가정",
+  "Fisher는 양측, Wilson 95%, CMH는 연속성 보정 Mantel-Haenszel, Holm은 같은 표 안의 비교 묶음 기준",
+  "검정력은 정규근사(양측 0.05, 80%)와 Fisher 모의실험(시드 0, 4,000회)"
+ ],
+ "V1_table1": {
+  "avg": {
+   "ACT": {
+    "successes": 3,
+    "n": 120,
+    "recomputed_pct": 2.5,
+    "mean_of_task_rates_pct": 2.5,
+    "reported_pct": 2.5,
+    "diff_pct_points": 0.0
+   },
+   "SERL": {
+    "successes": 0,
+    "n": 120,
+    "recomputed_pct": 0.0,
+    "mean_of_task_rates_pct": 0.0,
+    "reported_pct": 0.0,
+    "diff_pct_points": 0.0
+   },
+   "Octo-small": {
+    "successes": 7,
+    "n": 120,
+    "recomputed_pct": 5.83,
+    "mean_of_task_rates_pct": 5.83,
+    "reported_pct": 5.83,
+    "diff_pct_points": 0.0
+   },
+   "HIL-SERL": {
+    "successes": 109,
+    "n": 120,
+    "recomputed_pct": 90.83,
+    "mean_of_task_rates_pct": 90.83,
+    "reported_pct": 90.83,
+    "diff_pct_points": 0.0
+   },
+   "HIL-ConRFT": {
+    "successes": 110,
+    "n": 120,
+    "recomputed_pct": 91.67,
+    "mean_of_task_rates_pct": 91.67,
+    "reported_pct": 91.76,
+    "diff_pct_points": 0.09
+   },
+   "S2C": {
+    "successes": 113,
+    "n": 120,
+    "recomputed_pct": 94.17,
+    "mean_of_task_rates_pct": 94.17,
+    "reported_pct": 94.17,
+    "diff_pct_points": 0.0
+   }
+  },
+  "wilson_avg": {
+   "ACT": [
+    0.0085,
+    0.0709
+   ],
+   "SERL": [
+    0.0,
+    0.031
+   ],
+   "Octo-small": [
+    0.0285,
+    0.1155
+   ],
+   "HIL-SERL": [
+    0.8433,
+    0.948
+   ],
+   "HIL-ConRFT": [
+    0.8534,
+    0.9541
+   ],
+   "S2C": [
+    0.8845,
+    0.9715
+   ]
+  },
+  "tt_sum_min": {
+   "SERL": 720,
+   "HIL-SERL": 480,
+   "HIL-ConRFT": 350,
+   "S2C": 320
+  },
+  "per_task_vs": {
+   "HIL-SERL": {
+    "diff_successes": {
+     "Charger": 1,
+     "USB-Easy": 0,
+     "USB-Hard": 2,
+     "Tube-Easy": 0,
+     "Tube-Medium": 1,
+     "Tube-Hard": 0
+    },
+    "s2c_higher": 3,
+    "tie": 3,
+    "s2c_lower": 0,
+    "ties_at_20of20": 2,
+    "per_task_fisher_p": {
+     "Charger": 1.0,
+     "USB-Easy": 1.0,
+     "USB-Hard": 0.4872,
+     "Tube-Easy": 1.0,
+     "Tube-Medium": 1.0,
+     "Tube-Hard": 1.0
+    },
+    "tt_diff_min": {
+     "Charger": 0,
+     "USB-Easy": -30,
+     "USB-Hard": -60,
+     "Tube-Easy": -10,
+     "Tube-Medium": -30,
+     "Tube-Hard": -30
+    }
+   },
+   "HIL-ConRFT": {
+    "diff_successes": {
+     "Charger": 2,
+     "USB-Easy": 0,
+     "USB-Hard": 1,
+     "Tube-Easy": 0,
+     "Tube-Medium": 1,
+     "Tube-Hard": -1
+    },
+    "s2c_higher": 3,
+    "tie": 2,
+    "s2c_lower": 1,
+    "ties_at_20of20": 2,
+    "per_task_fisher_p": {
+     "Charger": 0.4872,
+     "USB-Easy": 1.0,
+     "USB-Hard": 1.0,
+     "Tube-Easy": 1.0,
+     "Tube-Medium": 1.0,
+     "Tube-Hard": 1.0
+    },
+    "tt_diff_min": {
+     "Charger": 0,
+     "USB-Easy": -10,
+     "USB-Hard": 0,
+     "Tube-Easy": 0,
+     "Tube-Medium": -10,
+     "Tube-Hard": -10
+    }
+   }
+  },
+  "fisher_pooled": {
+   "HIL-SERL": 0.4632,
+   "HIL-ConRFT": 0.6161
+  },
+  "cmh": {
+   "HIL-SERL": {
+    "chi2": 0.5831,
+    "p": 0.4451167666399406,
+    "or_mh": 1.714
+   },
+   "HIL-ConRFT": {
+    "chi2": 0.2704,
+    "p": 0.6030877350432717,
+    "or_mh": 1.517
+   }
+  },
+  "power": {
+   "n_per_arm_for_0.94_vs_0.91": 1652,
+   "fisher_power_n120_0.942_vs_0.917": 0.07075,
+   "fisher_power_n20_1.0_vs_0.8": 0.3695,
+   "n_per_arm_for_1.0_vs_0.9_approx": 100
+  },
+  "tt_note": "TT는 학습기 쪽 actor-critic 최적화 시간(분, 표 1 캡션). SERL은 모든 과제 120분이고 성공 0이라 상한 예산일 가능성이 있음(정의는 논문에 없음)"
+ },
+ "V2_table2": {
+  "avg": {
+   "Patterned tablecloth + Position": {
+    "HIL-SERL": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "HIL-ConRFT": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "S2C": {
+     "successes": 83,
+     "recomputed_pct": 69.17,
+     "reported_pct": 69.17,
+     "wilson": [
+      0.6042,
+      0.7673
+     ]
+    }
+   },
+   "Strong sun light + Position": {
+    "HIL-SERL": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "HIL-ConRFT": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "S2C": {
+     "successes": 101,
+     "recomputed_pct": 84.17,
+     "reported_pct": 84.17,
+     "wilson": [
+      0.7659,
+      0.8962
+     ]
+    }
+   },
+   "Color light + Position": {
+    "HIL-SERL": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "HIL-ConRFT": {
+     "successes": 0,
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0,
+     "wilson": [
+      0.0,
+      0.031
+     ]
+    },
+    "S2C": {
+     "successes": 95,
+     "recomputed_pct": 79.17,
+     "reported_pct": 79.17,
+     "wilson": [
+      0.7105,
+      0.8547
+     ]
+    }
+   },
+   "Flashing white light + Red tablecloth + Position": {
+    "HIL-SERL": {
+     "successes": 11,
+     "recomputed_pct": 9.17,
+     "reported_pct": 9.17,
+     "wilson": [
+      0.052,
+      0.1567
+     ]
+    },
+    "HIL-ConRFT": {
+     "successes": 16,
+     "recomputed_pct": 13.33,
+     "reported_pct": 13.33,
+     "wilson": [
+      0.0838,
+      0.2056
+     ]
+    },
+    "S2C": {
+     "successes": 99,
+     "recomputed_pct": 82.5,
+     "reported_pct": 82.5,
+     "wilson": [
+      0.7472,
+      0.8826
+     ]
+    }
+   }
+  },
+  "overall": {
+   "s2c_successes": 378,
+   "n": 480,
+   "recomputed_pct": 78.75,
+   "reported_pct": 78.75,
+   "wilson": [
+    0.7487,
+    0.8217
+   ]
+  },
+  "cells": [
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Easy",
+    "s2c": 15,
+    "base": 0,
+    "fisher_p": 7.708572780875339e-07,
+    "holm_p": 1.8500574674100813e-05
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Hard",
+    "s2c": 11,
+    "base": 0,
+    "fisher_p": 0.00014530659691950015,
+    "holm_p": 0.001017146178436501
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Easy",
+    "s2c": 13,
+    "base": 0,
+    "fisher_p": 1.2884328790891639e-05,
+    "holm_p": 0.0002319179182360495
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Medium",
+    "s2c": 14,
+    "base": 0,
+    "fisher_p": 3.340381538379314e-06,
+    "holm_p": 6.680763076758627e-05
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Hard",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Easy",
+    "s2c": 15,
+    "base": 0,
+    "fisher_p": 7.708572780875339e-07,
+    "holm_p": 1.8500574674100813e-05
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Hard",
+    "s2c": 11,
+    "base": 0,
+    "fisher_p": 0.00014530659691950015,
+    "holm_p": 0.001017146178436501
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Easy",
+    "s2c": 13,
+    "base": 0,
+    "fisher_p": 1.2884328790891639e-05,
+    "holm_p": 0.0002319179182360495
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Medium",
+    "s2c": 14,
+    "base": 0,
+    "fisher_p": 3.340381538379314e-06,
+    "holm_p": 6.680763076758627e-05
+   },
+   {
+    "setting": "Patterned tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Hard",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "Charger",
+    "s2c": 20,
+    "base": 0,
+    "fisher_p": 1.4508889103849688e-11,
+    "holm_p": 6.96426676984785e-10
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Easy",
+    "s2c": 17,
+    "base": 0,
+    "fisher_p": 2.5695242602917798e-08,
+    "holm_p": 8.222477632933695e-07
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Hard",
+    "s2c": 15,
+    "base": 0,
+    "fisher_p": 7.708572780875339e-07,
+    "holm_p": 1.8500574674100813e-05
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Easy",
+    "s2c": 20,
+    "base": 0,
+    "fisher_p": 1.4508889103849688e-11,
+    "holm_p": 6.96426676984785e-10
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Medium",
+    "s2c": 16,
+    "base": 0,
+    "fisher_p": 1.5417145561750679e-07,
+    "holm_p": 4.31680075729019e-06
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Hard",
+    "s2c": 13,
+    "base": 0,
+    "fisher_p": 1.2884328790891639e-05,
+    "holm_p": 0.0002319179182360495
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Charger",
+    "s2c": 20,
+    "base": 0,
+    "fisher_p": 1.4508889103849688e-11,
+    "holm_p": 6.96426676984785e-10
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Easy",
+    "s2c": 17,
+    "base": 0,
+    "fisher_p": 2.5695242602917798e-08,
+    "holm_p": 8.222477632933695e-07
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Hard",
+    "s2c": 15,
+    "base": 0,
+    "fisher_p": 7.708572780875339e-07,
+    "holm_p": 1.8500574674100813e-05
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Easy",
+    "s2c": 20,
+    "base": 0,
+    "fisher_p": 1.4508889103849688e-11,
+    "holm_p": 6.96426676984785e-10
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Medium",
+    "s2c": 16,
+    "base": 0,
+    "fisher_p": 1.5417145561750679e-07,
+    "holm_p": 4.31680075729019e-06
+   },
+   {
+    "setting": "Strong sun light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Hard",
+    "s2c": 13,
+    "base": 0,
+    "fisher_p": 1.2884328790891639e-05,
+    "holm_p": 0.0002319179182360495
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Easy",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Hard",
+    "s2c": 19,
+    "base": 0,
+    "fisher_p": 3.046866711808435e-10,
+    "holm_p": 1.3406213531957115e-08
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Easy",
+    "s2c": 16,
+    "base": 0,
+    "fisher_p": 1.5417145561750679e-07,
+    "holm_p": 4.31680075729019e-06
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Medium",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Hard",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Easy",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Hard",
+    "s2c": 19,
+    "base": 0,
+    "fisher_p": 3.046866711808435e-10,
+    "holm_p": 1.3406213531957115e-08
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Easy",
+    "s2c": 16,
+    "base": 0,
+    "fisher_p": 1.5417145561750679e-07,
+    "holm_p": 4.31680075729019e-06
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Medium",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Color light + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Hard",
+    "s2c": 12,
+    "base": 0,
+    "fisher_p": 4.5095150768120733e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Easy",
+    "s2c": 19,
+    "base": 0,
+    "fisher_p": 3.046866711808435e-10,
+    "holm_p": 1.3406213531957115e-08
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "USB-Hard",
+    "s2c": 17,
+    "base": 0,
+    "fisher_p": 2.5695242602917798e-08,
+    "holm_p": 8.222477632933695e-07
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Easy",
+    "s2c": 17,
+    "base": 6,
+    "fisher_p": 0.0010645539010388843,
+    "holm_p": 0.005322769505194422
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Medium",
+    "s2c": 15,
+    "base": 2,
+    "fisher_p": 6.860629774979052e-05,
+    "holm_p": 0.0006313321107536903
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-SERL",
+    "task": "Tube-Hard",
+    "s2c": 13,
+    "base": 3,
+    "fisher_p": 0.003056449107617072,
+    "holm_p": 0.009169347322851216
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Charger",
+    "s2c": 18,
+    "base": 0,
+    "fisher_p": 3.3515533829892784e-09,
+    "holm_p": 1.3406213531957114e-07
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Easy",
+    "s2c": 19,
+    "base": 0,
+    "fisher_p": 3.046866711808435e-10,
+    "holm_p": 1.3406213531957115e-08
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "USB-Hard",
+    "s2c": 17,
+    "base": 0,
+    "fisher_p": 2.5695242602917798e-08,
+    "holm_p": 8.222477632933695e-07
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Easy",
+    "s2c": 17,
+    "base": 8,
+    "fisher_p": 0.007911693673651403,
+    "holm_p": 0.015823387347302806
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Medium",
+    "s2c": 15,
+    "base": 4,
+    "fisher_p": 0.0012318573521842855,
+    "holm_p": 0.005322769505194422
+   },
+   {
+    "setting": "Flashing white light + Red tablecloth + Position",
+    "vs": "HIL-ConRFT",
+    "task": "Tube-Hard",
+    "s2c": 13,
+    "base": 4,
+    "fisher_p": 0.009530108528996183,
+    "holm_p": 0.015823387347302806
+   }
+  ],
+  "setting_cmh": {
+   "Patterned tablecloth + Position": {
+    "HIL-SERL": {
+     "chi2": 122.483,
+     "p": 1.8096351934379514e-28,
+     "or_mh": "inf"
+    },
+    "HIL-ConRFT": {
+     "chi2": 122.483,
+     "p": 1.8096351934379514e-28,
+     "or_mh": "inf"
+    }
+   },
+   "Strong sun light + Position": {
+    "HIL-SERL": {
+     "chi2": 169.4915,
+     "p": 9.554838655481628e-39,
+     "or_mh": "inf"
+    },
+    "HIL-ConRFT": {
+     "chi2": 169.4915,
+     "p": 9.554838655481628e-39,
+     "or_mh": "inf"
+    }
+   },
+   "Color light + Position": {
+    "HIL-SERL": {
+     "chi2": 153.3618,
+     "p": 3.1930020391505527e-35,
+     "or_mh": "inf"
+    },
+    "HIL-ConRFT": {
+     "chi2": 153.3618,
+     "p": 3.1930020391505527e-35,
+     "or_mh": "inf"
+    }
+   },
+   "Flashing white light + Red tablecloth + Position": {
+    "HIL-SERL": {
+     "chi2": 125.5064,
+     "p": 3.9432070465917264e-29,
+     "or_mh": 36.918
+    },
+    "HIL-ConRFT": {
+     "chi2": 111.5423,
+     "p": 4.500935128647033e-26,
+     "or_mh": 24.056
+    }
+   }
+  },
+  "drop_from_table1": {
+   "Patterned tablecloth + Position": {
+    "pooled": "113/120 -> 83/120",
+    "fisher_p": 5.59613920547669e-07,
+    "per_task": {
+     "Charger": "20->18",
+     "USB-Easy": "20->15",
+     "USB-Hard": "20->11",
+     "Tube-Easy": "20->13",
+     "Tube-Medium": "17->14",
+     "Tube-Hard": "16->12"
+    },
+    "task_min": "USB-Hard",
+    "min_successes": 11
+   },
+   "Strong sun light + Position": {
+    "pooled": "113/120 -> 101/120",
+    "fisher_p": 0.020854158207160082,
+    "per_task": {
+     "Charger": "20->20",
+     "USB-Easy": "20->17",
+     "USB-Hard": "20->15",
+     "Tube-Easy": "20->20",
+     "Tube-Medium": "17->16",
+     "Tube-Hard": "16->13"
+    },
+    "task_min": "Tube-Hard",
+    "min_successes": 13
+   },
+   "Color light + Position": {
+    "pooled": "113/120 -> 95/120",
+    "fisher_p": 0.000985112881182169,
+    "per_task": {
+     "Charger": "20->18",
+     "USB-Easy": "20->18",
+     "USB-Hard": "20->19",
+     "Tube-Easy": "20->16",
+     "Tube-Medium": "17->12",
+     "Tube-Hard": "16->12"
+    },
+    "task_min": "Tube-Medium",
+    "min_successes": 12
+   },
+   "Flashing white light + Red tablecloth + Position": {
+    "pooled": "113/120 -> 99/120",
+    "fisher_p": 0.007994753706832143,
+    "per_task": {
+     "Charger": "20->18",
+     "USB-Easy": "20->19",
+     "USB-Hard": "20->17",
+     "Tube-Easy": "20->17",
+     "Tube-Medium": "17->15",
+     "Tube-Hard": "16->13"
+    },
+    "task_min": "Tube-Hard",
+    "min_successes": 13
+   }
+  },
+  "cells_s2c_higher": 48,
+  "cells_total": 48,
+  "cells_holm_sig_0.05": 48,
+  "weakest_cell": {
+   "setting": "Flashing white light + Red tablecloth + Position",
+   "vs": "HIL-ConRFT",
+   "task": "Tube-Easy",
+   "s2c": 17,
+   "base": 8,
+   "fisher_p": 0.007911693673651403,
+   "holm_p": 0.015823387347302806
+  },
+  "baseline_drop": {
+   "HIL-SERL": "109/120 (표 1) -> 설정별 0, 0, 0, 11 /120",
+   "HIL-ConRFT": "110/120 (표 1) -> 설정별 0, 0, 0, 16 /120"
+  }
+ },
+ "V3_table3": {
+  "avg": {
+   "Strong sun light + Red tablecloth + Position": {
+    "w/o HIL": {
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0
+    },
+    "w/o VLM": {
+     "recomputed_pct": 55.0,
+     "reported_pct": 55.0
+    },
+    "w/o OC-Aug": {
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0
+    },
+    "w/o Contact": {
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0
+    },
+    "S2C": {
+     "recomputed_pct": 75.0,
+     "reported_pct": 75.0
+    }
+   },
+   "Placing clutter around objects": {
+    "w/o HIL": {
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0
+    },
+    "w/o VLM": {
+     "recomputed_pct": 57.5,
+     "reported_pct": 57.5
+    },
+    "w/o OC-Aug": {
+     "recomputed_pct": 7.5,
+     "reported_pct": 7.5
+    },
+    "w/o Contact": {
+     "recomputed_pct": 0.0,
+     "reported_pct": 0.0
+    },
+    "S2C": {
+     "recomputed_pct": 77.5,
+     "reported_pct": 77.5
+    }
+   }
+  },
+  "vlm_effect": {
+   "Strong sun light + Red tablecloth + Position": {
+    "pooled": "30/40 vs 22/40",
+    "fisher_p": 0.1
+   },
+   "Placing clutter around objects": {
+    "pooled": "31/40 vs 23/40",
+    "fisher_p": 0.0938
+   }
+  },
+  "ocaug_effect": {
+   "Strong sun light + Red tablecloth + Position": {
+    "pooled": "30/40 vs 0/40",
+    "fisher_p": 1.9109933726359945e-13
+   },
+   "Placing clutter around objects": {
+    "pooled": "31/40 vs 3/40",
+    "fisher_p": 1.2540336807728434e-10
+   }
+  },
+  "vlm_cells": [
+   {
+    "setting": "Strong sun light + Red tablecloth + Position",
+    "task": "Charger",
+    "s2c": 16,
+    "wo_vlm": 10,
+    "fisher_p": 0.0958,
+    "holm_p": 0.3834
+   },
+   {
+    "setting": "Strong sun light + Red tablecloth + Position",
+    "task": "USB-Hard",
+    "s2c": 14,
+    "wo_vlm": 12,
+    "fisher_p": 0.7411,
+    "holm_p": 0.9602
+   },
+   {
+    "setting": "Placing clutter around objects",
+    "task": "Charger",
+    "s2c": 16,
+    "wo_vlm": 13,
+    "fisher_p": 0.4801,
+    "holm_p": 0.9602
+   },
+   {
+    "setting": "Placing clutter around objects",
+    "task": "USB-Hard",
+    "s2c": 15,
+    "wo_vlm": 10,
+    "fisher_p": 0.1908,
+    "holm_p": 0.5724
+   }
+  ],
+  "vlm_cmh_4strata": {
+   "chi2": 6.1709,
+   "p": 0.012986954671862424,
+   "or_mh": 2.495
+  },
+  "vlm_pooled_80": {
+   "s2c": 61,
+   "wo_vlm": 45,
+   "fisher_p": 0.0118,
+   "boschloo_p": 0.0086
+  },
+  "usb_clutter_10_vs_15": 0.1908,
+  "cross_table2": {
+   "table3_sun_red": {
+    "Charger": 16,
+    "USB-Hard": 14
+   },
+   "table2_sun": {
+    "Charger": 20,
+    "USB-Hard": 15
+   },
+   "table2_flash_red": {
+    "Charger": 18,
+    "USB-Hard": 17
+   },
+   "note": "표 3의 '강한 햇빛 + 빨간 식탁보 + 위치'는 표 2에 없는 설정이라 S2C 행을 바로 대조할 수 없음"
+  },
+  "text_claims": {
+   "sun_red_s2c": "본문 16/20, 14/20 = 표 3 일치",
+   "clutter_ocaug": "본문 2/20, 1/20 = 표 3 일치",
+   "clutter_s2c": "본문 16/20, 15/20 = 표 3 일치",
+   "wo_vlm": "본문 10/20·12/20, 13/20·10/20 = 표 3 일치",
+   "all_tasks": "본문 'complete failure across all tasks'(w/o HIL, w/o Contact)는 표 3의 두 과제(Charger, USB-Hard) 기준"
+  }
+ },
+ "V4_table4": {
+  "rows": {
+   "YOLOE": {
+    "time_s": 0.07,
+    "successes": 0,
+    "n": 10,
+    "wilson": [
+     0.0,
+     0.2775
+    ],
+    "fisher_vs_molmo": 0.0
+   },
+   "SAM 3": {
+    "time_s": 0.12,
+    "successes": 3,
+    "n": 10,
+    "wilson": [
+     0.1078,
+     0.6032
+    ],
+    "fisher_vs_molmo": 0.0031
+   },
+   "Qwen3-VL-8B": {
+    "time_s": 2.0,
+    "successes": 5,
+    "n": 10,
+    "wilson": [
+     0.2366,
+     0.7634
+    ],
+    "fisher_vs_molmo": 0.0325
+   },
+   "GPT-5.5 API": {
+    "time_s": 15.0,
+    "successes": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ],
+    "fisher_vs_molmo": 1.0
+   },
+   "MolmoPoint-8B": {
+    "time_s": 2.0,
+    "successes": 10,
+    "n": 10,
+    "wilson": [
+     0.7225,
+     1.0
+    ],
+    "fisher_vs_molmo": 1.0
+   }
+  },
+  "holm_vs_molmo": {
+   "YOLOE": 0.0,
+   "SAM 3": 0.0062,
+   "Qwen3-VL-8B": 0.0325
+  },
+  "molmo_failure_upper95": 0.2775,
+  "molmo_failure_upper95_with_table1_charger": {
+   "successes": "10/10 + 20/20(표 1 S2C Charger, 같은 파이프라인이라고 가정)",
+   "upper95": 0.1135
+  },
+  "text_vs_table": {
+   "sec4_1": "MolmoPoint 2 s, 'GPT-5 API (>= 10s)', 'open-source GPT-5'",
+   "table4": "GPT-5.5 API 15.00 s",
+   "sec5_2_ref": "본문은 이 비교를 'Table 2'로 가리킴(실제 표 4)"
+  }
+ },
+ "V5_table5": {
+  "Charger": {
+   "total": "67/90",
+   "cells": {
+    "A": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "B": {
+     "k": 9,
+     "wilson": [
+      0.5958,
+      0.9821
+     ]
+    },
+    "C": {
+     "k": 0,
+     "wilson": [
+      0.0,
+      0.2775
+     ]
+    },
+    "D": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "E": {
+     "k": 8,
+     "wilson": [
+      0.4902,
+      0.9433
+     ]
+    },
+    "F": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "G": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "H": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "I": {
+     "k": 0,
+     "wilson": [
+      0.0,
+      0.2775
+     ]
+    }
+   }
+  },
+  "USB-Easy": {
+   "total": "69/90",
+   "cells": {
+    "A": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "B": {
+     "k": 8,
+     "wilson": [
+      0.4902,
+      0.9433
+     ]
+    },
+    "C": {
+     "k": 3,
+     "wilson": [
+      0.1078,
+      0.6032
+     ]
+    },
+    "D": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "E": {
+     "k": 8,
+     "wilson": [
+      0.4902,
+      0.9433
+     ]
+    },
+    "F": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "G": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "H": {
+     "k": 10,
+     "wilson": [
+      0.7225,
+      1.0
+     ]
+    },
+    "I": {
+     "k": 0,
+     "wilson": [
+      0.0,
+      0.2775
+     ]
+    }
+   }
+  },
+  "claimed_robust": {
+   "A": {
+    "charger": 10,
+    "usb": 10,
+    "pooled_wilson": [
+     0.8389,
+     1.0
+    ]
+   },
+   "B": {
+    "charger": 9,
+    "usb": 8,
+    "pooled_wilson": [
+     0.6396,
+     0.9476
+    ]
+   },
+   "D": {
+    "charger": 10,
+    "usb": 10,
+    "pooled_wilson": [
+     0.8389,
+     1.0
+    ]
+   },
+   "E": {
+    "charger": 8,
+    "usb": 8,
+    "pooled_wilson": [
+     0.584,
+     0.9193
+    ]
+   },
+   "F": {
+    "charger": 10,
+    "usb": 10,
+    "pooled_wilson": [
+     0.8389,
+     1.0
+    ]
+   },
+   "H": {
+    "charger": 10,
+    "usb": 10,
+    "pooled_wilson": [
+     0.8389,
+     1.0
+    ]
+   },
+   "G": {
+    "charger": 10,
+    "usb": 10,
+    "pooled_wilson": [
+     0.8389,
+     1.0
+    ]
+   }
+  },
+  "desc": {
+   "A": "작업 공간 주변 물체 변화",
+   "B": "다른 색 식탁보",
+   "C": "흰 멀티탭 안의 분포 밖 물체",
+   "D": "강한 빛(정지·깜빡임)",
+   "E": "색 조명",
+   "F": "팔에 가한 약한 외력",
+   "G": "실내등 켜기·끄기",
+   "H": "실행 중 삽입 위치 미세 이동",
+   "I": "검은 충전기로 교체"
+  },
+  "prompt_note": "부록 D 프롬프트가 '흰 충전기(white charger)'·'흰 멀티탭(white power strip)'을 지정하고, 그림 1의 분할 프롬프트도 'White charger'. 과제 I(검은 충전기)는 0/10, 0/10"
+ },
+ "V6_table6": {
+  "table": {
+   "Test-tube Removal": {
+    "tt_min": 25,
+    "k": 9,
+    "n": 10,
+    "reported_pct": 90,
+    "wilson": [
+     0.5958,
+     0.9821
+    ]
+   },
+   "Hard-drive Removal": {
+    "tt_min": 35,
+    "k": 10,
+    "n": 10,
+    "reported_pct": 100,
+    "wilson": [
+     0.7225,
+     1.0
+    ]
+   }
+  },
+  "text": "본문: 'successfully completed all trials, achieving a success rate of 100% and 90% on both tasks'",
+  "diff": "표 6은 시험관 제거 9/10(90%), 하드디스크 제거 10/10(100%). 한 과제에 실패가 1회 있고, 본문의 100%·90% 순서는 표의 과제 순서와 반대"
+ },
+ "V7_appendix": {
+  "per_task": {
+   "Tube-Easy": {
+    "table": 7,
+    "demos": 30,
+    "rand": "5 cm x,y / 10 deg rz",
+    "xyz_bound": "45x20x20 cm",
+    "rpy": "rz +/-10 deg",
+    "action": "6D twist + 1D gripper"
+   },
+   "Tube-Medium": {
+    "table": 8,
+    "demos": 40,
+    "rand": "5 cm x,y / 10 deg rz",
+    "xyz_bound": "45x30x30 cm",
+    "rpy": "rz +/-10 deg",
+    "action": "6D twist + 1D gripper"
+   },
+   "Charger": {
+    "table": 9,
+    "demos": 38,
+    "rand": "5 cm x,y / 30 deg rz",
+    "xyz_bound": "45x30x30 cm",
+    "rpy": "rz +/-60 deg",
+    "action": "6D twist + 1D gripper"
+   },
+   "Tube-Hard": {
+    "table": 10,
+    "demos": 40,
+    "rand": "5 cm x,y / 10 deg rz",
+    "xyz_bound": "45x30x30 cm",
+    "rpy": "rz +/-10 deg",
+    "action": "6D twist + 1D gripper"
+   },
+   "USB-Easy": {
+    "table": 11,
+    "demos": 35,
+    "rand": "5 cm x,y / 30 deg rz",
+    "xyz_bound": "50x25x25 cm",
+    "rpy": "rz +/-60 deg",
+    "action": "6D twist"
+   },
+   "USB-Hard": {
+    "table": 12,
+    "demos": 35,
+    "rand": "10 cm x,y / 30 deg rz",
+    "xyz_bound": "50x25x25 cm",
+    "rpy": "rz +/-60 deg",
+    "action": "6D twist"
+   }
+  },
+  "demos_offline_range": [
+   30,
+   40
+  ],
+  "appendix_b": {
+   "ACT_Octo_baselines_demos": 50,
+   "rl_offline_demos": "30-40",
+   "s2c_base_ACT_demos": 40,
+   "s2c_base_epochs": 5000,
+   "ACT_baseline_epochs": 10000,
+   "octo_epochs": 20000
+  },
+  "table_refs": {
+   "A.3.2 Charger": "본문 'In Table 8'(표 8은 Tube-Medium), 실제 Charger 표는 표 9",
+   "A.2.1-A.6.1": "다섯 절이 'hardware setup for the motherboard assembly task'라고 적지만 그림 캡션은 'Sample input images', 논문에 메인보드 조립 과제는 없음"
+  },
+  "missing": [
+   "잔차 행동의 크기 한계(스케일·클리핑)",
+   "사람 개입 횟수·개입 시간 비율",
+   "실제 로봇 상호작용 시간(벽시계)",
+   "VLM 점의 위치 오차(mm)와 실패율(표 4의 10회 외)",
+   "사전 접촉 목표의 자세(방향)와 접근 높이",
+   "학습 종료 기준(TT가 수렴 시간인지 예산인지)",
+   "OC-Aug 배경 텍스처 분포 q(B)의 구성과 이미지 수",
+   "YOLOE 선형 탐침 학습에 쓴 마스크 수"
+  ]
+ },
+ "LOC": {
+  "abstract_consistently": [
+   34
+  ],
+  "t1_caption": [
+   471
+  ],
+  "t1_conrft_row": [
+   487
+  ],
+  "text_91_76": [
+   511
+  ],
+  "overall_78_75": [
+   518
+  ],
+  "removing_either": [
+   547
+  ],
+  "table2_ref_vlm": [
+   584
+  ],
+  "gpt5_open_source": [
+   259
+  ],
+  "gpt5_10s": [
+   262
+  ],
+  "eq5_se3": [
+   280
+  ],
+  "fig1_80": [
+   202
+  ],
+  "t5_caption": [
+   614
+  ],
+  "t6_text": [
+   632
+  ],
+  "appx_motherboard": [
+   904,
+   945,
+   985,
+   1031,
+   1054
+  ],
+  "appx_table8_charger": [
+   914,
+   949
+  ],
+  "appx_b_demos": [
+   1098
+  ],
+  "appx_b_base": [
+   1100
+  ],
+  "vlm_prompts": [
+   1145
+  ],
+  "tube_hard_prompt": [
+   1148
+  ],
+  "eq9_bc": [
+   332
+  ],
+  "alg_line4": [
+   351
+  ],
+  "episode_begin": [
+   253
+  ],
+  "checklist_q7": [
+   1308
+  ],
+  "act_cite": [
+   333
+  ]
+ }
+}
