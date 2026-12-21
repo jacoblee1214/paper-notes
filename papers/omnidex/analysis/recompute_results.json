@@ -1,0 +1,923 @@
+{
+ "paper": "OmniDex arXiv:2610.11194 v2 (v1과 본문 같음)",
+ "V1_table2": {
+  "rows": {
+   "Dstd": {
+    "sum_K": 1144,
+    "table_total_K": 1140.0,
+    "train_share_pct": 80.33216783216783,
+    "test_share_pct": 19.667832167832167,
+    "unseen_share_of_test_pct": 72.44444444444444
+   },
+   "Dmix": {
+    "sum_K": 938,
+    "table_total_K": 940.0,
+    "train_share_pct": 75.26652452025586,
+    "test_share_pct": 24.733475479744136,
+    "unseen_share_of_test_pct": 65.51724137931035
+   },
+   "Dbox": {
+    "sum_K": 140,
+    "table_total_K": 140.0,
+    "train_share_pct": 80.0,
+    "test_share_pct": 20.0,
+    "unseen_share_of_test_pct": 57.142857142857146
+   },
+   "Dgrid": {
+    "sum_K": 281,
+    "table_total_K": 280.0,
+    "train_share_pct": 87.54448398576513,
+    "test_share_pct": 12.455516014234876,
+    "unseen_share_of_test_pct": 68.57142857142857
+   },
+   "Dshelf": {
+    "sum_K": 146,
+    "table_total_K": 140.0,
+    "train_share_pct": 73.28767123287672,
+    "test_share_pct": 26.71232876712329,
+    "unseen_share_of_test_pct": 71.7948717948718
+   }
+  },
+  "total_K": 2649.0,
+  "total_from_table_M": 2.6399999999999997,
+  "density_tiers": {
+   "std_plus_mix_K": 2082,
+   "per_tier_if_equal_K": 694.0,
+   "paper_per_tier_K": 600,
+   "three_tiers_x_0p6M_K": 1800
+  },
+  "mini_split": {
+   "train_K": 91.9,
+   "test_K": 22.5,
+   "total_K": 114.4,
+   "paper": "roughly 90K"
+  },
+  "note": "본문 5.1 '8/2 split'과 표 2의 학습 비율 비교"
+ },
+ "V2_grasp_arithmetic": {
+  "grasps_per_scene": 153.84615384615384,
+  "grasps_per_object_in_scene_if_all_objects_targets": 34.18803418803419,
+  "assumption": "Dstd·Dmix 장면의 물체 수를 2–7개 균등(평균 4.5)으로 둠",
+  "dgn2": {
+   "grasps_per_scene": 51632.406287787184,
+   "grasps_total": 427000000.0,
+   "table1_scenes": "8K",
+   "table1_objects": "1K",
+   "abstract_objects": 1319
+  },
+  "ratio_scenes_omnidex_over_dgn2": 314.3893591293833,
+  "ratio_grasps_omnidex_over_dgn2": 0.936768149882904,
+  "ratio_grasps_per_scene_dgn2_over_omnidex": 335.6106408706167
+ },
+ "V3_compute": {
+  "seed_opt": {
+   "본문 '6,000개 이상'": {
+    "objects": 6000,
+    "seed_opt_A800_h": 12000.0
+   },
+   "공개 STD 자산의 고유 물체 이름 수(release_audit)": {
+    "objects": 6741,
+    "seed_opt_A800_h": 13482.0
+   }
+  },
+  "appendixD_geometry_h": 5000,
+  "appendixD_visual_h": 17000,
+  "geometry_gpu_s_per_scene": 6.923076923076923,
+  "visual_gpu_s_per_scene": 23.53846153846154,
+  "visual_gpu_s_per_view": 4.707692307692308,
+  "scene_level_opt_h_if_500_inits_per_object": 2925000.0,
+  "ratio_scene_opt_over_geometry": 585.0,
+  "note": "seed 최적화만으로 12,000 A800 시간(6,000개 기준)이라 부록 D의 기하 DB 5K 시간에 seed 단계가 들어 있는지 원문에 없음. 15분은 '물체 하나, 초기값 500개' 예시이고 여러 물체를 한 GPU에 묶었는지는 원문에 없음"
+ },
+ "V4_table3_consistency": {
+  "ordering_violations": [],
+  "n_rows": 26,
+  "text_vs_table": {
+   "claim_55_80": {
+    "text": "55.80 SRscene",
+    "equals_column": "SR*scene (finger-force trick)",
+    "SRscene_actual": 33.6,
+    "SRs": 55.8,
+    "line": 363
+   },
+   "claim_14_81": {
+    "diff_SRs": 14.81,
+    "diff_SR": 9.3
+   },
+   "claim_2_68": {
+    "diff_CFR": 2.68
+   },
+   "claim_59_74": {
+    "unseen_SRs": 59.74,
+    "unseen_SR": 40.15,
+    "line": 364
+   }
+  }
+ },
+ "V5_sr_cfr_joint": {
+  "rows": {
+   "Ours / Dstd / Ego / seen": {
+    "SR": 33.6,
+    "CFR": 84.12,
+    "joint_low": 17.72,
+    "joint_high": 33.6,
+    "joint_low_star": 39.920000000000016,
+    "SRone_star_minus_CFR": -4.77
+   },
+   "Ours / Dstd / Ego / unseen": {
+    "SR": 40.15,
+    "CFR": 84.61,
+    "joint_low": 24.75999999999999,
+    "joint_high": 40.15,
+    "joint_low_star": 44.349999999999994,
+    "SRone_star_minus_CFR": -2.84
+   },
+   "Ours / Dmix / Ego / seen": {
+    "SR": 32.05,
+    "CFR": 73.12,
+    "joint_low": 5.170000000000002,
+    "joint_high": 32.05,
+    "joint_low_star": 25.330000000000013,
+    "SRone_star_minus_CFR": 1.4
+   },
+   "Ours / Dmix / Ego / unseen": {
+    "SR": 37.9,
+    "CFR": 83.22,
+    "joint_low": 21.120000000000005,
+    "joint_high": 37.9,
+    "joint_low_star": 38.31999999999999,
+    "SRone_star_minus_CFR": -5.2
+   },
+   "Ours / Dbox / Ego / seen": {
+    "SR": 32.34,
+    "CFR": 99.12,
+    "joint_low": 31.460000000000008,
+    "joint_high": 32.34,
+    "joint_low_star": 34.94999999999999,
+    "SRone_star_minus_CFR": -42.6
+   },
+   "Ours / Dbox / Ego / unseen": {
+    "SR": 33.48,
+    "CFR": 95.72,
+    "joint_low": 29.19999999999999,
+    "joint_high": 33.48,
+    "joint_low_star": 32.22,
+    "SRone_star_minus_CFR": -37.61
+   },
+   "Ours / Dgrid / Ego / seen": {
+    "SR": 55.01,
+    "CFR": 95.46,
+    "joint_low": 50.47,
+    "joint_high": 55.01,
+    "joint_low_star": 75.06,
+    "SRone_star_minus_CFR": -1.76
+   },
+   "Ours / Dgrid / Ego / unseen": {
+    "SR": 43.11,
+    "CFR": 94.86,
+    "joint_low": 37.97,
+    "joint_high": 43.11,
+    "joint_low_star": 62.91,
+    "SRone_star_minus_CFR": -2.77
+   },
+   "Ours / Dshelf / Ego / seen": {
+    "SR": 29.49,
+    "CFR": 81.95,
+    "joint_low": 11.439999999999998,
+    "joint_high": 29.49,
+    "joint_low_star": 21.409999999999997,
+    "SRone_star_minus_CFR": -21.38
+   },
+   "Ours / Dshelf / Ego / unseen": {
+    "SR": 14.96,
+    "CFR": 63.57,
+    "joint_low": 0.0,
+    "joint_high": 14.96,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": -25.68
+   },
+   "Ours / Dstd / Multi / seen": {
+    "SR": 37.35,
+    "CFR": 85.11,
+    "joint_low": 22.460000000000008,
+    "joint_high": 37.35,
+    "joint_low_star": 45.75999999999999,
+    "SRone_star_minus_CFR": -2.51
+   },
+   "Ours / Dstd / Multi / unseen": {
+    "SR": 45.05,
+    "CFR": 87.24,
+    "joint_low": 32.28999999999999,
+    "joint_high": 45.05,
+    "joint_low_star": 51.31999999999999,
+    "SRone_star_minus_CFR": -2.74
+   },
+   "Ours / Dmix / Multi / seen": {
+    "SR": 35.41,
+    "CFR": 75.31,
+    "joint_low": 10.719999999999999,
+    "joint_high": 35.41,
+    "joint_low_star": 31.330000000000013,
+    "SRone_star_minus_CFR": 2.75
+   },
+   "Ours / Dmix / Multi / unseen": {
+    "SR": 42.56,
+    "CFR": 85.04,
+    "joint_low": 27.60000000000001,
+    "joint_high": 42.56,
+    "joint_low_star": 45.379999999999995,
+    "SRone_star_minus_CFR": -2.43
+   },
+   "Ours / Dbox / Multi / seen": {
+    "SR": 27.89,
+    "CFR": 97.91,
+    "joint_low": 25.799999999999997,
+    "joint_high": 27.89,
+    "joint_low_star": 26.429999999999993,
+    "SRone_star_minus_CFR": -55.85
+   },
+   "Ours / Dbox / Multi / unseen": {
+    "SR": 31.14,
+    "CFR": 97.64,
+    "joint_low": 28.78,
+    "joint_high": 31.14,
+    "joint_low_star": 29.349999999999994,
+    "SRone_star_minus_CFR": -53.34
+   },
+   "Ours / Dgrid / Multi / seen": {
+    "SR": 60.37,
+    "CFR": 96.49,
+    "joint_low": 56.859999999999985,
+    "joint_high": 60.37,
+    "joint_low_star": 80.76999999999998,
+    "SRone_star_minus_CFR": 0.03
+   },
+   "Ours / Dgrid / Multi / unseen": {
+    "SR": 46.68,
+    "CFR": 95.71,
+    "joint_low": 42.389999999999986,
+    "joint_high": 46.68,
+    "joint_low_star": 68.85,
+    "SRone_star_minus_CFR": -0.4
+   },
+   "Ours / Dshelf / Multi / seen": {
+    "SR": 34.06,
+    "CFR": 83.42,
+    "joint_low": 17.480000000000004,
+    "joint_high": 34.06,
+    "joint_low_star": 28.05000000000001,
+    "SRone_star_minus_CFR": -19.11
+   },
+   "Ours / Dshelf / Multi / unseen": {
+    "SR": 18.21,
+    "CFR": 65.29,
+    "joint_low": 0.0,
+    "joint_high": 18.21,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": -23.08
+   },
+   "DexGraspVLA / Dstd / Ego / seen": {
+    "SR": 24.3,
+    "CFR": 81.44,
+    "joint_low": 5.739999999999995,
+    "joint_high": 24.3,
+    "joint_low_star": 22.430000000000007,
+    "SRone_star_minus_CFR": -14.39
+   },
+   "DexGraspVLA / Dstd / Ego / unseen": {
+    "SR": 39.42,
+    "CFR": 42.86,
+    "joint_low": 0.0,
+    "joint_high": 39.42,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": 28.69
+   },
+   "DexGraspNet 2.0 / Dstd / Ego / seen": {
+    "SR": 28.03,
+    "CFR": 81.06,
+    "joint_low": 9.090000000000003,
+    "joint_high": 28.03,
+    "joint_low_star": 24.700000000000003,
+    "SRone_star_minus_CFR": -12.59
+   },
+   "DexGraspNet 2.0 / Dstd / Ego / unseen": {
+    "SR": 32.4,
+    "CFR": 85.15,
+    "joint_low": 17.55000000000001,
+    "joint_high": 32.4,
+    "joint_low_star": 32.75,
+    "SRone_star_minus_CFR": -11.42
+   },
+   "Grasp-as-You-Say / Dstd / Ego / seen": {
+    "SR": 0.24,
+    "CFR": 38.57,
+    "joint_low": 0.0,
+    "joint_high": 0.24,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": -11.12
+   },
+   "Grasp-as-You-Say / Dstd / Ego / unseen": {
+    "SR": 0.44,
+    "CFR": 64.25,
+    "joint_low": 0.0,
+    "joint_high": 0.44,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": -38.68
+   }
+  },
+  "rows_SRone_star_gt_CFR": {
+   "Ours / Dmix / Ego / seen": {
+    "SR": 32.05,
+    "CFR": 73.12,
+    "joint_low": 5.170000000000002,
+    "joint_high": 32.05,
+    "joint_low_star": 25.330000000000013,
+    "SRone_star_minus_CFR": 1.4
+   },
+   "Ours / Dmix / Multi / seen": {
+    "SR": 35.41,
+    "CFR": 75.31,
+    "joint_low": 10.719999999999999,
+    "joint_high": 35.41,
+    "joint_low_star": 31.330000000000013,
+    "SRone_star_minus_CFR": 2.75
+   },
+   "Ours / Dgrid / Multi / seen": {
+    "SR": 60.37,
+    "CFR": 96.49,
+    "joint_low": 56.859999999999985,
+    "joint_high": 60.37,
+    "joint_low_star": 80.76999999999998,
+    "SRone_star_minus_CFR": 0.03
+   },
+   "DexGraspVLA / Dstd / Ego / unseen": {
+    "SR": 39.42,
+    "CFR": 42.86,
+    "joint_low": 0.0,
+    "joint_high": 39.42,
+    "joint_low_star": 0.0,
+    "SRone_star_minus_CFR": 28.69
+   }
+  },
+  "dexgraspvla_unseen_min_success_and_collision_pct": {
+   "SRs_minus_CFR": 12.11,
+   "SRones_minus_CFR": 28.69
+  },
+  "note": "SR(지지면을 치운 상태의 중력 시험)과 CFR(지지면·다른 물체 충돌 없음)은 따로 셈. 둘을 함께 만족하는 비율은 표에 없고 Fréchet 범위만 낼 수 있음"
+ },
+ "V6_table3_significance": {
+  "vs_baselines": {
+   "DexGraspVLA": {
+    "seen_SR": {
+     "ours": 33.6,
+     "base": 24.3,
+     "diff": 9.3,
+     "n_assumed": 62000,
+     "z": 36.10417871838682,
+     "p": 1.9501872250336933e-285,
+     "min_n_for_p05": 183
+    },
+    "seen_SRs": {
+     "ours": 55.8,
+     "base": 40.99,
+     "diff": 14.81,
+     "n_assumed": 62000,
+     "z": 52.17828098406055,
+     "p": 0.0,
+     "min_n_for_p05": 88
+    },
+    "seen_CFR": {
+     "ours": 84.12,
+     "base": 81.44,
+     "diff": 2.68,
+     "n_assumed": 62000,
+     "z": 12.497880170868195,
+     "p": 7.666849468956512e-36,
+     "min_n_for_p05": 1525
+    },
+    "unseen_SR": {
+     "ours": 40.15,
+     "base": 39.42,
+     "diff": 0.73,
+     "n_assumed": 163000,
+     "z": 4.257842944575997,
+     "p": 2.064088717985111e-05,
+     "min_n_for_p05": 34539
+    },
+    "unseen_SRs": {
+     "ours": 59.74,
+     "base": 54.97,
+     "diff": 4.77,
+     "n_assumed": 163000,
+     "z": 27.53451822564511,
+     "p": 6.782305667167675e-167,
+     "min_n_for_p05": 826
+    },
+    "unseen_CFR": {
+     "ours": 84.61,
+     "base": 42.86,
+     "diff": 41.75,
+     "n_assumed": 163000,
+     "z": 247.91479668651766,
+     "p": 0.0,
+     "min_n_for_p05": 11
+    }
+   },
+   "DexGraspNet 2.0": {
+    "seen_SR": {
+     "ours": 33.6,
+     "base": 28.03,
+     "diff": 5.57,
+     "n_assumed": 62000,
+     "z": 21.239729595946482,
+     "p": 4.102445682169584e-100,
+     "min_n_for_p05": 528
+    },
+    "seen_SRs": {
+     "ours": 55.8,
+     "base": 43.64,
+     "diff": 12.16,
+     "n_assumed": 62000,
+     "z": 42.82045003747532,
+     "p": 0.0,
+     "min_n_for_p05": 130
+    },
+    "seen_CFR": {
+     "ours": 84.12,
+     "base": 81.06,
+     "diff": 3.06,
+     "n_assumed": 62000,
+     "z": 14.208203042959937,
+     "p": 8.148980943695131e-46,
+     "min_n_for_p05": 1180
+    },
+    "unseen_SR": {
+     "ours": 40.15,
+     "base": 32.4,
+     "diff": 7.75,
+     "n_assumed": 163000,
+     "z": 46.01737849273607,
+     "p": 0.0,
+     "min_n_for_p05": 296
+    },
+    "unseen_SRs": {
+     "ours": 59.74,
+     "base": 47.6,
+     "diff": 12.14,
+     "n_assumed": 163000,
+     "z": 69.50251871635598,
+     "p": 0.0,
+     "min_n_for_p05": 130
+    },
+    "unseen_CFR": {
+     "ours": 84.61,
+     "base": 85.15,
+     "diff": -0.54,
+     "n_assumed": 163000,
+     "z": -4.303224294581219,
+     "p": 1.683302842606408e-05,
+     "min_n_for_p05": 33814
+    }
+   },
+   "Grasp-as-You-Say": {
+    "seen_SR": {
+     "ours": 33.6,
+     "base": 0.24,
+     "diff": 33.36,
+     "n_assumed": 62000,
+     "z": 156.6601238698735,
+     "p": 0.0,
+     "min_n_for_p05": 10
+    },
+    "seen_SRs": {
+     "ours": 55.8,
+     "base": 1.68,
+     "diff": 54.12,
+     "n_assumed": 62000,
+     "z": 210.55828951962746,
+     "p": 0.0,
+     "min_n_for_p05": 6
+    },
+    "seen_CFR": {
+     "ours": 84.12,
+     "base": 38.57,
+     "diff": 45.55,
+     "n_assumed": 62000,
+     "z": 164.6936308032886,
+     "p": 0.0,
+     "min_n_for_p05": 9
+    },
+    "unseen_SR": {
+     "ours": 40.15,
+     "base": 0.44,
+     "diff": 39.71,
+     "n_assumed": 163000,
+     "z": 281.86514858804213,
+     "p": 0.0,
+     "min_n_for_p05": 8
+    },
+    "unseen_SRs": {
+     "ours": 59.74,
+     "base": 2.55,
+     "diff": 57.19,
+     "n_assumed": 163000,
+     "z": 352.563210272743,
+     "p": 0.0,
+     "min_n_for_p05": 6
+    },
+    "unseen_CFR": {
+     "ours": 84.61,
+     "base": 64.25,
+     "diff": 20.36,
+     "n_assumed": 163000,
+     "z": 133.2346558686128,
+     "p": 0.0,
+     "min_n_for_p05": 36
+    }
+   }
+  },
+  "ours_wilson": 6,
+  "object_level": {
+   "n_unseen_objects": 163,
+   "SR_wilson_if_n163": [
+    32.935082586108216,
+    47.81850214818138
+   ]
+  },
+  "cells_baseline_ge_ours": [
+   {
+    "baseline": "DexGraspVLA",
+    "track": "unseen",
+    "col": "SRany",
+    "base": 29.95,
+    "ours": 27.18
+   },
+   {
+    "baseline": "DexGraspVLA",
+    "track": "unseen",
+    "col": "SRanys",
+    "base": 41.02,
+    "ours": 40.77
+   },
+   {
+    "baseline": "DexGraspNet 2.0",
+    "track": "unseen",
+    "col": "CFR",
+    "base": 85.15,
+    "ours": 84.61
+   }
+  ],
+  "assumption": "장면 하나에 파지 하나를 평가하고 장면끼리 독립이라고 둠(표 2의 시험 장면 수 = n). 같은 물체가 여러 장면에 나오므로 실제 유효 표본은 더 작을 수 있음"
+ },
+ "V7_table3_deltas": {
+  "multi_minus_ego": {
+   "Dstd": {
+    "seen_SR": 3.75,
+    "seen_SRs": 4.85,
+    "seen_CFR": 0.99,
+    "unseen_SR": 4.9,
+    "unseen_SRs": 4.34,
+    "unseen_CFR": 2.63
+   },
+   "Dmix": {
+    "seen_SR": 3.36,
+    "seen_SRs": 3.81,
+    "seen_CFR": 2.19,
+    "unseen_SR": 4.66,
+    "unseen_SRs": 5.24,
+    "unseen_CFR": 1.82
+   },
+   "Dbox": {
+    "seen_SR": -4.45,
+    "seen_SRs": -7.31,
+    "seen_CFR": -1.21,
+    "unseen_SR": -2.34,
+    "unseen_SRs": -4.79,
+    "unseen_CFR": 1.92
+   },
+   "Dgrid": {
+    "seen_SR": 5.36,
+    "seen_SRs": 4.68,
+    "seen_CFR": 1.03,
+    "unseen_SR": 3.57,
+    "unseen_SRs": 5.09,
+    "unseen_CFR": 0.85
+   },
+   "Dshelf": {
+    "seen_SR": 4.57,
+    "seen_SRs": 5.17,
+    "seen_CFR": 1.47,
+    "unseen_SR": 3.25,
+    "unseen_SRs": 4.78,
+    "unseen_CFR": 1.72
+   }
+  },
+  "unseen_minus_seen": {
+   "Ours / Dstd / Ego": {
+    "SR": 6.55,
+    "SRs": 3.94,
+    "CFR": 0.49
+   },
+   "Ours / Dmix / Ego": {
+    "SR": 5.85,
+    "SRs": 2.89,
+    "CFR": 10.1
+   },
+   "Ours / Dbox / Ego": {
+    "SR": 1.14,
+    "SRs": 0.67,
+    "CFR": -3.4
+   },
+   "Ours / Dgrid / Ego": {
+    "SR": -11.9,
+    "SRs": -11.55,
+    "CFR": -0.6
+   },
+   "Ours / Dshelf / Ego": {
+    "SR": -14.53,
+    "SRs": -15.38,
+    "CFR": -18.38
+   },
+   "Ours / Dstd / Multi": {
+    "SR": 7.7,
+    "SRs": 3.43,
+    "CFR": 2.13
+   },
+   "Ours / Dmix / Multi": {
+    "SR": 7.15,
+    "SRs": 4.32,
+    "CFR": 9.73
+   },
+   "Ours / Dbox / Multi": {
+    "SR": 3.25,
+    "SRs": 3.19,
+    "CFR": -0.27
+   },
+   "Ours / Dgrid / Multi": {
+    "SR": -13.69,
+    "SRs": -11.14,
+    "CFR": -0.78
+   },
+   "Ours / Dshelf / Multi": {
+    "SR": -15.85,
+    "SRs": -15.77,
+    "CFR": -18.13
+   },
+   "DexGraspVLA / Dstd / Ego": {
+    "SR": 15.12,
+    "SRs": 13.98,
+    "CFR": -38.58
+   },
+   "DexGraspNet 2.0 / Dstd / Ego": {
+    "SR": 4.37,
+    "SRs": 3.96,
+    "CFR": 4.09
+   },
+   "Grasp-as-You-Say / Dstd / Ego": {
+    "SR": 0.2,
+    "SRs": 0.87,
+    "CFR": 25.68
+   }
+  },
+  "appendixB": "보지 않은 물체 쪽이 평균적으로 쉽게 배정되어 두 트랙의 난이도가 맞지 않는다(부록 B)",
+  "appendixB_line": 613
+ },
+ "V8_ablations": {
+  "table4": {
+   "SR_monotone": true,
+   "CFR_monotone": false,
+   "SR_steps": [
+    0.54,
+    2.8,
+    0.48,
+    0.09
+   ],
+   "CFR_steps": [
+    1.1,
+    -0.51,
+    2.02,
+    -0.49
+   ],
+   "CFR_20_to_100": 2.12,
+   "CFR_max_at": 80,
+   "min_n_80_vs_100_SR": 2341153,
+   "min_n_20_vs_100_SR": 1228,
+   "min_n_20_vs_100_CFR": 2457,
+   "lines": {
+    "strictly": 404,
+    "surges": 405
+   }
+  },
+  "table6_steps": [
+   {
+    "step": "L_stand → L_WTA",
+    "from_": 37.79,
+    "to": 38.07,
+    "diff": 0.28,
+    "z": 0.6120712754730891,
+    "p": 0.5404906012868848,
+    "min_n_for_p05": 230715,
+    "holm": 0.5404906012868848
+   },
+   {
+    "step": "+ L_SDF",
+    "from_": 38.07,
+    "to": 41.93,
+    "diff": 3.86,
+    "z": 8.357145146519837,
+    "p": 6.425422523064355e-17,
+    "min_n_for_p05": 1238,
+    "holm": 2.570169009225742e-16
+   },
+   {
+    "step": "+ L_thumb, L_opp",
+    "from_": 41.93,
+    "to": 43.19,
+    "diff": 1.26,
+    "z": 2.702954786212377,
+    "p": 0.00687260942745414,
+    "min_n_for_p05": 11831,
+    "holm": 0.02061782828236242
+   },
+   {
+    "step": "+ L_closure",
+    "from_": 43.19,
+    "to": 44.41,
+    "diff": 1.22,
+    "z": 2.608139874327286,
+    "p": 0.009103574638769171,
+    "min_n_for_p05": 12707,
+    "holm": 0.02061782828236242
+   },
+   {
+    "step": "무작위 표본 → 순위",
+    "from_": 36.08,
+    "to": 44.41,
+    "diff": 8.33,
+    "z": 18.016821316012948,
+    "p": 1.4377035035929126e-72,
+    "min_n_for_p05": 267,
+    "holm": 8.626221021557476e-72
+   },
+   {
+    "step": "TTP → 순위",
+    "from_": 36.16,
+    "to": 44.41,
+    "diff": 8.25,
+    "z": 17.84090199244007,
+    "p": 3.401604396704626e-71,
+    "min_n_for_p05": 272,
+    "holm": 1.700802198352313e-70
+   }
+  ],
+  "table5": [
+   {
+    "row": "RGB만 (깊이 없음)",
+    "SR": 31.89,
+    "CFR": 79.97,
+    "diff_SR_vs_base": -12.52,
+    "min_n_SR": 116
+   },
+   {
+    "row": "깊이만 (RGB 없음)",
+    "SR": 36.8,
+    "CFR": 82.81,
+    "diff_SR_vs_base": -7.61,
+    "min_n_SR": 320
+   },
+   {
+    "row": "카메라 매개변수 없음",
+    "SR": 43.68,
+    "CFR": 84.09,
+    "diff_SR_vs_base": -0.73,
+    "min_n_SR": 35532
+   },
+   {
+    "row": "테이블 높이 없음",
+    "SR": 40.64,
+    "CFR": 84.04,
+    "diff_SR_vs_base": -3.77,
+    "min_n_SR": 1322
+   },
+   {
+    "row": "다시점",
+    "SR": 49.87,
+    "CFR": 82.11,
+    "diff_SR_vs_base": 5.46,
+    "min_n_SR": 643
+   },
+   {
+    "row": "기준 (단일 시점, 전부)",
+    "SR": 44.41,
+    "CFR": 83.66,
+    "diff_SR_vs_base": 0.0,
+    "min_n_SR": null
+   }
+  ],
+  "identical_values": {
+   "base_44_41": [
+    "표 4 100%",
+    "표 5 기준 행",
+    "표 6 마지막 행",
+    "표 D1 M=64"
+   ],
+   "naive_36_08": [
+    "표 6 무작위 표본 행",
+    "표 D1 M=1"
+   ],
+   "ttp_36_16": [
+    "표 6 TTP 행",
+    "표 D1 TTP"
+   ]
+  },
+  "text_30_to_40": {
+   "text": "from 30% to 40%",
+   "line": 435,
+   "table_naive": 36.08,
+   "table_rank": 44.41
+  },
+  "wta_claim": {
+   "text": "L_WTA ... substantially boosting SRscene",
+   "line": 433,
+   "diff": 0.28,
+   "cfr_diff": -0.06,
+   "min_n": 230715
+  },
+  "n_assumed": 22500,
+  "assumption": "mini-split 시험 장면 수를 표 2 Dstd 시험 225K의 10%인 22500으로, 행마다 독립 표본으로 둠(같은 장면이면 쌍체 검정이 맞지만 원자료가 없음)"
+ },
+ "V9_ablation_base": {
+  "ablation_base": 44.41,
+  "table3_SR_seen": 33.6,
+  "table3_SR_unseen": 40.15,
+  "table3_SR_weighted": 38.34511111111111,
+  "table3_SRs_seen": 55.8,
+  "table3_SRs_unseen": 59.74,
+  "table3_SRs_weighted": 58.65431111111111,
+  "table3_CFR_weighted": 84.4749777777778,
+  "ablation_CFR": 83.66,
+  "table4_line": 400,
+  "note": "44.41은 표 3 Dstd Ego의 SR(33.60–40.15)과 SR*(55.80–59.74) 어느 범위에도 들지 않음. 표 4가 '전체 시험 세트'로 평가했다는 서술과 절제가 mini-split이라는 서술(5.3절)이 함께 있음"
+ },
+ "V10_latency": {
+  "ratio_M64_over_M1": 7.294012959751758,
+  "ratio_TTP_over_M64": 3.7816329977915553,
+  "ratio_TTP_over_M1": 27.583280094916496,
+  "per_extra_hypothesis_ms": 21.893174603174604,
+  "linear_fit_ms": {
+   "slope": 22.390782423748757,
+   "intercept": 184.44580459770097
+  },
+  "sr_gain_per_doubling": [
+   1.94,
+   3.04,
+   1.41,
+   0.94,
+   0.96,
+   0.04
+  ],
+  "M32_vs_M64": {
+   "SR_diff": 0.04,
+   "ms_ratio": 0.5932958377387528,
+   "min_n": 11853436
+  },
+  "hz_M64": 0.6256217115758785,
+  "hz_M1": 4.563292872136534,
+  "negligible_line": 744,
+  "note": "표 D1의 지연은 M=1 219 ms → M=64 1,598 ms로 7.3배. 본문은 'only a negligible sacrifice in inference latency'"
+ },
+ "V11_failure_ik": {
+  "of_all": {
+   "insufficient_contact": 2.3848110000000005,
+   "stability": 53.205189,
+   "support_collision": 10.009884000000001,
+   "non_target": 6.330116000000001
+  },
+  "sums": {
+   "SR_fail": 100.0,
+   "CFR_fail": 100.0
+  },
+  "ik_range": [
+   83.75,
+   87.98
+  ],
+  "SR_with_ik": [
+   37.193374999999996,
+   39.071918000000004
+  ],
+  "assumption": "표 D2·D3이 절제 기준(SR 44.41, CFR 83.66)과 같은 mini-split·모델이라고 둠"
+ },
+ "LOC": {
+  "eight_two": 356,
+  "seed4000": 190,
+  "fifteen_min": 160,
+  "gpu_hours": 709,
+  "M64": 712,
+  "sta": 711,
+  "ttp": 439,
+  "tolerance": 577,
+  "retrained": 361,
+  "mini": 610,
+  "density": 608
+ }
+}
