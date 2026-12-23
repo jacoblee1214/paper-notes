@@ -1,0 +1,226 @@
+{
+ "seed": 20261221,
+ "n_scenes": 40,
+ "deltas_deg": [
+  0,
+  10,
+  20,
+  35,
+  50
+ ],
+ "bg_levels": [
+  0,
+  1,
+  2
+ ],
+ "candidates_per_scene": 33,
+ "spearman_good_metric_vs_joint_err": {
+  "all_grid": {
+   "PSNR_Full": -0.096,
+   "PSNR_ROI": -0.027,
+   "PSNR_BG": -0.253,
+   "SSIM_Full": -0.117,
+   "LPIPSproxy_Full": -0.52,
+   "LPIPSproxy_ROI": -0.699,
+   "Struct": -0.675,
+   "Interaction": -0.64,
+   "Removal": NaN
+  },
+  "bg0_color0": {
+   "PSNR_Full": -0.875,
+   "PSNR_ROI": -0.855,
+   "PSNR_BG": -0.85,
+   "SSIM_Full": -0.852,
+   "LPIPSproxy_Full": -0.965,
+   "LPIPSproxy_ROI": -0.955,
+   "Struct": -0.955,
+   "Interaction": -0.857,
+   "Removal": NaN
+  }
+ },
+ "pair_concordance": {
+  "same_bg_same_color": {
+   "PSNR_Full": 0.584,
+   "PSNR_ROI": 0.516,
+   "PSNR_BG": 0.882,
+   "SSIM_Full": 0.619,
+   "LPIPSproxy_Full": 0.953,
+   "LPIPSproxy_ROI": 0.942,
+   "Struct": 0.942,
+   "Interaction": 0.876,
+   "Removal": 0.663
+  },
+  "same_bg_color0": {
+   "PSNR_Full": 0.897,
+   "PSNR_ROI": 0.877,
+   "PSNR_BG": 0.892,
+   "SSIM_Full": 0.889,
+   "LPIPSproxy_Full": 0.963,
+   "LPIPSproxy_ROI": 0.958,
+   "Struct": 0.958,
+   "Interaction": 0.905,
+   "Removal": 0.662
+  },
+  "same_bg_color1": {
+   "PSNR_Full": 0.27,
+   "PSNR_ROI": 0.156,
+   "PSNR_BG": 0.871,
+   "SSIM_Full": 0.349,
+   "LPIPSproxy_Full": 0.943,
+   "LPIPSproxy_ROI": 0.926,
+   "Struct": 0.925,
+   "Interaction": 0.847,
+   "Removal": 0.664
+  },
+  "pose_better_but_bg_worse": {
+   "PSNR_Full": 0.198,
+   "PSNR_ROI": 0.609,
+   "PSNR_BG": 0.013,
+   "SSIM_Full": 0.181,
+   "LPIPSproxy_Full": 0.374,
+   "LPIPSproxy_ROI": 0.775,
+   "Struct": 0.779,
+   "Interaction": 0.515,
+   "Removal": 0.794
+  }
+ },
+ "means": {
+  "exact(d0,bg0,c0)": {
+   "PSNR_Full": 100.0,
+   "PSNR_ROI": 100.0,
+   "PSNR_BG": 100.0,
+   "SSIM_Full": 1.0,
+   "LPIPSproxy_Full": 0.0,
+   "LPIPSproxy_ROI": 0.0,
+   "Struct": 1.0,
+   "Interaction": 0.891,
+   "Removal": 0.9558
+  },
+  "pose_err_35(d35,bg0,c0)": {
+   "PSNR_Full": 25.0082,
+   "PSNR_ROI": 16.7808,
+   "PSNR_BG": 29.6704,
+   "SSIM_Full": 0.916,
+   "LPIPSproxy_Full": 0.1543,
+   "LPIPSproxy_ROI": 0.5455,
+   "Struct": 0.9098,
+   "Interaction": 0.645,
+   "Removal": 0.9252
+  },
+  "pose_err_50(d50,bg0,c0)": {
+   "PSNR_Full": 24.4973,
+   "PSNR_ROI": 16.4087,
+   "PSNR_BG": 28.786,
+   "SSIM_Full": 0.9113,
+   "LPIPSproxy_Full": 0.1868,
+   "LPIPSproxy_ROI": 0.6296,
+   "Struct": 0.8959,
+   "Interaction": 0.6111,
+   "Removal": 0.9187
+  },
+  "bg_change_1(d0,bg1,c0)": {
+   "PSNR_Full": 27.4588,
+   "PSNR_ROI": 33.5155,
+   "PSNR_BG": 27.1032,
+   "SSIM_Full": 0.9797,
+   "LPIPSproxy_Full": 0.0201,
+   "LPIPSproxy_ROI": 0.0292,
+   "Struct": 0.9953,
+   "Interaction": 0.8664,
+   "Removal": 0.958
+  },
+  "bg_change_2(d0,bg2,c0)": {
+   "PSNR_Full": 20.9614,
+   "PSNR_ROI": 27.0012,
+   "PSNR_BG": 20.6062,
+   "SSIM_Full": 0.8698,
+   "LPIPSproxy_Full": 0.1673,
+   "LPIPSproxy_ROI": 0.1238,
+   "Struct": 0.9803,
+   "Interaction": 0.7476,
+   "Removal": 0.961
+  },
+  "color_shift(d0,bg0,c1)": {
+   "PSNR_Full": 20.7883,
+   "PSNR_ROI": 10.8779,
+   "PSNR_BG": 47.9321,
+   "SSIM_Full": 0.867,
+   "LPIPSproxy_Full": 0.1452,
+   "LPIPSproxy_ROI": 0.5468,
+   "Struct": 0.906,
+   "Interaction": 0.7392,
+   "Removal": 0.9521
+  },
+  "no_edit": {
+   "PSNR_Full": 23.7489,
+   "PSNR_ROI": 13.8693,
+   "PSNR_BG": 43.9269,
+   "SSIM_Full": 0.9332,
+   "LPIPSproxy_Full": 0.064,
+   "LPIPSproxy_ROI": 0.2314,
+   "Struct": 0.9618,
+   "Interaction": 1.0,
+   "Removal": 0.0196
+  },
+  "removed_only": {
+   "PSNR_Full": 22.2566,
+   "PSNR_ROI": 12.3466,
+   "PSNR_BG": 49.3385,
+   "SSIM_Full": 0.9037,
+   "LPIPSproxy_Full": 0.237,
+   "LPIPSproxy_ROI": 0.8672,
+   "Struct": 0.8526,
+   "Interaction": 0.6638,
+   "Removal": 0.8135
+  },
+  "wrong_embodiment": {
+   "PSNR_Full": 15.667,
+   "PSNR_ROI": 5.9185,
+   "PSNR_BG": 29.5262,
+   "SSIM_Full": 0.8512,
+   "LPIPSproxy_Full": 0.1975,
+   "LPIPSproxy_ROI": 0.7122,
+   "Struct": 0.8757,
+   "Interaction": 0.7238,
+   "Removal": 0.9689
+  }
+ },
+ "special_rank_among_30_grid": {
+  "no_edit": {
+   "PSNR_Full": 7.9,
+   "PSNR_ROI": 15.9,
+   "PSNR_BG": 3.0,
+   "SSIM_Full": 4.5,
+   "LPIPSproxy_Full": 3.6,
+   "LPIPSproxy_ROI": 4.9,
+   "Struct": 5.0,
+   "Interaction": 1.0,
+   "Removal": 31.0
+  },
+  "removed_only": {
+   "PSNR_Full": 11.7,
+   "PSNR_ROI": 19.4,
+   "PSNR_BG": 2.1,
+   "SSIM_Full": 9.1,
+   "LPIPSproxy_Full": 22.1,
+   "LPIPSproxy_ROI": 29.6,
+   "Struct": 29.7,
+   "Interaction": 14.9,
+   "Removal": 28.0
+  },
+  "wrong_embodiment": {
+   "PSNR_Full": 31.0,
+   "PSNR_ROI": 31.0,
+   "PSNR_BG": 9.7,
+   "SSIM_Full": 19.2,
+   "LPIPSproxy_Full": 17.1,
+   "LPIPSproxy_ROI": 23.9,
+   "Struct": 24.9,
+   "Interaction": 9.4,
+   "Removal": 7.0
+  }
+ },
+ "bg_skin_false_pos_in_roi_mean": 0.0442,
+ "psnr_cap_note": "MSE 하한 1e-10이라 완전히 같은 이미지의 PSNR은 100 dB로 적힌다",
+ "seconds": 12.2
+}
