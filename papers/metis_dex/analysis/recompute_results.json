@@ -1,0 +1,877 @@
+{
+ "meta": {
+  "paper": "arXiv:2511.17366v2",
+  "n_trials_per_cell": 20,
+  "note": "표 값은 원문 v2 표에서 옮겨 적음. 시행 수는 표 1 캡션의 20회를 모든 표에 가정."
+ },
+ "table1_2_averages": {
+  "avg_sr_6tasks": {
+   "ACT": 45.83,
+   "OpenVLA-OFT": 39.17,
+   "pi0.5": 69.17,
+   "GR00T N1.5": 72.5,
+   "METIS": 81.67
+  },
+  "avg_sr_short3": {
+   "ACT": 65.0,
+   "OpenVLA-OFT": 46.67,
+   "pi0.5": 71.67,
+   "GR00T N1.5": 76.67,
+   "METIS": 90.0
+  },
+  "avg_sr_long3": {
+   "ACT": 26.67,
+   "OpenVLA-OFT": 31.67,
+   "pi0.5": 66.67,
+   "GR00T N1.5": 68.33,
+   "METIS": 73.33
+  },
+  "avg_sr_8tasks_3methods": {
+   "pi0.5": 58.75,
+   "GR00T N1.5": 68.12,
+   "METIS": 78.75
+  },
+  "note_8tasks": "ACT, OpenVLA-OFT는 표 2(도구 과제)에 없음. 8과제 평균은 pi0.5, GR00T N1.5, METIS 세 방법만 가능.",
+  "per_task_best_sr": {
+   "Pick and Place": {
+    "best": [
+     "METIS"
+    ],
+    "value": 85,
+    "METIS": 85
+   },
+   "Close Laptop": {
+    "best": [
+     "METIS"
+    ],
+    "value": 95,
+    "METIS": 95
+   },
+   "Open Drawer": {
+    "best": [
+     "ACT"
+    ],
+    "value": 95,
+    "METIS": 90
+   },
+   "Grasp Two Drinks": {
+    "best": [
+     "METIS"
+    ],
+    "value": 75,
+    "METIS": 75
+   },
+   "Put Cola": {
+    "best": [
+     "pi0.5"
+    ],
+    "value": 75,
+    "METIS": 70
+   },
+   "Drawer+Bread": {
+    "best": [
+     "METIS"
+    ],
+    "value": 75,
+    "METIS": 75
+   },
+   "Pour Drinks": {
+    "best": [
+     "METIS"
+    ],
+    "value": 80,
+    "METIS": 80
+   },
+   "Water Flowers": {
+    "best": [
+     "METIS"
+    ],
+    "value": 60,
+    "METIS": 60
+   }
+  },
+  "psr_best_long": {
+   "Grasp Two Drinks": {
+    "best": [
+     "METIS"
+    ],
+    "value": 85.0
+   },
+   "Put Cola": {
+    "best": [
+     "pi0.5",
+     "METIS"
+    ],
+    "value": 76.7
+   },
+   "Drawer+Bread": {
+    "best": [
+     "METIS"
+    ],
+    "value": 82.5
+   }
+  },
+  "metis_not_strictly_best_sr": [
+   "Open Drawer",
+   "Put Cola"
+  ]
+ },
+ "lattice": {
+  "all_sr_multiple_of_5pct": true,
+  "n_sr_values_checked": 77,
+  "psr_min_subtasks_m": {
+   "Grasp Two Drinks": 2,
+   "Put Cola": 3,
+   "Drawer+Bread": 10,
+   "Pour Drinks": 3,
+   "Water Flowers": 3
+  },
+  "drawer_bread_psr_detail": {
+   "values": [
+    5.0,
+    1.0,
+    65.0,
+    72.5,
+    82.5
+   ],
+   "m4_grid_pct": 1.25,
+   "m5_grid_pct": 1.0,
+   "note": "1.0%는 m=5(1% 격자)에서만, 72.5%·82.5%는 짝수 m에서만 나옴. 둘을 함께 만족하는 가장 작은 m은 10."
+  },
+  "psr_ge_sr": true
+ },
+ "wilson95": {
+  "METIS": {
+   "Pick and Place": [
+    64.0,
+    94.8
+   ],
+   "Close Laptop": [
+    76.4,
+    99.1
+   ],
+   "Open Drawer": [
+    69.9,
+    97.2
+   ],
+   "Grasp Two Drinks": [
+    53.1,
+    88.8
+   ],
+   "Put Cola": [
+    48.1,
+    85.5
+   ],
+   "Drawer+Bread": [
+    53.1,
+    88.8
+   ]
+  },
+  "GR00T N1.5": {
+   "Pick and Place": [
+    48.1,
+    85.5
+   ],
+   "Close Laptop": [
+    58.4,
+    91.9
+   ],
+   "Open Drawer": [
+    58.4,
+    91.9
+   ],
+   "Grasp Two Drinks": [
+    43.3,
+    81.9
+   ],
+   "Put Cola": [
+    48.1,
+    85.5
+   ],
+   "Drawer+Bread": [
+    48.1,
+    85.5
+   ]
+  },
+  "pi0.5": {
+   "Pick and Place": [
+    38.7,
+    78.1
+   ],
+   "Close Laptop": [
+    64.0,
+    94.8
+   ],
+   "Open Drawer": [
+    48.1,
+    85.5
+   ],
+   "Grasp Two Drinks": [
+    43.3,
+    81.9
+   ],
+   "Put Cola": [
+    53.1,
+    88.8
+   ],
+   "Drawer+Bread": [
+    38.7,
+    78.1
+   ]
+  }
+ },
+ "fisher_metis_vs_baselines": {
+  "ACT": {
+   "per_task": {
+    "Pick and Place": {
+     "k_metis": 17,
+     "k_base": 7,
+     "p_two": 0.0031,
+     "p_holm6": 0.0153
+    },
+    "Close Laptop": {
+     "k_metis": 19,
+     "k_base": 13,
+     "p_two": 0.0436,
+     "p_holm6": 0.1308
+    },
+    "Open Drawer": {
+     "k_metis": 18,
+     "k_base": 19,
+     "p_two": 1.0,
+     "p_holm6": 1.0
+    },
+    "Grasp Two Drinks": {
+     "k_metis": 15,
+     "k_base": 5,
+     "p_two": 0.0038,
+     "p_holm6": 0.0154
+    },
+    "Put Cola": {
+     "k_metis": 14,
+     "k_base": 10,
+     "p_two": 0.3332,
+     "p_holm6": 0.6664
+    },
+    "Drawer+Bread": {
+     "k_metis": 15,
+     "k_base": 1,
+     "p_two": 0.0,
+     "p_holm6": 0.0001
+    }
+   },
+   "pooled_6": {
+    "k_metis": 98,
+    "k_base": 55,
+    "n": 120,
+    "strat_exact_one_sided": 0.0,
+    "strat_exact_two_sided": 0.0,
+    "mh_odds_ratio": 6.309
+   }
+  },
+  "OpenVLA-OFT": {
+   "per_task": {
+    "Pick and Place": {
+     "k_metis": 17,
+     "k_base": 10,
+     "p_two": 0.0407,
+     "p_holm6": 0.163
+    },
+    "Close Laptop": {
+     "k_metis": 19,
+     "k_base": 16,
+     "p_two": 0.3416,
+     "p_holm6": 0.6833
+    },
+    "Open Drawer": {
+     "k_metis": 18,
+     "k_base": 2,
+     "p_two": 0.0,
+     "p_holm6": 0.0
+    },
+    "Grasp Two Drinks": {
+     "k_metis": 15,
+     "k_base": 8,
+     "p_two": 0.0536,
+     "p_holm6": 0.163
+    },
+    "Put Cola": {
+     "k_metis": 14,
+     "k_base": 11,
+     "p_two": 0.5145,
+     "p_holm6": 0.6833
+    },
+    "Drawer+Bread": {
+     "k_metis": 15,
+     "k_base": 0,
+     "p_two": 0.0,
+     "p_holm6": 0.0
+    }
+   },
+   "pooled_6": {
+    "k_metis": 98,
+    "k_base": 47,
+    "n": 120,
+    "strat_exact_one_sided": 0.0,
+    "strat_exact_two_sided": 0.0,
+    "mh_odds_ratio": 7.538
+   }
+  },
+  "pi0.5": {
+   "per_task": {
+    "Pick and Place": {
+     "k_metis": 17,
+     "k_base": 12,
+     "p_two": 0.1552,
+     "p_holm6": 0.9311
+    },
+    "Close Laptop": {
+     "k_metis": 19,
+     "k_base": 17,
+     "p_two": 0.605,
+     "p_holm6": 1.0
+    },
+    "Open Drawer": {
+     "k_metis": 18,
+     "k_base": 14,
+     "p_two": 0.2351,
+     "p_holm6": 1.0
+    },
+    "Grasp Two Drinks": {
+     "k_metis": 15,
+     "k_base": 13,
+     "p_two": 0.7311,
+     "p_holm6": 1.0
+    },
+    "Put Cola": {
+     "k_metis": 14,
+     "k_base": 15,
+     "p_two": 1.0,
+     "p_holm6": 1.0
+    },
+    "Drawer+Bread": {
+     "k_metis": 15,
+     "k_base": 12,
+     "p_two": 0.5006,
+     "p_holm6": 1.0
+    }
+   },
+   "pooled_6": {
+    "k_metis": 98,
+    "k_base": 83,
+    "n": 120,
+    "strat_exact_one_sided": 0.0172,
+    "strat_exact_two_sided": 0.0344,
+    "mh_odds_ratio": 2.014
+   },
+   "pooled_8": {
+    "k_metis": 126,
+    "k_base": 94,
+    "n": 160,
+    "strat_exact_one_sided": 0.0,
+    "strat_exact_two_sided": 0.0001,
+    "mh_odds_ratio": 2.818
+   },
+   "tool_tasks": {
+    "Pour Drinks": {
+     "k_metis": 16,
+     "k_base": 8,
+     "p_two": 0.0225
+    },
+    "Water Flowers": {
+     "k_metis": 12,
+     "k_base": 3,
+     "p_two": 0.0079
+    }
+   }
+  },
+  "GR00T N1.5": {
+   "per_task": {
+    "Pick and Place": {
+     "k_metis": 17,
+     "k_base": 14,
+     "p_two": 0.4506,
+     "p_holm6": 1.0
+    },
+    "Close Laptop": {
+     "k_metis": 19,
+     "k_base": 16,
+     "p_two": 0.3416,
+     "p_holm6": 1.0
+    },
+    "Open Drawer": {
+     "k_metis": 18,
+     "k_base": 16,
+     "p_two": 0.6614,
+     "p_holm6": 1.0
+    },
+    "Grasp Two Drinks": {
+     "k_metis": 15,
+     "k_base": 13,
+     "p_two": 0.7311,
+     "p_holm6": 1.0
+    },
+    "Put Cola": {
+     "k_metis": 14,
+     "k_base": 14,
+     "p_two": 1.0,
+     "p_holm6": 1.0
+    },
+    "Drawer+Bread": {
+     "k_metis": 15,
+     "k_base": 14,
+     "p_two": 1.0,
+     "p_holm6": 1.0
+    }
+   },
+   "pooled_6": {
+    "k_metis": 98,
+    "k_base": 87,
+    "n": 120,
+    "strat_exact_one_sided": 0.0614,
+    "strat_exact_two_sided": 0.1228,
+    "mh_odds_ratio": 1.712
+   },
+   "pooled_8": {
+    "k_metis": 126,
+    "k_base": 109,
+    "n": 160,
+    "strat_exact_one_sided": 0.0199,
+    "strat_exact_two_sided": 0.0399,
+    "mh_odds_ratio": 1.778
+   },
+   "tool_tasks": {
+    "Pour Drinks": {
+     "k_metis": 16,
+     "k_base": 12,
+     "p_two": 0.3008
+    },
+    "Water Flowers": {
+     "k_metis": 12,
+     "k_base": 10,
+     "p_two": 0.7512
+    }
+   }
+  }
+ },
+ "fisher_summary": {
+  "ACT": 4,
+  "OpenVLA-OFT": 3,
+  "pi0.5": 0,
+  "GR00T N1.5": 0
+ },
+ "power_metis_vs_groot": {
+  "p_metis": 0.8167,
+  "p_groot": 0.725,
+  "power_n20_per_task_single": 0.171,
+  "power_n120_pooled": 0.522,
+  "n_per_arm_for_80pct": 257
+ },
+ "table3_full_vs_variant": {
+  "raw": {
+   "NoPretrain": {
+    "pick_place_p": 0.1552,
+    "drawer_bread_p": 0.0248
+   },
+   "HumanPretrain": {
+    "pick_place_p": 0.4506,
+    "drawer_bread_p": 0.5006
+   },
+   "HumanRobotPretrain": {
+    "pick_place_p": 1.0,
+    "drawer_bread_p": 0.7311
+   }
+  },
+  "holm6": [
+   0.776,
+   0.1488,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "order": [
+   "NoPretrain:pick_place_p",
+   "NoPretrain:drawer_bread_p",
+   "HumanPretrain:pick_place_p",
+   "HumanPretrain:drawer_bread_p",
+   "HumanRobotPretrain:pick_place_p",
+   "HumanRobotPretrain:drawer_bread_p"
+  ],
+  "adjacent_steps_pp": {
+   "None->Human": [
+    10,
+    25
+   ],
+   "Human->HumanRobot": [
+    10,
+    5
+   ],
+   "HumanRobot->Full": [
+    5,
+    10
+   ]
+  },
+  "adjacent_p": {
+   "HumanRobot_vs_Full_pick": 1.0,
+   "HumanRobot_vs_Full_bread": 0.7311
+  }
+ },
+ "table5_motion_vs_tokenizer_p": {
+  "tasks": [
+   "Pick and Place",
+   "Drawer+Bread",
+   "Pour Drinks"
+  ],
+  "Naive": [
+   0.0079,
+   0.1274,
+   0.0202
+  ],
+  "FAST": [
+   0.7512,
+   0.7311,
+   0.4506
+  ],
+  "holm6": [
+   0.0474,
+   0.5096,
+   0.101,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "table6_ood": {
+  "metis_vs_groot_p": {
+   "Background": 1.0,
+   "Lighting": 1.0,
+   "Object": 1.0,
+   "Cluttered": 1.0
+  },
+  "metis_best_or_tie": {
+   "Background": [
+    "METIS"
+   ],
+   "Lighting": [
+    "pi0.5"
+   ],
+   "Object": [
+    "METIS"
+   ],
+   "Cluttered": [
+    "METIS"
+   ]
+  },
+  "drop_from_in_dist_pp": {
+   "pi0.5": [
+    10,
+    -10,
+    -5,
+    5
+   ],
+   "GR00T N1.5": [
+    5,
+    5,
+    5,
+    10
+   ],
+   "METIS": [
+    5,
+    10,
+    5,
+    10
+   ]
+  },
+  "v1_v2_change": {
+   "Cluttered METIS": {
+    "v1": 70,
+    "v2": 65
+   }
+  },
+  "text_note": "본문은 METIS와 GR00T N1.5만 비교한다고 쓰지만 표에는 pi0.5도 있음. 조명 조건에서 pi0.5 70% > METIS 65%."
+ },
+ "table7a_p": {
+  "motion_aware_vs_visual_only": [
+   0.1053,
+   0.0958
+  ],
+  "motion_aware_vs_motion_only": [
+   0.5006,
+   0.176
+  ]
+ },
+ "cross_embodiment_box": {
+  "metis": "3/20",
+  "groot": "0/20",
+  "p_two": 0.2308,
+  "wilson_metis": [
+   5.2,
+   36.0
+  ]
+ },
+ "cross_table_consistency": {
+  "T5_motion_aware_eq_T3_NoPretrain": true,
+  "T5_throughput_eq_T4_noreason": true,
+  "T4_adaptive_eq_T1_T2_METIS": true,
+  "T7a_motion_aware_eq_T1_T2_METIS": true,
+  "T3_full_eq_T1_METIS": true,
+  "T5_pour_no_pretrain_vs_full": [
+   30,
+   80
+  ]
+ },
+ "throughput": {
+  "sec_per_chunk": {
+   "Naive": 34.409,
+   "FAST": 3.242,
+   "Motion-aware": 1.131
+  },
+  "tokens_per_sec": {
+   "Naive": 41.9,
+   "FAST": 42.6,
+   "Motion-aware": 38.9
+  },
+  "two_point_slope_s_per_token": 0.02384,
+  "fast_pred_hz_from_two_point": 9.49,
+  "lstsq_intercept_s": 0.0156,
+  "lstsq_slope_s_per_token": 0.02388,
+  "reasoning_overhead_s_per_chunk": {
+   "No-reasoning": 0.0,
+   "Always-reasoning": 0.722,
+   "Adaptive-reasoning": 0.226
+  },
+  "adaptive_over_always_overhead_ratio": 0.313,
+  "naive_token_count_check": {
+   "48x30": 1440,
+   "48x32": 1536,
+   "table5": 1440,
+   "note": "표 5의 1440은 48차원 x 30단계와 같음. 본문은 길이 32 청크라고 씀(48x32=1536). 저장소 코드의 naive 분기도 48*32개를 자름."
+  },
+  "metis_token_count": {
+   "visual": 4,
+   "motion": 40,
+   "total": 44,
+   "motion_from_code": "2 microaction x 10 fingertip x 2 RQ level = 40"
+  }
+ },
+ "table8": {
+  "sum_trajs": 342939.0,
+  "sum_frames_M": 89.7196,
+  "sum_hours": 843.8,
+  "paper_total": {
+   "trajs": "343K",
+   "frames": "89.72M"
+  },
+  "fps_implied": {
+   "ARCTIC": 29.8,
+   "H2O": 30.2,
+   "HoloAssist": 29.6,
+   "OakInk": 29.0,
+   "EgoDex": 30.0,
+   "PH2D": 29.7,
+   "ActionNet": 30.1,
+   "Ours": 20.0
+  },
+  "frames_per_traj": {
+   "ARCTIC": 724.7,
+   "H2O": 599.1,
+   "HoloAssist": 7773.0,
+   "OakInk": 1089.6,
+   "EgoDex": 247.5,
+   "PH2D": 231.4,
+   "ActionNet": 471.3,
+   "Ours": 280.0
+  },
+  "share_frames_pct": {
+   "ARCTIC": 0.24,
+   "H2O": 0.07,
+   "HoloAssist": 0.87,
+   "OakInk": 0.16,
+   "EgoDex": 86.83,
+   "PH2D": 0.46,
+   "ActionNet": 8.25,
+   "Ours": 3.12
+  },
+  "human_robot_frames_M": {
+   "robot": 7.541,
+   "human": 82.178
+  }
+ },
+ "table9_vs_repo": {
+  "table9_sum_pct": 100.6,
+  "repo_sources": [
+   "H2O",
+   "PH2D",
+   "OakInk",
+   "ARCTIC",
+   "EgoDex",
+   "ActionNet"
+  ],
+  "repo_missing_vs_table9": [
+   "HoloAssist",
+   "Ours"
+  ],
+  "repo_effective_share_pct": {
+   "H2O": 1.31,
+   "PH2D": 8.34,
+   "OakInk": 2.92,
+   "ARCTIC": 4.29,
+   "EgoDex": 62.39,
+   "ActionNet": 20.74
+  },
+  "table9_renormalized_over_repo_sources_pct": {
+   "H2O": 1.24,
+   "PH2D": 8.36,
+   "OakInk": 2.94,
+   "ARCTIC": 4.33,
+   "EgoDex": 62.38,
+   "ActionNet": 20.74
+  },
+  "max_abs_diff_pp": 0.07,
+  "table9_mass_of_missing_pct": 36.0,
+  "assumption": "저장소는 balance_weights=True(가중치 x 전이 수). 전이 수를 표 8 프레임 수로, EgoDex 다섯 부분을 같은 크기로 가정.",
+  "implied_weight_if_same_rule": {
+   "HoloAssist": 1.113,
+   "Ours": 0.74
+  }
+ },
+ "table7b": {
+  "values": {
+   "2": [
+    0.8,
+    0.012
+   ],
+   "4": [
+    1.0,
+    0.0006
+   ],
+   "6": [
+    0.95,
+    0.00039
+   ],
+   "8": [
+    0.95,
+    0.00024
+   ]
+  },
+  "text": "본문: 'reduces reconstruction error from 6.0 to 2.4' (표 값은 6.0e-4, 2.4e-4)",
+  "ratio_4_to_8": 2.5,
+  "ratio_2_to_4": 20.0,
+  "label_conflict": "표 7(b)와 5.5절은 'visual reconstruction error', 부록 그림 11(c)는 같은 네 값을 'Motion Reconstruction Analysis'(가로축 Visual / Hand Tokens 2/20..8/80)로 표시."
+ },
+ "eq2_and_training_arith": {
+  "eq2_p_at_boundary": 1.0,
+  "eq2_p_at_pm10": 0.5,
+  "eq2_candidate_frames": 21,
+  "eq2_expected_bor_frames_per_transition": 15.5,
+  "pretrain": {
+   "global_batch": 768,
+   "gpus": 24,
+   "per_device": 32,
+   "check": 768,
+   "steps": 60000,
+   "samples_seen_M": 46.1,
+   "egoatlas_frames_M": 89.72,
+   "epochs_equiv_over_all_frames": 0.514
+  },
+  "posttrain_paper": {
+   "gpus": 8,
+   "per_device": 4,
+   "global_batch": 32,
+   "steps": 80000,
+   "samples_seen_M": 2.56
+  },
+  "posttrain_repo": {
+   "gpus": 8,
+   "per_device": 4,
+   "grad_accum": 2,
+   "global_batch": 64,
+   "max_steps": 100000,
+   "samples_seen_M": 6.4
+  },
+  "per_task_demo_frames_note": "과제당 시연 100개. 시연 길이는 논문에 없어 미세조정 epoch 수는 계산하지 않음."
+ },
+ "v1_v2_changes": [
+  {
+   "where": "초록",
+   "v1": "highest average success rate in six real-world tasks",
+   "v2": "eight real-world tasks"
+  },
+  {
+   "where": "표 1(v1 표 2)",
+   "v1": "값 동일",
+   "v2": "값 동일"
+  },
+  {
+   "where": "표 2",
+   "v1": "없음",
+   "v2": "도구 과제 Pour Drinks, Water Flowers 추가(3개 방법)"
+  },
+  {
+   "where": "표 3(v1 표 4)",
+   "v1": "3행",
+   "v2": "HumanRobotPretrain 행 추가(80/65)"
+  },
+  {
+   "where": "표 4",
+   "v1": "없음",
+   "v2": "추론 절제(No/Always/Adaptive)와 처리량"
+  },
+  {
+   "where": "표 5",
+   "v1": "w/o motion-aware 30/0 대 w/ 85/75 (사전학습 포함 여부 표기 없음)",
+   "v2": "Naive/FAST/Motion-aware 비교, 사전학습 없이, 처리량 포함. v1의 30/0 행은 없어짐"
+  },
+  {
+   "where": "표 6(v1 표 3)",
+   "v1": "Cluttered METIS 70%",
+   "v2": "Cluttered METIS 65%"
+  },
+  {
+   "where": "표 7",
+   "v1": "없음",
+   "v2": "visual/motion 성분 절제와 visual token 예산"
+  },
+  {
+   "where": "표 8(v1 표 1)",
+   "v1": "Hours 열 없음",
+   "v2": "Hours 열 추가"
+  },
+  {
+   "where": "4.3 행동 디코더",
+   "v1": "30 future steps at 30 Hz",
+   "v2": "32 future steps"
+  },
+  {
+   "where": "4.3 시각 특징 차원",
+   "v1": "SigLIP 1024, DINOv2 1152",
+   "v2": "SigLIP 1152, DINOv2 1024"
+  },
+  {
+   "where": "게이트 토큰",
+   "v1": "추론 [BOA], 행동 [BOD]",
+   "v2": "추론 [BOR], 행동 [BOD] + 식 2 확률 창(+-10프레임). 코드는 추론 <BOR>, 행동 <BOA>"
+  },
+  {
+   "where": "부록 E.2",
+   "v1": "총 단계 수 없음",
+   "v2": "80000 steps"
+  },
+  {
+   "where": "부록 E.3",
+   "v1": "-",
+   "v2": "'All baselines are trained on the same datasets' 문장 추가"
+  },
+  {
+   "where": "5.4 교차 형태",
+   "v1": "Grasp Apple 85%, Tool Use 70%",
+   "v2": "+ Box Packaging 15% (GR00T 0/20)"
+  },
+  {
+   "where": "부록",
+   "v1": "-",
+   "v2": "A.6 Pinocchio IK, H 실패 사례, 그림 11 통계 추가"
+  }
+ ]
+}

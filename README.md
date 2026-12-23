@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(466편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(467편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (30) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (31) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -222,10 +222,11 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-22 | [목표는 맞고 몸이 다르다: 고정 VLA의 액추에이션 시프트 읽기](papers/right_goal_wrong_body/) | 가중치를 고정한 VLA가 배포 때 지연과 이득이 바뀌어도 성공하는지 보는 ReGround를 읽었습니다. 표 2의 과제별 값으로 표 1을 다시 맞추고, 회복률 주장과 복합 시프트의 Oracle 정의를 확인했습니다. 재현은 하지 않았습니다. |
 | 2026-11-21 | [Right Checkpoint: 다지 손 VLA 미세조정에서 SFT 성공률을 믿어도 되는가](papers/dexvla_checkpoint/) | π0.5를 LEAP 16자유도 손에 맞출 때, SFT 롤아웃 성공률로 체크포인트를 고르는 관행이 잠재 잡음 조종 후 성능을 예측하는지 표 수치로 재계산했습니다. 공식 코드는 없습니다. |
 
-## NeurIPS 2026 (30)
+## NeurIPS 2026 (31)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
+| 2026-12-23 | [여러 원천 1인칭 데이터로 사전학습한 손재주 VLA, METIS 다시 읽기: 평균 1위의 폭, 혼합 비율과 공식 코드, 손끝 토큰](papers/metis_dex/) | NeurIPS 2026 논문 METIS(arXiv v2)를 표 재계산, v1과의 비교, 공식 코드의 정적 대조, CPU toy 둘로 읽었습니다. 6과제 평균 81.7%는 GR00T N1.5의 72.5%보다 높지만 과제별 Fisher p는 모두 0.34 이상이고 층화 합산 p는 0.12, 도구 과제를 더한 8과제에서 0.040입니다. 공식 저장소의 사전학습 혼합은 여섯 원천이고 그 비율은 논문 표 9를 같은 여섯 원천으로 다시 나눈 값과 0.07%p 안에서 맞지만, 표 9의 36%인 HoloAssist와 자체 수집 데이터는 혼합에 없습니다. 동작 토큰은 손끝 30차원만 복원하고, 손끝 축 순서를 데이터 변환과 토크나이저가 다르게 읽습니다. |
 | 2026-12-23 | [사람 손 → 로봇 손 편집 벤치마크 HandEdit 다시 읽기: VLM 점수의 상한, 지표끼리의 겹침, 코드와 논문의 차이](papers/handedit/) | NeurIPS 2026 평가·데이터 트랙 논문 HandEdit을 표 재계산, Hugging Face 파일 목록 분석, CPU toy 둘, 공식 평가 코드의 정적 대조로 읽었습니다. 의사 GT 행의 VLM 점수는 같은 행 SC·PQ로 나올 수 있는 상한을 1.008배와 1.049배로 넘고, 본문 결론 두 개는 Hand-only 표에서만 맞습니다. 상호작용 지표의 모델 순위는 배경 PSNR과 Spearman 0.93, 구조 충실도는 전체 PSNR과 0.92로 겹칩니다. 공식 코드의 VLM 판정에는 논문 프롬프트에 없는 방해 렌더 3장과 3점 상한 규칙이 있고, 학습·시험 분할은 원천 시퀀스가 아니라 (시퀀스, 몸체) 단위로 보입니다. |
 | 2026-12-21 | [어지러운 장면의 손 파지 벤치마크 OmniDex 다시 읽기: 표의 열, 결합 지표, Soft WTA의 온도](papers/omnidex/) | NeurIPS 2026 논문 OmniDex를 표·본문 재계산, 공개 데이터의 파일 목록 점검, Soft WTA 손실의 CPU toy로 읽었습니다. 본문의 '55.80 SRscene'과 '59.74 SRscene'은 표 3의 SR*(손가락 힘 기법) 열 값이고, 기법 없는 SRscene으로 DexGraspVLA와의 차이는 9.30 %p와 0.73 %p입니다. SR 성공은 충돌 없음을 요구하지 않고 둘을 함께 만족하는 비율은 표에 없습니다. L_WTA 단계의 기여는 +0.28 %p이고 식 (1)의 온도 τ는 논문에 없는데, toy에서는 τ에 따라 드문 파지 모드가 사라지기도 합니다. 공개 STD 파일 목록에서 시험 물체 163개 중 5개가 학습 폴더에 같은 파일로 있고, 학습 정답 묶음 번호 세 개가 비어 있습니다. |
 | 2026-12-21 | [손이 물체에 얼마나 깊이 들어갔는지 남기는 접촉 표현: VolCo 다시 읽기](papers/volco/) | NeurIPS 2026 논문 VolCo를 표 재계산과 유의성 검정, 공식 코드 정적 대조, CPU toy로 읽었습니다. 'much less severe penetrations'는 PD 평균 1.40–2.76배이고, 물체당 20표본(공식 설정 기본값) 가정에서 PD 개선은 Holm 보정 뒤에도 유의하지만 SD와 GRAB CA 개선은 표준편차보다 훨씬 작습니다. 교차 부피 IV는 GRAB 3위, HO3D 5위이고, 공식 IV 계산은 물체 밖 1 mm 띠의 손 부피도 셉니다. 2차원 toy에서 부피 격자는 관통 깊이를 거의 그대로 남겼고(회귀 기울기 0.97), 같은 점 수의 표면 점 지도는 절반쯤 잃었습니다(0.49). 코드에는 VolumeVAE 100 epoch, 기본 설정의 회전 증강 꺼짐, 맞춤 가중치 값처럼 논문과 다르거나 논문에 없는 설정이 있습니다. |
