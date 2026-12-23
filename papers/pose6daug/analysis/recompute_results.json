@@ -1,0 +1,663 @@
+{
+  "paper": "arXiv:2606.20118 v3 (2026-11-18)",
+  "assumptions": [
+    "V3: 표 5의 '구성당 200회'가 시드 하나의 200회인지, 3 시드 합 600회인지 본문에 없어 둘 다 격자로 확인했습니다.",
+    "V4: 표 1 '실패 에피소드'가 표 5와 같은 평가 롤아웃에서 기본 정책이 실패한 에피소드라고 가정했습니다(부록 A.1의 '이전에 성공한 것과 실패한 것을 모두 포함한 같은 200회' 서술에 근거).",
+    "V7: 표 4 각 변형의 증강 에피소드 수는 논문에 없습니다. 평가는 표 2와 같은 8객체 × 20회(160회)로 읽었습니다.",
+    "V9: 표 1의 에피소드 수는 논문에 없어, 표 5 기준 실패 에피소드를 시드당 200 × (1 − 기본 성공률)로 두고 3 시드를 독립 롤아웃으로 합쳤습니다(시드 사이 분산을 무시해 p값이 작게 나오는 쪽의 가정)."
+  ],
+  "checks": {
+    "V1_table1_avg_weights": {
+      "MimicGen": {
+        "success_avg_w_ID": [
+          0.538,
+          0.615
+        ],
+        "turnover_avg_w_ID": [
+          0.471,
+          0.588
+        ],
+        "simple_mean_success": 16.0,
+        "simple_mean_turnover": 17.25
+      },
+      "VACE": {
+        "success_avg_w_ID": [
+          0.56,
+          0.583
+        ],
+        "turnover_avg_w_ID": [
+          0.547,
+          0.573
+        ],
+        "simple_mean_success": 17.0,
+        "simple_mean_turnover": 18.65
+      },
+      "Pose6DAug": {
+        "success_avg_w_ID": [
+          0.514,
+          0.571
+        ],
+        "turnover_avg_w_ID": [
+          0.5,
+          1.0
+        ],
+        "simple_mean_success": 22.95,
+        "simple_mean_turnover": 24.4
+      },
+      "common_success_w": [
+        0.56,
+        0.571
+      ],
+      "common_turnover_w": [
+        0.547,
+        0.573
+      ]
+    },
+    "V2_relative_gains": {
+      "T1 OOD success Pose6DAug vs VACE": {
+        "abs_pp": 3.5,
+        "rel_pct": 16.51,
+        "rel_pct_rounding_range": [
+          16.0,
+          17.02
+        ]
+      },
+      "T1 Avg success Pose6DAug vs VACE": {
+        "abs_pp": 6.4,
+        "rel_pct": 39.02,
+        "rel_pct_rounding_range": [
+          38.3,
+          39.76
+        ]
+      },
+      "T1 ID success Pose6DAug vs MimicGen": {
+        "abs_pp": 6.5,
+        "rel_pct": 44.22,
+        "rel_pct_rounding_range": [
+          43.39,
+          45.05
+        ]
+      },
+      "T1 Avg turnover Pose6DAug vs VACE": {
+        "abs_pp": 6.3,
+        "rel_pct": 34.62,
+        "rel_pct_rounding_range": [
+          33.97,
+          35.26
+        ]
+      },
+      "T5 OOD Pose6DAug vs VACE": {
+        "abs_pp": 2.5,
+        "rel_pct": 6.19,
+        "rel_pct_rounding_range": [
+          5.93,
+          6.44
+        ]
+      },
+      "T5 Avg Pose6DAug vs VACE": {
+        "abs_pp": 1.8,
+        "rel_pct": 3.77,
+        "rel_pct_rounding_range": [
+          3.56,
+          3.99
+        ]
+      },
+      "T2 Pose6DAug vs VACE": {
+        "abs_pp": 6.25,
+        "rel_pct": 41.67,
+        "rel_pct_rounding_range": [
+          40.86,
+          42.47
+        ]
+      }
+    },
+    "V3_table5_weights_grid": {
+      "Base": [
+        0.667,
+        0.68
+      ],
+      "MimicGen": [
+        0.667,
+        0.677
+      ],
+      "VACE": [
+        0.667,
+        0.685
+      ],
+      "Pose6DAug": [
+        0.663,
+        0.684
+      ],
+      "common_w_ID": [
+        0.667,
+        0.677
+      ],
+      "integer_grid_n_ID_feasible": {
+        "200": [],
+        "600": [
+          402
+        ]
+      },
+      "avg_as_k_over_200": {
+        "Base": [],
+        "MimicGen": [
+          92
+        ],
+        "VACE": [],
+        "Pose6DAug": [
+          99
+        ]
+      }
+    },
+    "V4_decomposition": {
+      "MimicGen": {
+        "ID": {
+          "base_success": 52.2,
+          "recover_on_base_fail": 14.7,
+          "overall": 52.2,
+          "implied_retain_on_base_success": 86.5,
+          "retain_range": [
+            86.3,
+            86.7
+          ],
+          "lost_share_of_base_successes": 13.5,
+          "net_change_pp": 0.0
+        },
+        "OOD": {
+          "base_success": 36.9,
+          "recover_on_base_fail": 17.3,
+          "overall": 33.3,
+          "implied_retain_on_base_success": 60.7,
+          "retain_range": [
+            60.4,
+            60.9
+          ],
+          "lost_share_of_base_successes": 39.3,
+          "net_change_pp": -3.6
+        },
+        "Avg": {
+          "base_success": 47.2,
+          "recover_on_base_fail": 15.8,
+          "overall": 46.0,
+          "implied_retain_on_base_success": 79.8,
+          "retain_range": [
+            79.6,
+            80.0
+          ],
+          "lost_share_of_base_successes": 20.2,
+          "net_change_pp": -1.2
+        }
+      },
+      "VACE": {
+        "ID": {
+          "base_success": 52.2,
+          "recover_on_base_fail": 12.8,
+          "overall": 51.2,
+          "implied_retain_on_base_success": 86.4,
+          "retain_range": [
+            86.2,
+            86.6
+          ],
+          "lost_share_of_base_successes": 13.6,
+          "net_change_pp": -1.0
+        },
+        "OOD": {
+          "base_success": 36.9,
+          "recover_on_base_fail": 21.2,
+          "overall": 40.4,
+          "implied_retain_on_base_success": 73.2,
+          "retain_range": [
+            72.9,
+            73.5
+          ],
+          "lost_share_of_base_successes": 26.8,
+          "net_change_pp": 3.5
+        },
+        "Avg": {
+          "base_success": 47.2,
+          "recover_on_base_fail": 16.4,
+          "overall": 47.7,
+          "implied_retain_on_base_success": 82.7,
+          "retain_range": [
+            82.5,
+            82.9
+          ],
+          "lost_share_of_base_successes": 17.3,
+          "net_change_pp": 0.5
+        }
+      },
+      "Pose6DAug": {
+        "ID": {
+          "base_success": 52.2,
+          "recover_on_base_fail": 21.2,
+          "overall": 52.7,
+          "implied_retain_on_base_success": 81.5,
+          "retain_range": [
+            81.3,
+            81.7
+          ],
+          "lost_share_of_base_successes": 18.5,
+          "net_change_pp": 0.5
+        },
+        "OOD": {
+          "base_success": 36.9,
+          "recover_on_base_fail": 24.7,
+          "overall": 42.9,
+          "implied_retain_on_base_success": 74.0,
+          "retain_range": [
+            73.7,
+            74.3
+          ],
+          "lost_share_of_base_successes": 26.0,
+          "net_change_pp": 6.0
+        },
+        "Avg": {
+          "base_success": 47.2,
+          "recover_on_base_fail": 22.8,
+          "overall": 49.5,
+          "implied_retain_on_base_success": 79.4,
+          "retain_range": [
+            79.1,
+            79.6
+          ],
+          "lost_share_of_base_successes": 20.6,
+          "net_change_pp": 2.3
+        }
+      },
+      "Pose6DAug_minus_VACE_on_base_success_pp": -3.3,
+      "Pose6DAug_minus_VACE_on_base_fail_pp": 6.4,
+      "Pose6DAug_minus_VACE_overall_pp": 1.8,
+      "Pose6DAug_minus_MimicGen_on_base_success_pp": -0.4,
+      "Pose6DAug_minus_MimicGen_on_base_fail_pp": 7.0,
+      "Pose6DAug_minus_MimicGen_overall_pp": 3.5,
+      "fail_set_ID_share_implied_by_T5": [
+        0.602,
+        0.614
+      ],
+      "fail_set_ID_share_implied_by_T1_avg": [
+        0.56,
+        0.571
+      ],
+      "null_fail_set_success_at_retain": {
+        "0.70": 26.8,
+        "0.75": 22.3,
+        "0.79": 18.4,
+        "0.80": 17.9,
+        "0.83": 15.5,
+        "0.85": 13.4,
+        "0.90": 8.9,
+        "0.95": 4.5
+      }
+    },
+    "V5_turnover": {
+      "note": "회전율 = 기본 정책이 한 번도 성공하지 못한 메시 중 한 번 이상 성공한 비율. 3 시드 평균이면 값은 K/(3n) 꼴.",
+      "ID": {
+        "values": [
+          16.4,
+          14.9,
+          24.6
+        ],
+        "smallest_n_single": [
+          134,
+          195,
+          268,
+          281
+        ],
+        "smallest_n_mean_of_3": [
+          65,
+          114,
+          130,
+          134,
+          152,
+          161,
+          165,
+          175
+        ]
+      },
+      "OOD": {
+        "values": [
+          18.1,
+          22.4,
+          24.2
+        ],
+        "smallest_n_single": [
+          277,
+          281
+        ],
+        "smallest_n_mean_of_3": [
+          131,
+          149,
+          153,
+          164,
+          168,
+          171,
+          186,
+          201
+        ]
+      },
+      "success_minus_turnover": {
+        "MimicGen": {
+          "ID": -1.7,
+          "OOD": -0.8
+        },
+        "VACE": {
+          "ID": -2.1,
+          "OOD": -1.2
+        },
+        "Pose6DAug": {
+          "ID": -3.4,
+          "OOD": 0.5
+        }
+      }
+    },
+    "V6_table2": {
+      "rounding": {
+        "Base": {
+          "k": 15,
+          "exact_pct": 9.375,
+          "reported": 9.4,
+          "half_up": 9.4,
+          "half_even": 9.4,
+          "matches_any": true
+        },
+        "MimicGen": {
+          "k": 9,
+          "exact_pct": 5.625,
+          "reported": 5.7,
+          "half_up": 5.6,
+          "half_even": 5.6,
+          "matches_any": false
+        },
+        "VACE": {
+          "k": 24,
+          "exact_pct": 15.0,
+          "reported": 15.0,
+          "half_up": 15.0,
+          "half_even": 15.0,
+          "matches_any": true
+        },
+        "Pose6DAug": {
+          "k": 34,
+          "exact_pct": 21.25,
+          "reported": 21.2,
+          "half_up": 21.3,
+          "half_even": 21.2,
+          "matches_any": true
+        }
+      },
+      "wilson": {
+        "Base": [
+          5.8,
+          14.9
+        ],
+        "MimicGen": [
+          3.0,
+          10.3
+        ],
+        "VACE": [
+          10.3,
+          21.3
+        ],
+        "Pose6DAug": [
+          15.6,
+          28.2
+        ]
+      },
+      "fisher_vs_pose6daug": {
+        "Base": 0.00482,
+        "MimicGen": 6e-05,
+        "VACE": 0.19125
+      },
+      "holm_3": {
+        "Base": 0.00964,
+        "MimicGen": 0.00017,
+        "VACE": 0.19125
+      },
+      "VACE_vs_Base": 0.171,
+      "MimicGen_vs_Base": 0.2885,
+      "k_for_5.7pct_of_160": 9.120000000000001
+    },
+    "V7_table4": {
+      "counts": {
+        "Base": [
+          15
+        ],
+        "Object swap only": [
+          22
+        ],
+        "Geometric aug. only": [
+          25
+        ],
+        "Pose6DAug": [
+          34
+        ]
+      },
+      "wilson": {
+        "Base": [
+          5.8,
+          14.9
+        ],
+        "Object swap only": [
+          9.3,
+          19.9
+        ],
+        "Geometric aug. only": [
+          10.8,
+          22.0
+        ],
+        "Pose6DAug": [
+          15.6,
+          28.2
+        ]
+      },
+      "fisher": {
+        "Pose6DAug vs Object swap only": 0.105,
+        "Pose6DAug vs Geometric aug. only": 0.2487,
+        "Object swap only vs Base": 0.2942,
+        "Geometric aug. only vs Base": 0.1274,
+        "Object swap only vs VACE (T2)": 0.8736,
+        "Geometric aug. only vs VACE (T2)": 1.0
+      },
+      "holm_first4": {
+        "Pose6DAug vs Object swap only": 0.42,
+        "Pose6DAug vs Geometric aug. only": 0.4974,
+        "Object swap only vs Base": 0.4974,
+        "Geometric aug. only vs Base": 0.42
+      },
+      "note": "Object swap only와 VACE는 둘 다 기하 섭동이 없는 조건입니다(VACE는 섭동 없이 같은 쌍·같은 수)."
+    },
+    "V8_table3_real": {
+      "counts": {
+        "Base": [
+          12
+        ],
+        "VACE": [
+          10
+        ],
+        "Pose6DAug": [
+          30
+        ]
+      },
+      "wilson": {
+        "Base": [
+          5.8,
+          16.7
+        ],
+        "VACE": [
+          4.6,
+          14.7
+        ],
+        "Pose6DAug": [
+          18.1,
+          33.4
+        ]
+      },
+      "fisher": {
+        "Pose6DAug vs Base": 0.00352,
+        "Pose6DAug vs VACE": 0.000831,
+        "VACE vs Base": 0.8235
+      },
+      "ratio_Pose6DAug_over_Base": {
+        "ratio": 2.5,
+        "katz95": [
+          1.35,
+          4.65
+        ]
+      },
+      "P_ratio_gt_2_note": "비율 2.5배의 Katz 95% 구간 하한이 2보다 작으면 '두 배 이상'은 점추정에서만 성립",
+      "per_object_min": {
+        "Pose6DAug": "4객체 모두 1회 이상 (합 30)",
+        "VACE": "Bref·Snack 각 1회 이상, Can·Doll 0회 (합 10)"
+      },
+      "steps_note": "Base 15K 스텝, VACE·Pose6DAug는 그 뒤 6K 스텝 추가 (§4.1). 원본 데이터로 6K 스텝을 더한 대조군은 없음"
+    },
+    "V9_table1_significance": {
+      "Avg": {
+        "n_assumed": 317,
+        "k": {
+          "Pose6DAug": 72,
+          "VACE": 52,
+          "MimicGen": 50
+        },
+        "p_vs_VACE": 0.0568,
+        "p_vs_MimicGen": 0.0341
+      },
+      "ID": {
+        "n_assumed": 192,
+        "k": {
+          "Pose6DAug": 41,
+          "VACE": 25,
+          "MimicGen": 28
+        },
+        "p_vs_VACE": 0.0419,
+        "p_vs_MimicGen": 0.1103
+      },
+      "OOD": {
+        "n_assumed": 125,
+        "k": {
+          "Pose6DAug": 31,
+          "VACE": 26,
+          "MimicGen": 22
+        },
+        "p_vs_VACE": 0.5468,
+        "p_vs_MimicGen": 0.2155
+      }
+    },
+    "V10_table5_significance": {
+      "200": {
+        "Avg": {
+          "n": 200,
+          "p_Pose6DAug_vs_Base": 0.689,
+          "p_Pose6DAug_vs_VACE": 0.7641
+        },
+        "ID": {
+          "n": 134,
+          "p_Pose6DAug_vs_Base": 1.0,
+          "p_Pose6DAug_vs_VACE": 0.9027
+        },
+        "OOD": {
+          "n": 66,
+          "p_Pose6DAug_vs_Base": 0.5933,
+          "p_Pose6DAug_vs_VACE": 1.0
+        }
+      },
+      "600": {
+        "Avg": {
+          "n": 600,
+          "p_Pose6DAug_vs_Base": 0.4527,
+          "p_Pose6DAug_vs_VACE": 0.5636
+        },
+        "ID": {
+          "n": 402,
+          "p_Pose6DAug_vs_Base": 0.9437,
+          "p_Pose6DAug_vs_VACE": 0.7241
+        },
+        "OOD": {
+          "n": 198,
+          "p_Pose6DAug_vs_Base": 0.2589,
+          "p_Pose6DAug_vs_VACE": 0.6835
+        }
+      }
+    },
+    "V11_mimicgen_counts": {
+      "pairs_from_176_over_16": 11.0,
+      "hard_targets": 8,
+      "attempts_if_11_pairs": 352,
+      "attempts_if_8_pairs": 256,
+      "v1_valid": 33,
+      "v3_valid": 44,
+      "rate_v1_11pairs": 0.0938,
+      "rate_v3_11pairs": 0.125,
+      "rate_v3_8pairs": 0.1719,
+      "unchanged_rows": "표 1 MimicGen 행, 표 2 9/160, 표 5 MimicGen 행은 v1과 v3가 같음",
+      "share_of_176": {
+        "v1": 0.188,
+        "v3": 0.25
+      }
+    },
+    "V12_generation_time": {
+      "sec_per_episode": 117.6,
+      "episodes": 176,
+      "gpu_hours_total": 5.75,
+      "train_gpu_hours_per_run": 8,
+      "note": "생성 시간에는 SAM3D 메시·인페인팅이 포함되는지 본문에 없음"
+    },
+    "V13_failure_boundary": {
+      "translation_beyond_10mm": {
+        "k": 24,
+        "n": 56,
+        "pct": 42.9,
+        "wilson": [
+          30.8,
+          55.9
+        ]
+      },
+      "scale_0.8_0.9": {
+        "k": 8,
+        "n": 8,
+        "pct": 100.0,
+        "wilson": [
+          67.6,
+          100.0
+        ]
+      },
+      "note": "판정 방법(물리 시뮬레이션인지 시각 검사인지)과 56·8 사례의 구성은 본문에 없음"
+    },
+    "V14_class_recovery": {
+      "totals": {
+        "MimicGen": 2,
+        "VACE": 5,
+        "Pose6DAug": 7
+      },
+      "Pose6DAug_vs_VACE": {
+        "a_only": 2,
+        "b_only": 0,
+        "exact_p": 0.5
+      },
+      "Pose6DAug_vs_MimicGen": {
+        "a_only": 6,
+        "b_only": 1,
+        "exact_p": 0.125
+      },
+      "P_recover_20_episodes": {
+        "0.01": 0.182,
+        "0.03": 0.456,
+        "0.05": 0.642,
+        "0.10": 0.878,
+        "0.20": 0.988
+      },
+      "P_recover_30_trials": {
+        "0.01": 0.26,
+        "0.03": 0.599,
+        "0.05": 0.785,
+        "0.10": 0.958
+      },
+      "base_note": "표 2 기본 정책은 같은 8객체에서 15/160 성공인데 클래스 회복 칸은 '-'. '기본 정책에서 줄곧 실패한 객체' 정의(§4.3)와 맞추려면 객체별 기본 성공 수가 필요"
+    },
+    "V15_power": {
+      "n_per_arm_15_vs_21.25_power0.8": 596,
+      "power_10_vs_25_n120": 0.869,
+      "power_10_vs_25_n30": 0.33
+    }
+  }
+}

@@ -1,0 +1,1104 @@
+{
+ "seed": 0,
+ "reps": 2000,
+ "n_seeds_per_method": 3,
+ "n_ID": 134,
+ "n_OOD": 66,
+ "base_rates": {
+  "ID": 0.522,
+  "OOD": 0.369
+ },
+ "taus": [
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  4.0,
+  6.0
+ ],
+ "sigmas": [
+  0.0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "assumptions": [
+  "에피소드별 성공 확률이 로짓 정규 분포를 따르고, 다시 학습하면 에피소드별 로짓이 sigma만큼 흔들린다고 가정했습니다.",
+  "null 정책의 평균 성공률은 기본 정책과 같게 맞췄습니다(증강 효과 0).",
+  "표 1의 실패 에피소드는 기본 정책 한 번의 평가에서 실패한 에피소드라고 가정했습니다."
+ ],
+ "identity": "평균 성공률이 m으로 같고 기존 성공 유지율이 r이면 실패 집합 성공률 = m(1-r)/(1-m)",
+ "identity_values_m_0.472": {
+  "0.79": 18.4,
+  "0.80": 18.1,
+  "0.83": 15.5
+ },
+ "table1_reported_fail_avg": {
+  "MimicGen": 15.8,
+  "VACE": 16.4,
+  "Pose6DAug": 22.8
+ },
+ "table_implied_retain": {
+  "MimicGen": 79.8,
+  "VACE": 82.7,
+  "Pose6DAug": 79.4
+ },
+ "rows": [
+  {
+   "tau": 0.5,
+   "sigma": 0.0,
+   "fail_ID": 49.4,
+   "fail_ID_p05_p95": [
+    43.2,
+    55.7
+   ],
+   "fail_OOD": 35.0,
+   "fail_OOD_p05_p95": [
+    27.7,
+    42.6
+   ],
+   "fail_all": 43.7,
+   "fail_all_p05_p95": [
+    38.9,
+    48.3
+   ],
+   "retain": 51.2,
+   "retain_p05_p95": [
+    46.2,
+    56.6
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.7,
+    50.7
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 0.5,
+   "sigma": 0.5,
+   "fail_ID": 49.4,
+   "fail_ID_p05_p95": [
+    43.4,
+    55.7
+   ],
+   "fail_OOD": 35.2,
+   "fail_OOD_p05_p95": [
+    27.8,
+    42.4
+   ],
+   "fail_all": 43.8,
+   "fail_all_p05_p95": [
+    38.9,
+    48.7
+   ],
+   "retain": 51.0,
+   "retain_p05_p95": [
+    45.8,
+    56.1
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.8,
+    50.8
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 0.5,
+   "sigma": 1.0,
+   "fail_ID": 49.7,
+   "fail_ID_p05_p95": [
+    43.7,
+    56.2
+   ],
+   "fail_OOD": 35.2,
+   "fail_OOD_p05_p95": [
+    28.2,
+    42.2
+   ],
+   "fail_all": 44.0,
+   "fail_all_p05_p95": [
+    39.4,
+    48.8
+   ],
+   "retain": 50.7,
+   "retain_p05_p95": [
+    45.4,
+    55.8
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.8,
+    50.7
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 0.5,
+   "sigma": 2.0,
+   "fail_ID": 50.5,
+   "fail_ID_p05_p95": [
+    44.4,
+    56.7
+   ],
+   "fail_OOD": 35.8,
+   "fail_OOD_p05_p95": [
+    28.3,
+    43.2
+   ],
+   "fail_all": 44.7,
+   "fail_all_p05_p95": [
+    40.1,
+    49.2
+   ],
+   "retain": 50.1,
+   "retain_p05_p95": [
+    45.1,
+    55.1
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    44.0,
+    50.7
+   ],
+   "base_overall": 47.0,
+   "base_overall_p05_p95": [
+    41.5,
+    52.5
+   ]
+  },
+  {
+   "tau": 1.0,
+   "sigma": 0.0,
+   "fail_ID": 43.1,
+   "fail_ID_p05_p95": [
+    36.6,
+    50.0
+   ],
+   "fail_OOD": 30.8,
+   "fail_OOD_p05_p95": [
+    23.3,
+    38.7
+   ],
+   "fail_all": 38.3,
+   "fail_all_p05_p95": [
+    33.3,
+    43.2
+   ],
+   "retain": 57.0,
+   "retain_p05_p95": [
+    51.5,
+    62.4
+   ],
+   "overall": 47.1,
+   "overall_p05_p95": [
+    43.3,
+    50.8
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    52.5
+   ]
+  },
+  {
+   "tau": 1.0,
+   "sigma": 0.5,
+   "fail_ID": 43.5,
+   "fail_ID_p05_p95": [
+    37.0,
+    50.0
+   ],
+   "fail_OOD": 30.9,
+   "fail_OOD_p05_p95": [
+    23.4,
+    38.6
+   ],
+   "fail_all": 38.5,
+   "fail_all_p05_p95": [
+    33.3,
+    43.8
+   ],
+   "retain": 56.7,
+   "retain_p05_p95": [
+    51.1,
+    62.2
+   ],
+   "overall": 47.1,
+   "overall_p05_p95": [
+    43.3,
+    50.7
+   ],
+   "base_overall": 47.0,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 1.0,
+   "sigma": 1.0,
+   "fail_ID": 44.3,
+   "fail_ID_p05_p95": [
+    37.7,
+    50.8
+   ],
+   "fail_OOD": 31.6,
+   "fail_OOD_p05_p95": [
+    24.0,
+    39.3
+   ],
+   "fail_all": 39.3,
+   "fail_all_p05_p95": [
+    34.2,
+    44.3
+   ],
+   "retain": 56.1,
+   "retain_p05_p95": [
+    50.9,
+    61.4
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.7,
+    51.0
+   ],
+   "base_overall": 47.3,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 1.0,
+   "sigma": 2.0,
+   "fail_ID": 46.1,
+   "fail_ID_p05_p95": [
+    39.6,
+    52.3
+   ],
+   "fail_OOD": 32.9,
+   "fail_OOD_p05_p95": [
+    25.4,
+    40.4
+   ],
+   "fail_all": 40.9,
+   "fail_all_p05_p95": [
+    36.1,
+    45.8
+   ],
+   "retain": 54.2,
+   "retain_p05_p95": [
+    49.3,
+    59.2
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.7,
+    50.7
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.0,
+    53.0
+   ]
+  },
+  {
+   "tau": 2.0,
+   "sigma": 0.0,
+   "fail_ID": 31.7,
+   "fail_ID_p05_p95": [
+    24.8,
+    38.9
+   ],
+   "fail_OOD": 22.5,
+   "fail_OOD_p05_p95": [
+    15.3,
+    30.6
+   ],
+   "fail_all": 28.1,
+   "fail_all_p05_p95": [
+    22.9,
+    33.6
+   ],
+   "retain": 68.7,
+   "retain_p05_p95": [
+    62.9,
+    74.3
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    43.0,
+    51.8
+   ],
+   "base_overall": 47.3,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 2.0,
+   "sigma": 0.5,
+   "fail_ID": 32.2,
+   "fail_ID_p05_p95": [
+    25.6,
+    39.3
+   ],
+   "fail_OOD": 22.9,
+   "fail_OOD_p05_p95": [
+    15.2,
+    30.8
+   ],
+   "fail_all": 28.5,
+   "fail_all_p05_p95": [
+    23.1,
+    33.9
+   ],
+   "retain": 68.0,
+   "retain_p05_p95": [
+    62.1,
+    73.6
+   ],
+   "overall": 47.1,
+   "overall_p05_p95": [
+    42.7,
+    51.8
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 2.0,
+   "sigma": 1.0,
+   "fail_ID": 33.4,
+   "fail_ID_p05_p95": [
+    26.4,
+    40.1
+   ],
+   "fail_OOD": 24.1,
+   "fail_OOD_p05_p95": [
+    16.7,
+    31.6
+   ],
+   "fail_all": 29.7,
+   "fail_all_p05_p95": [
+    24.4,
+    34.9
+   ],
+   "retain": 67.0,
+   "retain_p05_p95": [
+    61.3,
+    72.7
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    43.0,
+    51.8
+   ],
+   "base_overall": 47.3,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 2.0,
+   "sigma": 2.0,
+   "fail_ID": 36.6,
+   "fail_ID_p05_p95": [
+    30.1,
+    43.2
+   ],
+   "fail_OOD": 26.0,
+   "fail_OOD_p05_p95": [
+    18.9,
+    33.3
+   ],
+   "fail_all": 32.4,
+   "fail_all_p05_p95": [
+    27.6,
+    37.5
+   ],
+   "retain": 63.8,
+   "retain_p05_p95": [
+    58.3,
+    68.9
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    43.3,
+    51.2
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 3.0,
+   "sigma": 0.0,
+   "fail_ID": 24.0,
+   "fail_ID_p05_p95": [
+    17.5,
+    30.8
+   ],
+   "fail_OOD": 17.2,
+   "fail_OOD_p05_p95": [
+    10.5,
+    24.6
+   ],
+   "fail_all": 21.3,
+   "fail_all_p05_p95": [
+    16.5,
+    26.1
+   ],
+   "retain": 76.0,
+   "retain_p05_p95": [
+    70.4,
+    81.6
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.2,
+    51.7
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 3.0,
+   "sigma": 0.5,
+   "fail_ID": 24.5,
+   "fail_ID_p05_p95": [
+    18.0,
+    31.3
+   ],
+   "fail_OOD": 17.4,
+   "fail_OOD_p05_p95": [
+    10.3,
+    24.8
+   ],
+   "fail_all": 21.7,
+   "fail_all_p05_p95": [
+    16.8,
+    26.7
+   ],
+   "retain": 75.7,
+   "retain_p05_p95": [
+    70.2,
+    81.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.5,
+    52.2
+   ],
+   "base_overall": 47.4,
+   "base_overall_p05_p95": [
+    42.0,
+    53.0
+   ]
+  },
+  {
+   "tau": 3.0,
+   "sigma": 1.0,
+   "fail_ID": 25.7,
+   "fail_ID_p05_p95": [
+    19.3,
+    32.7
+   ],
+   "fail_OOD": 18.5,
+   "fail_OOD_p05_p95": [
+    11.6,
+    25.7
+   ],
+   "fail_all": 22.8,
+   "fail_all_p05_p95": [
+    18.0,
+    27.7
+   ],
+   "retain": 74.7,
+   "retain_p05_p95": [
+    69.3,
+    80.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.5,
+    52.0
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 3.0,
+   "sigma": 2.0,
+   "fail_ID": 28.9,
+   "fail_ID_p05_p95": [
+    22.6,
+    35.6
+   ],
+   "fail_OOD": 20.7,
+   "fail_OOD_p05_p95": [
+    13.9,
+    28.0
+   ],
+   "fail_all": 25.7,
+   "fail_all_p05_p95": [
+    21.1,
+    30.6
+   ],
+   "retain": 71.4,
+   "retain_p05_p95": [
+    66.0,
+    76.8
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.8,
+    51.7
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.0,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 0.0,
+   "fail_ID": 19.2,
+   "fail_ID_p05_p95": [
+    13.1,
+    25.5
+   ],
+   "fail_OOD": 13.7,
+   "fail_OOD_p05_p95": [
+    7.6,
+    20.5
+   ],
+   "fail_all": 17.0,
+   "fail_all_p05_p95": [
+    12.5,
+    21.9
+   ],
+   "retain": 81.1,
+   "retain_p05_p95": [
+    76.0,
+    86.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.2,
+    52.2
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 0.5,
+   "fail_ID": 19.5,
+   "fail_ID_p05_p95": [
+    13.3,
+    25.9
+   ],
+   "fail_OOD": 14.0,
+   "fail_OOD_p05_p95": [
+    7.4,
+    21.1
+   ],
+   "fail_all": 17.3,
+   "fail_all_p05_p95": [
+    12.7,
+    22.2
+   ],
+   "retain": 80.7,
+   "retain_p05_p95": [
+    75.5,
+    85.4
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.3,
+    52.5
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 1.0,
+   "fail_ID": 20.3,
+   "fail_ID_p05_p95": [
+    14.4,
+    26.7
+   ],
+   "fail_OOD": 14.7,
+   "fail_OOD_p05_p95": [
+    8.3,
+    22.0
+   ],
+   "fail_all": 18.1,
+   "fail_all_p05_p95": [
+    13.6,
+    22.8
+   ],
+   "retain": 80.0,
+   "retain_p05_p95": [
+    74.6,
+    85.1
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.2,
+    52.2
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.0,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 2.0,
+   "fail_ID": 23.4,
+   "fail_ID_p05_p95": [
+    17.5,
+    29.6
+   ],
+   "fail_OOD": 16.9,
+   "fail_OOD_p05_p95": [
+    10.6,
+    23.7
+   ],
+   "fail_all": 20.8,
+   "fail_all_p05_p95": [
+    16.3,
+    25.2
+   ],
+   "retain": 76.8,
+   "retain_p05_p95": [
+    71.6,
+    81.8
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.7,
+    51.7
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 0.0,
+   "fail_ID": 13.3,
+   "fail_ID_p05_p95": [
+    8.2,
+    19.0
+   ],
+   "fail_OOD": 9.6,
+   "fail_OOD_p05_p95": [
+    4.2,
+    15.7
+   ],
+   "fail_all": 11.9,
+   "fail_all_p05_p95": [
+    8.0,
+    16.0
+   ],
+   "retain": 86.8,
+   "retain_p05_p95": [
+    82.1,
+    91.1
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.0,
+    52.3
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.5,
+    52.5
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 0.5,
+   "fail_ID": 13.7,
+   "fail_ID_p05_p95": [
+    8.3,
+    19.6
+   ],
+   "fail_OOD": 9.8,
+   "fail_OOD_p05_p95": [
+    4.3,
+    15.9
+   ],
+   "fail_all": 12.2,
+   "fail_all_p05_p95": [
+    8.3,
+    16.5
+   ],
+   "retain": 86.6,
+   "retain_p05_p95": [
+    81.9,
+    90.9
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.0,
+    52.3
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 1.0,
+   "fail_ID": 14.3,
+   "fail_ID_p05_p95": [
+    9.2,
+    19.8
+   ],
+   "fail_OOD": 10.4,
+   "fail_OOD_p05_p95": [
+    5.0,
+    16.3
+   ],
+   "fail_all": 12.7,
+   "fail_all_p05_p95": [
+    8.7,
+    16.7
+   ],
+   "retain": 85.7,
+   "retain_p05_p95": [
+    81.1,
+    90.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.2,
+    52.5
+   ],
+   "base_overall": 47.3,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 2.0,
+   "fail_ID": 16.9,
+   "fail_ID_p05_p95": [
+    11.4,
+    23.2
+   ],
+   "fail_OOD": 12.0,
+   "fail_OOD_p05_p95": [
+    6.1,
+    18.3
+   ],
+   "fail_all": 15.0,
+   "fail_all_p05_p95": [
+    10.9,
+    19.2
+   ],
+   "retain": 83.4,
+   "retain_p05_p95": [
+    78.6,
+    87.8
+   ],
+   "overall": 47.4,
+   "overall_p05_p95": [
+    42.5,
+    52.5
+   ],
+   "base_overall": 47.4,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  }
+ ],
+ "rows_in_retain_band_76_86": [
+  {
+   "tau": 3.0,
+   "sigma": 0.0,
+   "fail_ID": 24.0,
+   "fail_ID_p05_p95": [
+    17.5,
+    30.8
+   ],
+   "fail_OOD": 17.2,
+   "fail_OOD_p05_p95": [
+    10.5,
+    24.6
+   ],
+   "fail_all": 21.3,
+   "fail_all_p05_p95": [
+    16.5,
+    26.1
+   ],
+   "retain": 76.0,
+   "retain_p05_p95": [
+    70.4,
+    81.6
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.2,
+    51.7
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 0.0,
+   "fail_ID": 19.2,
+   "fail_ID_p05_p95": [
+    13.1,
+    25.5
+   ],
+   "fail_OOD": 13.7,
+   "fail_OOD_p05_p95": [
+    7.6,
+    20.5
+   ],
+   "fail_all": 17.0,
+   "fail_all_p05_p95": [
+    12.5,
+    21.9
+   ],
+   "retain": 81.1,
+   "retain_p05_p95": [
+    76.0,
+    86.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.2,
+    52.2
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 0.5,
+   "fail_ID": 19.5,
+   "fail_ID_p05_p95": [
+    13.3,
+    25.9
+   ],
+   "fail_OOD": 14.0,
+   "fail_OOD_p05_p95": [
+    7.4,
+    21.1
+   ],
+   "fail_all": 17.3,
+   "fail_all_p05_p95": [
+    12.7,
+    22.2
+   ],
+   "retain": 80.7,
+   "retain_p05_p95": [
+    75.5,
+    85.4
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.3,
+    52.5
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 1.0,
+   "fail_ID": 20.3,
+   "fail_ID_p05_p95": [
+    14.4,
+    26.7
+   ],
+   "fail_OOD": 14.7,
+   "fail_OOD_p05_p95": [
+    8.3,
+    22.0
+   ],
+   "fail_all": 18.1,
+   "fail_all_p05_p95": [
+    13.6,
+    22.8
+   ],
+   "retain": 80.0,
+   "retain_p05_p95": [
+    74.6,
+    85.1
+   ],
+   "overall": 47.2,
+   "overall_p05_p95": [
+    42.2,
+    52.2
+   ],
+   "base_overall": 47.1,
+   "base_overall_p05_p95": [
+    41.0,
+    53.0
+   ]
+  },
+  {
+   "tau": 4.0,
+   "sigma": 2.0,
+   "fail_ID": 23.4,
+   "fail_ID_p05_p95": [
+    17.5,
+    29.6
+   ],
+   "fail_OOD": 16.9,
+   "fail_OOD_p05_p95": [
+    10.6,
+    23.7
+   ],
+   "fail_all": 20.8,
+   "fail_all_p05_p95": [
+    16.3,
+    25.2
+   ],
+   "retain": 76.8,
+   "retain_p05_p95": [
+    71.6,
+    81.8
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.7,
+    51.7
+   ],
+   "base_overall": 47.2,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 1.0,
+   "fail_ID": 14.3,
+   "fail_ID_p05_p95": [
+    9.2,
+    19.8
+   ],
+   "fail_OOD": 10.4,
+   "fail_OOD_p05_p95": [
+    5.0,
+    16.3
+   ],
+   "fail_all": 12.7,
+   "fail_all_p05_p95": [
+    8.7,
+    16.7
+   ],
+   "retain": 85.7,
+   "retain_p05_p95": [
+    81.1,
+    90.1
+   ],
+   "overall": 47.3,
+   "overall_p05_p95": [
+    42.2,
+    52.5
+   ],
+   "base_overall": 47.3,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "tau": 6.0,
+   "sigma": 2.0,
+   "fail_ID": 16.9,
+   "fail_ID_p05_p95": [
+    11.4,
+    23.2
+   ],
+   "fail_OOD": 12.0,
+   "fail_OOD_p05_p95": [
+    6.1,
+    18.3
+   ],
+   "fail_all": 15.0,
+   "fail_all_p05_p95": [
+    10.9,
+    19.2
+   ],
+   "retain": 83.4,
+   "retain_p05_p95": [
+    78.6,
+    87.8
+   ],
+   "overall": 47.4,
+   "overall_p05_p95": [
+    42.5,
+    52.5
+   ],
+   "base_overall": 47.4,
+   "base_overall_p05_p95": [
+    41.5,
+    53.0
+   ]
+  }
+ ]
+}

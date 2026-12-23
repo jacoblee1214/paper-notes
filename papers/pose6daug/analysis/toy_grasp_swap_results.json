@@ -1,0 +1,969 @@
+{
+ "seed": 0,
+ "n_per_condition": 4000,
+ "pad_mm": 22.0,
+ "eps_mm": 2.0,
+ "jitter_sd_log": 0.08,
+ "assumptions": [
+  "2차원 단면과 높이 하나로 본 기하 판정이며 마찰·질량·변형은 넣지 않았습니다.",
+  "닫힘 폭은 원래 물체 폭과 같다고 두었고(그리퍼가 물체에 닿은 채 닫힘), 허용 EPS 안의 관통·틈은 맞음으로 봅니다.",
+  "S2(수평 폭 맞춤)는 부록 A.4의 'grasp-fitted value'를 이렇게 읽은 것이고, 본문 §3.2는 수직 축 배율만 적습니다."
+ ],
+ "by_k": {
+  "circle": {
+   "S0": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 56.7,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 80.7,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.4,
+     "width_ok": 2.5,
+     "height_ok": 96.3,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 29.0,
+     "width_ok": 29.1,
+     "height_ok": 99.9,
+     "penetration_share": 2.2,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 48.1,
+     "width_ok": 48.1,
+     "height_ok": 100.0,
+     "penetration_share": 8.8,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 55.9,
+     "width_ok": 55.9,
+     "height_ok": 100.0,
+     "penetration_share": 23.2,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 48.4,
+     "width_ok": 48.4,
+     "height_ok": 100.0,
+     "penetration_share": 42.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 32.0,
+     "width_ok": 32.0,
+     "height_ok": 100.0,
+     "penetration_share": 65.5,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 6.2,
+     "width_ok": 6.2,
+     "height_ok": 100.0,
+     "penetration_share": 93.8,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.8,
+     "width_ok": 0.8,
+     "height_ok": 100.0,
+     "penetration_share": 99.2,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.1,
+     "width_ok": 0.1,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S1": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.5,
+     "width_ok": 2.5,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 29.0,
+     "width_ok": 29.0,
+     "height_ok": 100.0,
+     "penetration_share": 2.2,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 48.0,
+     "width_ok": 48.0,
+     "height_ok": 100.0,
+     "penetration_share": 8.8,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 57.0,
+     "width_ok": 57.0,
+     "height_ok": 100.0,
+     "penetration_share": 22.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 48.4,
+     "width_ok": 48.4,
+     "height_ok": 100.0,
+     "penetration_share": 42.7,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 30.1,
+     "width_ok": 30.1,
+     "height_ok": 100.0,
+     "penetration_share": 67.7,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 6.5,
+     "width_ok": 6.5,
+     "height_ok": 100.0,
+     "penetration_share": 93.4,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.7,
+     "width_ok": 0.7,
+     "height_ok": 100.0,
+     "penetration_share": 99.3,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S2": {
+    "0.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 66.6
+    },
+    "0.7": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 43.0
+    },
+    "0.8": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 25.1
+    },
+    "0.9": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 11.2
+    },
+    "0.95": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.9
+    },
+    "1.0": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 5.5
+    },
+    "1.05": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.3
+    },
+    "1.1": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 9.5
+    },
+    "1.2": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 16.7
+    },
+    "1.3": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 23.1
+    },
+    "1.4": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 28.6
+    },
+    "1.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 37.5
+    }
+   }
+  },
+  "ellipse": {
+   "S0": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 57.6,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 81.2,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.2,
+     "width_ok": 2.2,
+     "height_ok": 97.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 28.4,
+     "width_ok": 28.6,
+     "height_ok": 99.8,
+     "penetration_share": 1.7,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 47.7,
+     "width_ok": 47.7,
+     "height_ok": 100.0,
+     "penetration_share": 8.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 56.4,
+     "width_ok": 56.4,
+     "height_ok": 100.0,
+     "penetration_share": 22.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 47.1,
+     "width_ok": 47.1,
+     "height_ok": 100.0,
+     "penetration_share": 44.9,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 30.8,
+     "width_ok": 30.8,
+     "height_ok": 100.0,
+     "penetration_share": 66.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 6.2,
+     "width_ok": 6.2,
+     "height_ok": 100.0,
+     "penetration_share": 93.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.7,
+     "width_ok": 0.7,
+     "height_ok": 100.0,
+     "penetration_share": 99.3,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S1": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.6,
+     "width_ok": 2.6,
+     "height_ok": 100.0,
+     "penetration_share": 0.1,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 27.3,
+     "width_ok": 27.3,
+     "height_ok": 100.0,
+     "penetration_share": 2.3,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 48.3,
+     "width_ok": 48.3,
+     "height_ok": 100.0,
+     "penetration_share": 8.2,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 57.8,
+     "width_ok": 57.8,
+     "height_ok": 100.0,
+     "penetration_share": 21.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 46.4,
+     "width_ok": 46.4,
+     "height_ok": 100.0,
+     "penetration_share": 44.9,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 31.3,
+     "width_ok": 31.3,
+     "height_ok": 100.0,
+     "penetration_share": 66.3,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 6.3,
+     "width_ok": 6.3,
+     "height_ok": 100.0,
+     "penetration_share": 93.5,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.5,
+     "width_ok": 0.5,
+     "height_ok": 100.0,
+     "penetration_share": 99.5,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.1,
+     "width_ok": 0.1,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S2": {
+    "0.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 66.5
+    },
+    "0.7": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 43.0
+    },
+    "0.8": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 25.1
+    },
+    "0.9": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 11.2
+    },
+    "0.95": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.8
+    },
+    "1.0": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 5.3
+    },
+    "1.05": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.5
+    },
+    "1.1": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 9.3
+    },
+    "1.2": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 16.9
+    },
+    "1.3": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 23.1
+    },
+    "1.4": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 28.6
+    },
+    "1.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 37.6
+    }
+   }
+  },
+  "box": {
+   "S0": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 57.2,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 82.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.2,
+     "width_ok": 2.4,
+     "height_ok": 96.5,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 30.1,
+     "width_ok": 30.2,
+     "height_ok": 99.7,
+     "penetration_share": 2.1,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 50.2,
+     "width_ok": 50.2,
+     "height_ok": 99.9,
+     "penetration_share": 8.1,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 55.7,
+     "width_ok": 55.7,
+     "height_ok": 100.0,
+     "penetration_share": 22.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 48.1,
+     "width_ok": 48.1,
+     "height_ok": 100.0,
+     "penetration_share": 44.3,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 30.3,
+     "width_ok": 30.3,
+     "height_ok": 100.0,
+     "penetration_share": 67.1,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 7.3,
+     "width_ok": 7.3,
+     "height_ok": 100.0,
+     "penetration_share": 92.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.4,
+     "width_ok": 0.4,
+     "height_ok": 100.0,
+     "penetration_share": 99.6,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.1,
+     "width_ok": 0.1,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S1": {
+    "0.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.7": {
+     "plausible": 0.1,
+     "width_ok": 0.1,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 0.0
+    },
+    "0.8": {
+     "plausible": 2.5,
+     "width_ok": 2.5,
+     "height_ok": 100.0,
+     "penetration_share": 0.1,
+     "size_change_median_pct": 0.0
+    },
+    "0.9": {
+     "plausible": 29.7,
+     "width_ok": 29.7,
+     "height_ok": 100.0,
+     "penetration_share": 2.3,
+     "size_change_median_pct": 0.0
+    },
+    "0.95": {
+     "plausible": 47.9,
+     "width_ok": 47.9,
+     "height_ok": 100.0,
+     "penetration_share": 8.2,
+     "size_change_median_pct": 0.0
+    },
+    "1.0": {
+     "plausible": 54.0,
+     "width_ok": 54.0,
+     "height_ok": 100.0,
+     "penetration_share": 24.5,
+     "size_change_median_pct": 0.0
+    },
+    "1.05": {
+     "plausible": 47.6,
+     "width_ok": 47.6,
+     "height_ok": 100.0,
+     "penetration_share": 45.1,
+     "size_change_median_pct": 0.0
+    },
+    "1.1": {
+     "plausible": 31.0,
+     "width_ok": 31.0,
+     "height_ok": 100.0,
+     "penetration_share": 67.0,
+     "size_change_median_pct": 0.0
+    },
+    "1.2": {
+     "plausible": 6.8,
+     "width_ok": 6.8,
+     "height_ok": 100.0,
+     "penetration_share": 93.1,
+     "size_change_median_pct": 0.0
+    },
+    "1.3": {
+     "plausible": 0.5,
+     "width_ok": 0.5,
+     "height_ok": 100.0,
+     "penetration_share": 99.5,
+     "size_change_median_pct": 0.0
+    },
+    "1.4": {
+     "plausible": 0.1,
+     "width_ok": 0.1,
+     "height_ok": 100.0,
+     "penetration_share": 99.9,
+     "size_change_median_pct": 0.0
+    },
+    "1.6": {
+     "plausible": 0.0,
+     "width_ok": 0.0,
+     "height_ok": 100.0,
+     "penetration_share": 100.0,
+     "size_change_median_pct": 0.0
+    }
+   },
+   "S2": {
+    "0.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 66.8
+    },
+    "0.7": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 43.0
+    },
+    "0.8": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 25.3
+    },
+    "0.9": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 11.2
+    },
+    "0.95": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.7
+    },
+    "1.0": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 5.4
+    },
+    "1.05": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 6.4
+    },
+    "1.1": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 9.0
+    },
+    "1.2": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 16.8
+    },
+    "1.3": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 23.0
+    },
+    "1.4": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 28.6
+    },
+    "1.6": {
+     "plausible": 100.0,
+     "width_ok": 100.0,
+     "height_ok": 100.0,
+     "penetration_share": 0.0,
+     "size_change_median_pct": 37.5
+    }
+   }
+  }
+ },
+ "eps_sensitivity_S0": {
+  "1.0": {
+   "circle": {
+    "0.9": 12.9,
+    "1.0": 30.2,
+    "1.1": 15.8,
+    "1.2": 2.1
+   },
+   "ellipse": {
+    "0.9": 13.4,
+    "1.0": 30.0,
+    "1.1": 16.2,
+    "1.2": 2.6
+   },
+   "box": {
+    "0.9": 13.7,
+    "1.0": 30.1,
+    "1.1": 14.4,
+    "1.2": 2.5
+   }
+  },
+  "2.0": {
+   "circle": {
+    "0.9": 28.3,
+    "1.0": 56.5,
+    "1.1": 30.6,
+    "1.2": 6.5
+   },
+   "ellipse": {
+    "0.9": 29.6,
+    "1.0": 56.8,
+    "1.1": 31.0,
+    "1.2": 7.7
+   },
+   "box": {
+    "0.9": 28.6,
+    "1.0": 56.3,
+    "1.1": 30.1,
+    "1.2": 7.0
+   }
+  },
+  "4.0": {
+   "circle": {
+    "0.9": 63.2,
+    "1.0": 87.5,
+    "1.1": 60.5,
+    "1.2": 20.6
+   },
+   "ellipse": {
+    "0.9": 63.9,
+    "1.0": 87.3,
+    "1.1": 59.6,
+    "1.2": 20.8
+   },
+   "box": {
+    "0.9": 62.6,
+    "1.0": 87.6,
+    "1.1": 59.2,
+    "1.2": 21.4
+   }
+  }
+ },
+ "rotation_S2_k1.2": {
+  "circle": {
+   "0": 100.0,
+   "10": 100.0,
+   "30": 99.5,
+   "45": 94.6,
+   "90": 73.0
+  },
+  "ellipse": {
+   "0": 100.0,
+   "10": 100.0,
+   "30": 83.4,
+   "45": 65.2,
+   "90": 37.7
+  },
+  "box": {
+   "0": 100.0,
+   "10": 84.2,
+   "30": 27.9,
+   "45": 18.1,
+   "90": 10.4
+  }
+ },
+ "translation_S2_k1.2": {
+  "circle": {
+   "0": 100.0,
+   "5": 100.0,
+   "10": 100.0,
+   "20": 99.9,
+   "30": 73.7
+  },
+  "ellipse": {
+   "0": 100.0,
+   "5": 100.0,
+   "10": 100.0,
+   "20": 100.0,
+   "30": 83.5
+  },
+  "box": {
+   "0": 100.0,
+   "5": 100.0,
+   "10": 100.0,
+   "20": 100.0,
+   "30": 100.0
+  }
+ },
+ "scale_off_S2_k1.2": {
+  "circle": {
+   "0.8": 0.0,
+   "0.9": 0.0,
+   "0.95": 100.0,
+   "1.0": 100.0,
+   "1.05": 100.0,
+   "1.1": 0.0,
+   "1.2": 0.0
+  },
+  "ellipse": {
+   "0.8": 0.0,
+   "0.9": 0.0,
+   "0.95": 100.0,
+   "1.0": 100.0,
+   "1.05": 100.0,
+   "1.1": 0.0,
+   "1.2": 0.0
+  },
+  "box": {
+   "0.8": 0.0,
+   "0.9": 0.0,
+   "0.95": 100.0,
+   "1.0": 100.0,
+   "1.05": 100.0,
+   "1.1": 0.0,
+   "1.2": 0.0
+  }
+ },
+ "category_mix_lognormal_sd0.2": {
+  "k_samples": [
+   1.072,
+   1.179,
+   1.068,
+   0.771,
+   1.199,
+   1.093,
+   0.898,
+   1.123,
+   1.076,
+   1.061,
+   1.006,
+   1.116
+  ],
+  "mean_plausible": {
+   "circle": {
+    "S0": 29.4,
+    "S1": 29.3,
+    "S2": 100.0
+   },
+   "ellipse": {
+    "S0": 29.1,
+    "S1": 29.5,
+    "S2": 100.0
+   },
+   "box": {
+    "S0": 29.6,
+    "S1": 29.1,
+    "S2": 100.0
+   }
+  },
+  "S2_median_size_change": {
+   "circle": 9.7,
+   "ellipse": 9.7,
+   "box": 9.4
+  }
+ }
+}
