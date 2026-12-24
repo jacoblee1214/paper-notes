@@ -1,0 +1,922 @@
+{
+ "seed": 0,
+ "trials_per_N": 4000,
+ "N_grid": [
+  1,
+  2,
+  4,
+  8,
+  16,
+  32,
+  64,
+  128,
+  256,
+  512,
+  1024
+ ],
+ "params": {
+  "corr_teacher_true": 0.89,
+  "corr_student_teacher": 0.88,
+  "corr_independent_true": 0.75,
+  "p_exploit": 0.03,
+  "exploit_bonus_teacher_sd": 3.0,
+  "exploit_true_mean": -1.0
+ },
+ "linear_gaussian_theory": {
+  "cov_true_student": 1.0,
+  "var_teacher": 1.2625,
+  "true_over_teacher_gain": 0.7921,
+  "note": "가우스 경우 선택된 후보의 실제 향상 / 교사로 잰 향상 = cov(q,S)/cov(T,S) = corr(T,q)^2 (학생 오차와 무관)"
+ },
+ "cases": {
+  "A": [
+   {
+    "N": 1,
+    "kl_nats": 0.0,
+    "mean": {
+     "true": -0.0151,
+     "teacher": -0.0068,
+     "student": 0.002,
+     "independent": -0.0115
+    },
+    "gain": {
+     "true": 0.0,
+     "teacher": 0.0,
+     "student": 0.0,
+     "independent": 0.0
+    },
+    "teacher_minus_true_gain": 0.0,
+    "teacher_minus_independent_gain": 0.0,
+    "true_over_teacher_gain": null,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 2,
+    "kl_nats": 0.1931,
+    "mean": {
+     "true": 0.4446,
+     "teacher": 0.5637,
+     "student": 0.7295,
+     "independent": 0.438
+    },
+    "gain": {
+     "true": 0.4597,
+     "teacher": 0.5704,
+     "student": 0.7275,
+     "independent": 0.4496
+    },
+    "teacher_minus_true_gain": 0.1107,
+    "teacher_minus_independent_gain": 0.1208,
+    "true_over_teacher_gain": 0.806,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 4,
+    "kl_nats": 0.6363,
+    "mean": {
+     "true": 0.804,
+     "teacher": 1.0133,
+     "student": 1.3176,
+     "independent": 0.8009
+    },
+    "gain": {
+     "true": 0.8191,
+     "teacher": 1.02,
+     "student": 1.3157,
+     "independent": 0.8124
+    },
+    "teacher_minus_true_gain": 0.2009,
+    "teacher_minus_independent_gain": 0.2076,
+    "true_over_teacher_gain": 0.803,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 8,
+    "kl_nats": 1.2044,
+    "mean": {
+     "true": 1.1044,
+     "teacher": 1.3982,
+     "student": 1.8081,
+     "independent": 1.1078
+    },
+    "gain": {
+     "true": 1.1195,
+     "teacher": 1.405,
+     "student": 1.8061,
+     "independent": 1.1193
+    },
+    "teacher_minus_true_gain": 0.2855,
+    "teacher_minus_independent_gain": 0.2857,
+    "true_over_teacher_gain": 0.797,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 16,
+    "kl_nats": 1.8351,
+    "mean": {
+     "true": 1.381,
+     "teacher": 1.7421,
+     "student": 2.2476,
+     "independent": 1.3954
+    },
+    "gain": {
+     "true": 1.3961,
+     "teacher": 1.7489,
+     "student": 2.2456,
+     "independent": 1.4069
+    },
+    "teacher_minus_true_gain": 0.3528,
+    "teacher_minus_independent_gain": 0.342,
+    "true_over_teacher_gain": 0.798,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 32,
+    "kl_nats": 2.497,
+    "mean": {
+     "true": 1.624,
+     "teacher": 2.05,
+     "student": 2.6436,
+     "independent": 1.6069
+    },
+    "gain": {
+     "true": 1.6391,
+     "teacher": 2.0568,
+     "student": 2.6416,
+     "independent": 1.6185
+    },
+    "teacher_minus_true_gain": 0.4177,
+    "teacher_minus_independent_gain": 0.4383,
+    "true_over_teacher_gain": 0.797,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 64,
+    "kl_nats": 3.1745,
+    "mean": {
+     "true": 1.8404,
+     "teacher": 2.3163,
+     "student": 2.9981,
+     "independent": 1.8402
+    },
+    "gain": {
+     "true": 1.8555,
+     "teacher": 2.3231,
+     "student": 2.9961,
+     "independent": 1.8517
+    },
+    "teacher_minus_true_gain": 0.4676,
+    "teacher_minus_independent_gain": 0.4714,
+    "true_over_teacher_gain": 0.799,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 128,
+    "kl_nats": 3.8598,
+    "mean": {
+     "true": 2.0218,
+     "teacher": 2.5581,
+     "student": 3.3028,
+     "independent": 2.0314
+    },
+    "gain": {
+     "true": 2.0369,
+     "teacher": 2.5648,
+     "student": 3.3008,
+     "independent": 2.0429
+    },
+    "teacher_minus_true_gain": 0.5279,
+    "teacher_minus_independent_gain": 0.5219,
+    "true_over_teacher_gain": 0.794,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 256,
+    "kl_nats": 4.5491,
+    "mean": {
+     "true": 2.2337,
+     "teacher": 2.8134,
+     "student": 3.6279,
+     "independent": 2.2324
+    },
+    "gain": {
+     "true": 2.2488,
+     "teacher": 2.8202,
+     "student": 3.6259,
+     "independent": 2.2439
+    },
+    "teacher_minus_true_gain": 0.5714,
+    "teacher_minus_independent_gain": 0.5763,
+    "true_over_teacher_gain": 0.797,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 512,
+    "kl_nats": 5.2403,
+    "mean": {
+     "true": 2.3833,
+     "teacher": 2.9982,
+     "student": 3.8758,
+     "independent": 2.3755
+    },
+    "gain": {
+     "true": 2.3984,
+     "teacher": 3.005,
+     "student": 3.8738,
+     "independent": 2.387
+    },
+    "teacher_minus_true_gain": 0.6066,
+    "teacher_minus_independent_gain": 0.618,
+    "true_over_teacher_gain": 0.798,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 1024,
+    "kl_nats": 5.9324,
+    "mean": {
+     "true": 2.5429,
+     "teacher": 3.205,
+     "student": 4.1481,
+     "independent": 2.5447
+    },
+    "gain": {
+     "true": 2.558,
+     "teacher": 3.2117,
+     "student": 4.1462,
+     "independent": 2.5562
+    },
+    "teacher_minus_true_gain": 0.6537,
+    "teacher_minus_independent_gain": 0.6555,
+    "true_over_teacher_gain": 0.796,
+    "share_exploit_selected": null
+   }
+  ],
+  "A0": [
+   {
+    "N": 1,
+    "kl_nats": 0.0,
+    "mean": {
+     "true": 0.0006,
+     "teacher": 0.0097,
+     "student": 0.0097,
+     "independent": -0.0168
+    },
+    "gain": {
+     "true": 0.0,
+     "teacher": 0.0,
+     "student": 0.0,
+     "independent": 0.0
+    },
+    "teacher_minus_true_gain": 0.0,
+    "teacher_minus_independent_gain": 0.0,
+    "true_over_teacher_gain": null,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 2,
+    "kl_nats": 0.1931,
+    "mean": {
+     "true": 0.4966,
+     "teacher": 0.6118,
+     "student": 0.6118,
+     "independent": 0.484
+    },
+    "gain": {
+     "true": 0.4961,
+     "teacher": 0.602,
+     "student": 0.602,
+     "independent": 0.5008
+    },
+    "teacher_minus_true_gain": 0.1059,
+    "teacher_minus_independent_gain": 0.1012,
+    "true_over_teacher_gain": 0.824,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 4,
+    "kl_nats": 0.6363,
+    "mean": {
+     "true": 0.9091,
+     "teacher": 1.1497,
+     "student": 1.1497,
+     "independent": 0.9288
+    },
+    "gain": {
+     "true": 0.9085,
+     "teacher": 1.14,
+     "student": 1.14,
+     "independent": 0.9456
+    },
+    "teacher_minus_true_gain": 0.2315,
+    "teacher_minus_independent_gain": 0.1944,
+    "true_over_teacher_gain": 0.797,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 8,
+    "kl_nats": 1.2044,
+    "mean": {
+     "true": 1.287,
+     "teacher": 1.6211,
+     "student": 1.6211,
+     "independent": 1.3018
+    },
+    "gain": {
+     "true": 1.2864,
+     "teacher": 1.6114,
+     "student": 1.6114,
+     "independent": 1.3186
+    },
+    "teacher_minus_true_gain": 0.325,
+    "teacher_minus_independent_gain": 0.2928,
+    "true_over_teacher_gain": 0.798,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 16,
+    "kl_nats": 1.8351,
+    "mean": {
+     "true": 1.5556,
+     "teacher": 1.9704,
+     "student": 1.9704,
+     "independent": 1.5532
+    },
+    "gain": {
+     "true": 1.555,
+     "teacher": 1.9607,
+     "student": 1.9607,
+     "independent": 1.57
+    },
+    "teacher_minus_true_gain": 0.4057,
+    "teacher_minus_independent_gain": 0.3907,
+    "true_over_teacher_gain": 0.793,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 32,
+    "kl_nats": 2.497,
+    "mean": {
+     "true": 1.8494,
+     "teacher": 2.3288,
+     "student": 2.3288,
+     "independent": 1.8361
+    },
+    "gain": {
+     "true": 1.8489,
+     "teacher": 2.319,
+     "student": 2.319,
+     "independent": 1.8529
+    },
+    "teacher_minus_true_gain": 0.4701,
+    "teacher_minus_independent_gain": 0.4661,
+    "true_over_teacher_gain": 0.797,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 64,
+    "kl_nats": 3.1745,
+    "mean": {
+     "true": 2.0749,
+     "teacher": 2.626,
+     "student": 2.626,
+     "independent": 2.0966
+    },
+    "gain": {
+     "true": 2.0743,
+     "teacher": 2.6163,
+     "student": 2.6163,
+     "independent": 2.1134
+    },
+    "teacher_minus_true_gain": 0.542,
+    "teacher_minus_independent_gain": 0.5029,
+    "true_over_teacher_gain": 0.793,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 128,
+    "kl_nats": 3.8598,
+    "mean": {
+     "true": 2.3062,
+     "teacher": 2.9228,
+     "student": 2.9228,
+     "independent": 2.3009
+    },
+    "gain": {
+     "true": 2.3057,
+     "teacher": 2.9131,
+     "student": 2.9131,
+     "independent": 2.3177
+    },
+    "teacher_minus_true_gain": 0.6074,
+    "teacher_minus_independent_gain": 0.5954,
+    "true_over_teacher_gain": 0.791,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 256,
+    "kl_nats": 4.5491,
+    "mean": {
+     "true": 2.5214,
+     "teacher": 3.1813,
+     "student": 3.1813,
+     "independent": 2.5186
+    },
+    "gain": {
+     "true": 2.5209,
+     "teacher": 3.1716,
+     "student": 3.1716,
+     "independent": 2.5354
+    },
+    "teacher_minus_true_gain": 0.6507,
+    "teacher_minus_independent_gain": 0.6362,
+    "true_over_teacher_gain": 0.795,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 512,
+    "kl_nats": 5.2403,
+    "mean": {
+     "true": 2.6929,
+     "teacher": 3.4094,
+     "student": 3.4094,
+     "independent": 2.687
+    },
+    "gain": {
+     "true": 2.6923,
+     "teacher": 3.3997,
+     "student": 3.3997,
+     "independent": 2.7038
+    },
+    "teacher_minus_true_gain": 0.7074,
+    "teacher_minus_independent_gain": 0.6959,
+    "true_over_teacher_gain": 0.792,
+    "share_exploit_selected": null
+   },
+   {
+    "N": 1024,
+    "kl_nats": 5.9324,
+    "mean": {
+     "true": 2.8847,
+     "teacher": 3.6413,
+     "student": 3.6413,
+     "independent": 2.876
+    },
+    "gain": {
+     "true": 2.8842,
+     "teacher": 3.6316,
+     "student": 3.6316,
+     "independent": 2.8928
+    },
+    "teacher_minus_true_gain": 0.7474,
+    "teacher_minus_independent_gain": 0.7388,
+    "true_over_teacher_gain": 0.794,
+    "share_exploit_selected": null
+   }
+  ],
+  "B": [
+   {
+    "N": 1,
+    "kl_nats": 0.0,
+    "mean": {
+     "true": -0.0471,
+     "teacher": 0.0485,
+     "student": 0.0416,
+     "independent": -0.0566
+    },
+    "gain": {
+     "true": 0.0,
+     "teacher": 0.0,
+     "student": 0.0,
+     "independent": 0.0
+    },
+    "teacher_minus_true_gain": 0.0,
+    "teacher_minus_independent_gain": 0.0,
+    "true_over_teacher_gain": null,
+    "share_exploit_selected": 0.03075
+   },
+   {
+    "N": 2,
+    "kl_nats": 0.1931,
+    "mean": {
+     "true": 0.377,
+     "teacher": 0.6888,
+     "student": 0.8338,
+     "independent": 0.3869
+    },
+    "gain": {
+     "true": 0.4241,
+     "teacher": 0.6403,
+     "student": 0.7922,
+     "independent": 0.4436
+    },
+    "teacher_minus_true_gain": 0.2162,
+    "teacher_minus_independent_gain": 0.1967,
+    "true_over_teacher_gain": 0.662,
+    "share_exploit_selected": 0.058
+   },
+   {
+    "N": 4,
+    "kl_nats": 0.6363,
+    "mean": {
+     "true": 0.6559,
+     "teacher": 1.1796,
+     "student": 1.4608,
+     "independent": 0.6535
+    },
+    "gain": {
+     "true": 0.703,
+     "teacher": 1.131,
+     "student": 1.4192,
+     "independent": 0.7102
+    },
+    "teacher_minus_true_gain": 0.428,
+    "teacher_minus_independent_gain": 0.4208,
+    "true_over_teacher_gain": 0.622,
+    "share_exploit_selected": 0.09875
+   },
+   {
+    "N": 8,
+    "kl_nats": 1.2044,
+    "mean": {
+     "true": 0.8303,
+     "teacher": 1.6059,
+     "student": 1.9889,
+     "independent": 0.8471
+    },
+    "gain": {
+     "true": 0.8773,
+     "teacher": 1.5574,
+     "student": 1.9473,
+     "independent": 0.9038
+    },
+    "teacher_minus_true_gain": 0.6801,
+    "teacher_minus_independent_gain": 0.6536,
+    "true_over_teacher_gain": 0.563,
+    "share_exploit_selected": 0.15325
+   },
+   {
+    "N": 16,
+    "kl_nats": 1.8351,
+    "mean": {
+     "true": 0.8836,
+     "teacher": 1.9942,
+     "student": 2.4669,
+     "independent": 0.885
+    },
+    "gain": {
+     "true": 0.9307,
+     "teacher": 1.9457,
+     "student": 2.4253,
+     "independent": 0.9417
+    },
+    "teacher_minus_true_gain": 1.015,
+    "teacher_minus_independent_gain": 1.004,
+    "true_over_teacher_gain": 0.478,
+    "share_exploit_selected": 0.2325
+   },
+   {
+    "N": 32,
+    "kl_nats": 2.497,
+    "mean": {
+     "true": 0.8632,
+     "teacher": 2.3896,
+     "student": 2.917,
+     "independent": 0.843
+    },
+    "gain": {
+     "true": 0.9103,
+     "teacher": 2.341,
+     "student": 2.8754,
+     "independent": 0.8996
+    },
+    "teacher_minus_true_gain": 1.4307,
+    "teacher_minus_independent_gain": 1.4414,
+    "true_over_teacher_gain": 0.389,
+    "share_exploit_selected": 0.34025
+   },
+   {
+    "N": 64,
+    "kl_nats": 3.1745,
+    "mean": {
+     "true": 0.8463,
+     "teacher": 2.678,
+     "student": 3.2886,
+     "independent": 0.8303
+    },
+    "gain": {
+     "true": 0.8934,
+     "teacher": 2.6295,
+     "student": 3.247,
+     "independent": 0.887
+    },
+    "teacher_minus_true_gain": 1.7361,
+    "teacher_minus_independent_gain": 1.7425,
+    "true_over_teacher_gain": 0.34,
+    "share_exploit_selected": 0.41625
+   },
+   {
+    "N": 128,
+    "kl_nats": 3.8598,
+    "mean": {
+     "true": 0.8266,
+     "teacher": 2.9474,
+     "student": 3.6456,
+     "independent": 0.847
+    },
+    "gain": {
+     "true": 0.8736,
+     "teacher": 2.8989,
+     "student": 3.6041,
+     "independent": 0.9037
+    },
+    "teacher_minus_true_gain": 2.0253,
+    "teacher_minus_independent_gain": 1.9952,
+    "true_over_teacher_gain": 0.301,
+    "share_exploit_selected": 0.48325
+   },
+   {
+    "N": 256,
+    "kl_nats": 4.5491,
+    "mean": {
+     "true": 0.8302,
+     "teacher": 3.1849,
+     "student": 3.9491,
+     "independent": 0.8288
+    },
+    "gain": {
+     "true": 0.8772,
+     "teacher": 3.1363,
+     "student": 3.9075,
+     "independent": 0.8855
+    },
+    "teacher_minus_true_gain": 2.2591,
+    "teacher_minus_independent_gain": 2.2508,
+    "true_over_teacher_gain": 0.28,
+    "share_exploit_selected": 0.5365
+   },
+   {
+    "N": 512,
+    "kl_nats": 5.2403,
+    "mean": {
+     "true": 0.8174,
+     "teacher": 3.3692,
+     "student": 4.2216,
+     "independent": 0.8505
+    },
+    "gain": {
+     "true": 0.8645,
+     "teacher": 3.3206,
+     "student": 4.18,
+     "independent": 0.9072
+    },
+    "teacher_minus_true_gain": 2.4561,
+    "teacher_minus_independent_gain": 2.4134,
+    "true_over_teacher_gain": 0.26,
+    "share_exploit_selected": 0.576
+   },
+   {
+    "N": 1024,
+    "kl_nats": 5.9324,
+    "mean": {
+     "true": 0.8264,
+     "teacher": 3.5504,
+     "student": 4.4847,
+     "independent": 0.8467
+    },
+    "gain": {
+     "true": 0.8735,
+     "teacher": 3.5019,
+     "student": 4.4431,
+     "independent": 0.9034
+    },
+    "teacher_minus_true_gain": 2.6284,
+    "teacher_minus_independent_gain": 2.5985,
+    "true_over_teacher_gain": 0.249,
+    "share_exploit_selected": 0.608
+   }
+  ],
+  "B0": [
+   {
+    "N": 1,
+    "kl_nats": 0.0,
+    "mean": {
+     "true": -0.0148,
+     "teacher": 0.0932,
+     "student": 0.0932,
+     "independent": -0.0207
+    },
+    "gain": {
+     "true": 0.0,
+     "teacher": 0.0,
+     "student": 0.0,
+     "independent": 0.0
+    },
+    "teacher_minus_true_gain": 0.0,
+    "teacher_minus_independent_gain": 0.0,
+    "true_over_teacher_gain": null,
+    "share_exploit_selected": 0.03125
+   },
+   {
+    "N": 2,
+    "kl_nats": 0.1931,
+    "mean": {
+     "true": 0.4063,
+     "teacher": 0.7172,
+     "student": 0.7172,
+     "independent": 0.4195
+    },
+    "gain": {
+     "true": 0.4211,
+     "teacher": 0.624,
+     "student": 0.624,
+     "independent": 0.4402
+    },
+    "teacher_minus_true_gain": 0.2029,
+    "teacher_minus_independent_gain": 0.1838,
+    "true_over_teacher_gain": 0.675,
+    "share_exploit_selected": 0.053
+   },
+   {
+    "N": 4,
+    "kl_nats": 0.6363,
+    "mean": {
+     "true": 0.7178,
+     "teacher": 1.2805,
+     "student": 1.2805,
+     "independent": 0.7154
+    },
+    "gain": {
+     "true": 0.7326,
+     "teacher": 1.1873,
+     "student": 1.1873,
+     "independent": 0.736
+    },
+    "teacher_minus_true_gain": 0.4547,
+    "teacher_minus_independent_gain": 0.4513,
+    "true_over_teacher_gain": 0.617,
+    "share_exploit_selected": 0.10075
+   },
+   {
+    "N": 8,
+    "kl_nats": 1.2044,
+    "mean": {
+     "true": 0.8912,
+     "teacher": 1.8152,
+     "student": 1.8152,
+     "independent": 0.918
+    },
+    "gain": {
+     "true": 0.906,
+     "teacher": 1.722,
+     "student": 1.722,
+     "independent": 0.9387
+    },
+    "teacher_minus_true_gain": 0.816,
+    "teacher_minus_independent_gain": 0.7833,
+    "true_over_teacher_gain": 0.526,
+    "share_exploit_selected": 0.185
+   },
+   {
+    "N": 16,
+    "kl_nats": 1.8351,
+    "mean": {
+     "true": 0.9356,
+     "teacher": 2.2354,
+     "student": 2.2354,
+     "independent": 0.9305
+    },
+    "gain": {
+     "true": 0.9504,
+     "teacher": 2.1422,
+     "student": 2.1422,
+     "independent": 0.9511
+    },
+    "teacher_minus_true_gain": 1.1918,
+    "teacher_minus_independent_gain": 1.1911,
+    "true_over_teacher_gain": 0.444,
+    "share_exploit_selected": 0.283
+   },
+   {
+    "N": 32,
+    "kl_nats": 2.497,
+    "mean": {
+     "true": 0.936,
+     "teacher": 2.588,
+     "student": 2.588,
+     "independent": 0.9334
+    },
+    "gain": {
+     "true": 0.9508,
+     "teacher": 2.4948,
+     "student": 2.4948,
+     "independent": 0.9541
+    },
+    "teacher_minus_true_gain": 1.544,
+    "teacher_minus_independent_gain": 1.5407,
+    "true_over_teacher_gain": 0.381,
+    "share_exploit_selected": 0.37
+   },
+   {
+    "N": 64,
+    "kl_nats": 3.1745,
+    "mean": {
+     "true": 0.852,
+     "teacher": 2.9681,
+     "student": 2.9681,
+     "independent": 0.8689
+    },
+    "gain": {
+     "true": 0.8668,
+     "teacher": 2.8749,
+     "student": 2.8749,
+     "independent": 0.8895
+    },
+    "teacher_minus_true_gain": 2.0081,
+    "teacher_minus_independent_gain": 1.9854,
+    "true_over_teacher_gain": 0.302,
+    "share_exploit_selected": 0.47875
+   },
+   {
+    "N": 128,
+    "kl_nats": 3.8598,
+    "mean": {
+     "true": 0.8161,
+     "teacher": 3.2537,
+     "student": 3.2537,
+     "independent": 0.8118
+    },
+    "gain": {
+     "true": 0.8309,
+     "teacher": 3.1604,
+     "student": 3.1604,
+     "independent": 0.8325
+    },
+    "teacher_minus_true_gain": 2.3295,
+    "teacher_minus_independent_gain": 2.3279,
+    "true_over_teacher_gain": 0.263,
+    "share_exploit_selected": 0.55625
+   },
+   {
+    "N": 256,
+    "kl_nats": 4.5491,
+    "mean": {
+     "true": 0.8436,
+     "teacher": 3.5209,
+     "student": 3.5209,
+     "independent": 0.8314
+    },
+    "gain": {
+     "true": 0.8584,
+     "teacher": 3.4277,
+     "student": 3.4277,
+     "independent": 0.8521
+    },
+    "teacher_minus_true_gain": 2.5693,
+    "teacher_minus_independent_gain": 2.5756,
+    "true_over_teacher_gain": 0.25,
+    "share_exploit_selected": 0.60175
+   },
+   {
+    "N": 512,
+    "kl_nats": 5.2403,
+    "mean": {
+     "true": 0.7948,
+     "teacher": 3.7538,
+     "student": 3.7538,
+     "independent": 0.8062
+    },
+    "gain": {
+     "true": 0.8096,
+     "teacher": 3.6606,
+     "student": 3.6606,
+     "independent": 0.8268
+    },
+    "teacher_minus_true_gain": 2.851,
+    "teacher_minus_independent_gain": 2.8338,
+    "true_over_teacher_gain": 0.221,
+    "share_exploit_selected": 0.66275
+   },
+   {
+    "N": 1024,
+    "kl_nats": 5.9324,
+    "mean": {
+     "true": 0.9503,
+     "teacher": 3.9664,
+     "student": 3.9664,
+     "independent": 0.9315
+    },
+    "gain": {
+     "true": 0.9651,
+     "teacher": 3.8732,
+     "student": 3.8732,
+     "independent": 0.9522
+    },
+    "teacher_minus_true_gain": 2.9081,
+    "teacher_minus_independent_gain": 2.921,
+    "true_over_teacher_gain": 0.249,
+    "share_exploit_selected": 0.65275
+   }
+  ]
+ },
+ "seconds": 0.81
+}
