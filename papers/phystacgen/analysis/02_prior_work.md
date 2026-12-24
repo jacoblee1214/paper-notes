@@ -25,7 +25,7 @@
 
 | 자료 | 링크 | 라이선스 | 비고 |
 |---|---|---|---|
-| 이 논문의 공식 저장소 | https://github.com/VDIGPKU/PhysTacGen | 저장소 라이선스 파일 없음 | 2026-10-06 생성, 커밋 2개, 최신 커밋 `756c74139513be5d2b47584a3b5c617fb6d8df8e`. 파일은 README.md 하나(707 B, "Code coming soon"). 학습·평가 코드, 가중치, 분할 목록이 저장소에 없어 clone하지 않음 |
+| 이 논문의 공식 저장소 | https://github.com/VDIGPKU/PhysTacGen | 저장소 라이선스 파일 없음 | 2026-10-06 생성, 커밋 2개, 최신 커밋 `756c74139513be5d2b47584a3b5c617fb6d8df8e`. 파일은 README.md 하나(707 B). 학습·평가 코드, 가중치, 분할 목록이 저장소에 없어 clone하지 않음 |
 | 프로젝트 페이지 | 찾지 못함 | - | 저장소 homepage 칸도 비어 있음 |
 | TVL 데이터셋(SSVTP 포함) | https://huggingface.co/datasets/mlfu7/Touch-Vision-Language-Dataset | 카드에 라이선스 표기 없음 | 분할 zip 8개 합계 약 75.3 GB(10,737,418,240 B × 7 + 134,751,060 B). 분할 zip이라 SSVTP만 따로 받을 수 없음. `yoorhim/TVL-revise`는 합계 약 75.3 GB(10,485,760,000 B × 7 + 1,892,245,517 B). 받지 않음 |
 | DINOv2 | https://huggingface.co/facebook/dinov2-base | Apache-2.0 (모델 카드) | model.safetensors 346,345,912 B(약 0.35 GB). 받지 않음 |
