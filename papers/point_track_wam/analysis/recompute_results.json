@@ -1,0 +1,1523 @@
+{
+ "paper": "arXiv:2605.23856 v1",
+ "assumptions": {
+  "LIBERO": "시행 수가 논문에 없음. 표준 프로토콜(과제당 50회, 스위트당 500회)을 기본으로, 1500회(3시드)를 민감도로 씀",
+  "table3": "과제당 50회 기본, 100회 민감도",
+  "table7": "과제당 50회 가정",
+  "real_robot": "과제당 10회 (부록 A.2), 방법당 40회",
+  "fig5": "그림 판독 값 (PDF 벡터 좌표)",
+  "tests": "Fisher 정확 검정 양측, CMH는 연속성 보정 카이제곱, Holm은 표시한 묶음 안에서"
+ },
+ "seed": null,
+ "trials": "해석적 계산, 난수 없음",
+ "V1_table1_means_ranks": {
+  "rows": {
+   "Diffusion Policy": {
+    "mean_of_suites": 72.4,
+    "reported_avg": 72.4,
+    "diff": 0.0,
+    "rounds_to_reported": true
+   },
+   "Octo fine-tuned": {
+    "mean_of_suites": 75.075,
+    "reported_avg": 75.1,
+    "diff": 0.025,
+    "rounds_to_reported": true
+   },
+   "OpenVLA": {
+    "mean_of_suites": 76.5,
+    "reported_avg": 76.5,
+    "diff": 0.0,
+    "rounds_to_reported": true
+   },
+   "pi0 fine-tuned": {
+    "mean_of_suites": 94.15,
+    "reported_avg": 94.2,
+    "diff": 0.05,
+    "rounds_to_reported": true
+   },
+   "pi0-Fast": {
+    "mean_of_suites": 85.5,
+    "reported_avg": 85.5,
+    "diff": 0.0,
+    "rounds_to_reported": true
+   },
+   "pi0.5-KI": {
+    "mean_of_suites": 94.3,
+    "reported_avg": 96.0,
+    "diff": 1.7,
+    "rounds_to_reported": false
+   },
+   "OpenVLA-OFT": {
+    "mean_of_suites": 97.1,
+    "reported_avg": 97.1,
+    "diff": 0.0,
+    "rounds_to_reported": true
+   },
+   "SpatialVLA": {
+    "mean_of_suites": 78.05,
+    "reported_avg": 78.1,
+    "diff": 0.05,
+    "rounds_to_reported": true
+   },
+   "PD-VLA (reproduced)": {
+    "mean_of_suites": 94.7,
+    "reported_avg": 94.7,
+    "diff": 0.0,
+    "rounds_to_reported": true
+   },
+   "STAR": {
+    "mean_of_suites": 94.325,
+    "reported_avg": 94.3,
+    "diff": -0.025,
+    "rounds_to_reported": true
+   },
+   "Dita": {
+    "mean_of_suites": 82.425,
+    "reported_avg": 82.4,
+    "diff": -0.025,
+    "rounds_to_reported": true
+   },
+   "CoT-VLA": {
+    "mean_of_suites": 83.925,
+    "reported_avg": 83.9,
+    "diff": -0.025,
+    "rounds_to_reported": true
+   },
+   "CogVLA": {
+    "mean_of_suites": 97.35,
+    "reported_avg": 97.4,
+    "diff": 0.05,
+    "rounds_to_reported": true
+   },
+   "UWM": {
+    "mean_of_suites": 84.725,
+    "reported_avg": 84.7,
+    "diff": -0.025,
+    "rounds_to_reported": true
+   },
+   "JOPAT": {
+    "mean_of_suites": 97.725,
+    "reported_avg": 97.8,
+    "diff": 0.075,
+    "rounds_to_reported": false
+   }
+  },
+  "jopat_true_mean_range_if_suites_rounded": [
+   97.675,
+   97.775
+  ],
+  "jopat_avg_97_8_requires_true_mean_ge": 97.75,
+  "rank_mismatches": {
+   "Spatial": {},
+   "Object": {},
+   "Goal": {},
+   "Long": {},
+   "Average": {}
+  },
+  "avg_rank_if_pi05ki_avg_is_row_mean_94_3": {
+   "pi0.5-KI": 5,
+   "PD-VLA (reproduced)": 4,
+   "STAR": 5,
+   "pi0 fine-tuned": 7
+  },
+  "jopat_vs_best_other_and_uwm": {
+   "Spatial": {
+    "best_other": "CogVLA",
+    "value": 98.6,
+    "jopat": 97.2,
+    "jopat_minus_best": -1.4,
+    "jopat_minus_uwm": 14.9
+   },
+   "Object": {
+    "best_other": "pi0 fine-tuned",
+    "value": 98.8,
+    "jopat": 98.9,
+    "jopat_minus_best": 0.1,
+    "jopat_minus_uwm": 6.7
+   },
+   "Goal": {
+    "best_other": "OpenVLA-OFT",
+    "value": 97.9,
+    "jopat": 98.4,
+    "jopat_minus_best": 0.5,
+    "jopat_minus_uwm": 11.6
+   },
+   "Long": {
+    "best_other": "CogVLA",
+    "value": 95.4,
+    "jopat": 96.4,
+    "jopat_minus_best": 1.0,
+    "jopat_minus_uwm": 18.8
+   },
+   "Average": {
+    "best_other": "CogVLA",
+    "value": 97.4,
+    "jopat": 97.8,
+    "jopat_minus_best": 0.4,
+    "jopat_minus_uwm": 13.1
+   }
+  },
+  "loc": {
+   "table1": 324,
+   "jopat_row": 343
+  }
+ },
+ "V2_granularity": {
+  "table1": {
+   "Diffusion Policy": {
+    "not_possible_with_500": [
+     "Spatial",
+     "Object",
+     "Goal",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "Octo fine-tuned": {
+    "not_possible_with_500": [
+     "Spatial",
+     "Object",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "OpenVLA": {
+    "not_possible_with_500": [
+     "Spatial",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "pi0 fine-tuned": {
+    "not_possible_with_500": [],
+    "not_possible_with_1500": []
+   },
+   "pi0-Fast": {
+    "not_possible_with_500": [],
+    "not_possible_with_1500": []
+   },
+   "pi0.5-KI": {
+    "not_possible_with_500": [],
+    "not_possible_with_1500": []
+   },
+   "OpenVLA-OFT": {
+    "not_possible_with_500": [
+     "Goal",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "SpatialVLA": {
+    "not_possible_with_500": [
+     "Object",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "PD-VLA (reproduced)": {
+    "not_possible_with_500": [
+     "Spatial",
+     "Object",
+     "Goal",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "STAR": {
+    "not_possible_with_500": [
+     "Spatial",
+     "Object",
+     "Long"
+    ],
+    "not_possible_with_1500": []
+   },
+   "Dita": {
+    "not_possible_with_500": [
+     "Object"
+    ],
+    "not_possible_with_1500": []
+   },
+   "CoT-VLA": {
+    "not_possible_with_500": [
+     "Spatial"
+    ],
+    "not_possible_with_1500": []
+   },
+   "CogVLA": {
+    "not_possible_with_500": [],
+    "not_possible_with_1500": []
+   },
+   "UWM": {
+    "not_possible_with_500": [
+     "Spatial"
+    ],
+    "not_possible_with_1500": []
+   },
+   "JOPAT": {
+    "not_possible_with_500": [
+     "Object"
+    ],
+    "not_possible_with_1500": []
+   }
+  },
+  "jopat_suite_min_n": {
+   "Spatial": 36,
+   "Object": 87,
+   "Goal": 61,
+   "Long": 28
+  },
+  "table3_odd_cells_impossible_with_50": {
+   "Latent-only": [
+    "Moka-Moka",
+    "Book-Candy",
+    "Bowl-Drawer",
+    "Tomato-Sauce",
+    "Cream-Butter",
+    "Chocolate-Pudding"
+   ],
+   "Track-only": [],
+   "Joint": [
+    "Moka-Moka",
+    "Chocolate-Pudding"
+   ]
+  },
+  "table7_cells_impossible_with_50": {
+   "Diffusion Policy": [
+    "Soup-Cheese"
+   ],
+   "pi0.5 fine-tuned": [
+    "Book-Candy"
+   ],
+   "UWM": [],
+   "JOPAT": []
+  },
+  "table7_cells_impossible_with_100": {
+   "Diffusion Policy": [],
+   "pi0.5 fine-tuned": [],
+   "UWM": [],
+   "JOPAT": []
+  }
+ },
+ "V3_libero_tests": {
+  "n_per_suite_500": [
+   {
+    "vs": "CogVLA",
+    "suite": "Spatial",
+    "jopat_k": 486,
+    "other_k": 493,
+    "n": 500,
+    "p": 0.18455926841474193
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Object",
+    "jopat_k": 495,
+    "other_k": 494,
+    "n": 500,
+    "p": 1.0
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Goal",
+    "jopat_k": 492,
+    "other_k": 483,
+    "n": 500,
+    "p": 0.10335787993555734
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Long",
+    "jopat_k": 482,
+    "other_k": 477,
+    "n": 500,
+    "p": 0.5240226545224115
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Average(합산)",
+    "jopat_k": 1956,
+    "other_k": 1948,
+    "n": 2000,
+    "p": 0.46975939289425594
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Spatial",
+    "jopat_k": 486,
+    "other_k": 488,
+    "n": 500,
+    "p": 0.842965118890962
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Object",
+    "jopat_k": 495,
+    "other_k": 492,
+    "n": 500,
+    "p": 0.5785194437468515
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Goal",
+    "jopat_k": 492,
+    "other_k": 490,
+    "n": 500,
+    "p": 0.8128381632763642
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Long",
+    "jopat_k": 482,
+    "other_k": 472,
+    "n": 500,
+    "p": 0.17368805516501878
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Average(합산)",
+    "jopat_k": 1956,
+    "other_k": 1942,
+    "n": 2000,
+    "p": 0.19202093242704274
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Spatial",
+    "jopat_k": 486,
+    "other_k": 490,
+    "n": 500,
+    "p": 0.5362689521790482
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Object",
+    "jopat_k": 495,
+    "other_k": 489,
+    "n": 500,
+    "p": 0.20642751948499694
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Goal",
+    "jopat_k": 492,
+    "other_k": 478,
+    "n": 500,
+    "p": 0.014597517194933782
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Long",
+    "jopat_k": 482,
+    "other_k": 429,
+    "n": 500,
+    "p": 2.8100274247892415e-09
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Average(합산)",
+    "jopat_k": 1956,
+    "other_k": 1920,
+    "n": 2000,
+    "p": 0.0013179216513898543
+   },
+   {
+    "vs": "UWM",
+    "suite": "Spatial",
+    "jopat_k": 486,
+    "other_k": 412,
+    "n": 500,
+    "p": 1.350570429030148e-15
+   },
+   {
+    "vs": "UWM",
+    "suite": "Object",
+    "jopat_k": 495,
+    "other_k": 461,
+    "n": 500,
+    "p": 7.780858858583334e-08
+   },
+   {
+    "vs": "UWM",
+    "suite": "Goal",
+    "jopat_k": 492,
+    "other_k": 434,
+    "n": 500,
+    "p": 3.00985904497711e-13
+   },
+   {
+    "vs": "UWM",
+    "suite": "Long",
+    "jopat_k": 482,
+    "other_k": 388,
+    "n": 500,
+    "p": 5.726785059444629e-20
+   },
+   {
+    "vs": "UWM",
+    "suite": "Average(합산)",
+    "jopat_k": 1956,
+    "other_k": 1694,
+    "n": 2000,
+    "p": 1.660269154111972e-53
+   }
+  ],
+  "n_per_suite_1500": [
+   {
+    "vs": "CogVLA",
+    "suite": "Spatial",
+    "jopat_k": 1458,
+    "other_k": 1479,
+    "n": 1500,
+    "p": 0.010317876304542147
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Object",
+    "jopat_k": 1484,
+    "other_k": 1482,
+    "n": 1500,
+    "p": 0.8633900412324578
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Goal",
+    "jopat_k": 1476,
+    "other_k": 1449,
+    "n": 1500,
+    "p": 0.00215393137036889
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Long",
+    "jopat_k": 1446,
+    "other_k": 1431,
+    "n": 1500,
+    "p": 0.19720187666457076
+   },
+   {
+    "vs": "CogVLA",
+    "suite": "Average(합산)",
+    "jopat_k": 5868,
+    "other_k": 5844,
+    "n": 6000,
+    "p": 0.1700065410282077
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Spatial",
+    "jopat_k": 1458,
+    "other_k": 1464,
+    "n": 1500,
+    "p": 0.5664797406995384
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Object",
+    "jopat_k": 1484,
+    "other_k": 1476,
+    "n": 1500,
+    "p": 0.2649673124231997
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Goal",
+    "jopat_k": 1476,
+    "other_k": 1469,
+    "n": 1500,
+    "p": 0.41442549550037283
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Long",
+    "jopat_k": 1446,
+    "other_k": 1418,
+    "n": 1500,
+    "p": 0.017513287196849855
+   },
+   {
+    "vs": "OpenVLA-OFT",
+    "suite": "Average(합산)",
+    "jopat_k": 5868,
+    "other_k": 5826,
+    "n": 6000,
+    "p": 0.01744718477291619
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Spatial",
+    "jopat_k": 1458,
+    "other_k": 1470,
+    "n": 1500,
+    "p": 0.1891048688113479
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Object",
+    "jopat_k": 1484,
+    "other_k": 1467,
+    "n": 1500,
+    "p": 0.020257071088217875
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Goal",
+    "jopat_k": 1476,
+    "other_k": 1434,
+    "n": 1500,
+    "p": 8.053017583801369e-06
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Long",
+    "jopat_k": 1446,
+    "other_k": 1287,
+    "n": 1500,
+    "p": 1.6374207233308634e-25
+   },
+   {
+    "vs": "pi0.5-KI",
+    "suite": "Average(합산)",
+    "jopat_k": 5868,
+    "other_k": 5760,
+    "n": 6000,
+    "p": 1.4003932595399016e-08
+   },
+   {
+    "vs": "UWM",
+    "suite": "Spatial",
+    "jopat_k": 1458,
+    "other_k": 1234,
+    "n": 1500,
+    "p": 5.2158954754676664e-45
+   },
+   {
+    "vs": "UWM",
+    "suite": "Object",
+    "jopat_k": 1484,
+    "other_k": 1383,
+    "n": 1500,
+    "p": 6.491577624650657e-21
+   },
+   {
+    "vs": "UWM",
+    "suite": "Goal",
+    "jopat_k": 1476,
+    "other_k": 1302,
+    "n": 1500,
+    "p": 1.3490188772109106e-37
+   },
+   {
+    "vs": "UWM",
+    "suite": "Long",
+    "jopat_k": 1446,
+    "other_k": 1164,
+    "n": 1500,
+    "p": 1.7578145434255626e-57
+   },
+   {
+    "vs": "UWM",
+    "suite": "Average(합산)",
+    "jopat_k": 5868,
+    "other_k": 5082,
+    "n": 6000,
+    "p": 1.119829821721525e-157
+   }
+  ]
+ },
+ "V4_table3": {
+  "n_per_task_50": [
+   {
+    "vs": "Latent-only",
+    "task": "Mug-Mug",
+    "joint": 92,
+    "other": 58,
+    "p": 0.00014335820866091258,
+    "holm_within_latent10": 0.0011468656692873007
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Soup-Cheese",
+    "joint": 94,
+    "other": 78,
+    "p": 0.040714684934535256,
+    "holm_within_latent10": 0.20357342467267628
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Moka-Moka",
+    "joint": 89,
+    "other": 67,
+    "p": 0.028346708678752035,
+    "holm_within_latent10": 0.1700802520725122
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Book-Candy",
+    "joint": 100,
+    "other": 63,
+    "p": 1.1774868348472536e-06,
+    "holm_within_latent10": 1.1774868348472536e-05
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Bowl-Drawer",
+    "joint": 100,
+    "other": 95,
+    "p": 0.4949494949494949,
+    "holm_within_latent10": 0.4949494949494949
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Tomato-Sauce",
+    "joint": 100,
+    "other": 93,
+    "p": 0.11746329272102468,
+    "holm_within_latent10": 0.4698531708840987
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Cream-Butter",
+    "joint": 100,
+    "other": 91,
+    "p": 0.11746329272102468,
+    "holm_within_latent10": 0.4698531708840987
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Microwave",
+    "joint": 100,
+    "other": 94,
+    "p": 0.24242424242424243,
+    "holm_within_latent10": 0.48484848484848486
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Chocolate-Pudding",
+    "joint": 91,
+    "other": 73,
+    "p": 0.01739105237366308,
+    "holm_within_latent10": 0.12173736661564157
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Moka-Stove",
+    "joint": 98,
+    "other": 62,
+    "p": 5.84878736152975e-06,
+    "holm_within_latent10": 5.263908625376775e-05
+   },
+   {
+    "vs": "Track-only",
+    "task": "Mug-Mug",
+    "joint": 92,
+    "other": 2,
+    "p": 2.7328808159106094e-22
+   },
+   {
+    "vs": "Track-only",
+    "task": "Soup-Cheese",
+    "joint": 94,
+    "other": 14,
+    "p": 5.382549752936918e-17
+   },
+   {
+    "vs": "Track-only",
+    "task": "Moka-Moka",
+    "joint": 89,
+    "other": 26,
+    "p": 3.0983960595751143e-10
+   },
+   {
+    "vs": "Track-only",
+    "task": "Book-Candy",
+    "joint": 100,
+    "other": 14,
+    "p": 5.241001340419226e-21
+   },
+   {
+    "vs": "Track-only",
+    "task": "Bowl-Drawer",
+    "joint": 100,
+    "other": 2,
+    "p": 1.0109886081846705e-27
+   },
+   {
+    "vs": "Track-only",
+    "task": "Tomato-Sauce",
+    "joint": 100,
+    "other": 48,
+    "p": 3.4749295477571276e-10
+   },
+   {
+    "vs": "Track-only",
+    "task": "Cream-Butter",
+    "joint": 100,
+    "other": 66,
+    "p": 2.9615577967370317e-06
+   },
+   {
+    "vs": "Track-only",
+    "task": "Microwave",
+    "joint": 100,
+    "other": 32,
+    "p": 1.6957265077927746e-14
+   },
+   {
+    "vs": "Track-only",
+    "task": "Chocolate-Pudding",
+    "joint": 91,
+    "other": 46,
+    "p": 8.053333210413504e-07
+   },
+   {
+    "vs": "Track-only",
+    "task": "Moka-Stove",
+    "joint": 98,
+    "other": 12,
+    "p": 2.5929164526284597e-20
+   }
+  ],
+  "n_per_task_50_latent_sig_after_holm": [
+   "Mug-Mug",
+   "Book-Candy",
+   "Moka-Stove"
+  ],
+  "n_per_task_100": [
+   {
+    "vs": "Latent-only",
+    "task": "Mug-Mug",
+    "joint": 92,
+    "other": 58,
+    "p": 2.614280229026599e-08,
+    "holm_within_latent10": 2.0914241832212792e-07
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Soup-Cheese",
+    "joint": 94,
+    "other": 78,
+    "p": 0.0018101480178330407,
+    "holm_within_latent10": 0.009050740089165205
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Moka-Moka",
+    "joint": 89,
+    "other": 67,
+    "p": 0.0002734928193894041,
+    "holm_within_latent10": 0.0019144497357258287
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Book-Candy",
+    "joint": 100,
+    "other": 63,
+    "p": 2.392725194914819e-13,
+    "holm_within_latent10": 2.392725194914819e-12
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Bowl-Drawer",
+    "joint": 100,
+    "other": 95,
+    "p": 0.059383210468586585,
+    "holm_within_latent10": 0.059383210468586585
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Tomato-Sauce",
+    "joint": 100,
+    "other": 93,
+    "p": 0.014017765516375317,
+    "holm_within_latent10": 0.04205329654912595
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Cream-Butter",
+    "joint": 100,
+    "other": 91,
+    "p": 0.0032366149006397677,
+    "holm_within_latent10": 0.01294645960255907
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Microwave",
+    "joint": 100,
+    "other": 94,
+    "p": 0.028930282023157568,
+    "holm_within_latent10": 0.057860564046315136
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Chocolate-Pudding",
+    "joint": 91,
+    "other": 73,
+    "p": 0.0014936870186197772,
+    "holm_within_latent10": 0.008962122111718663
+   },
+   {
+    "vs": "Latent-only",
+    "task": "Moka-Stove",
+    "joint": 98,
+    "other": 62,
+    "p": 2.8272826961498284e-11,
+    "holm_within_latent10": 2.5445544265348453e-10
+   },
+   {
+    "vs": "Track-only",
+    "task": "Mug-Mug",
+    "joint": 92,
+    "other": 2,
+    "p": 2.9166615949944023e-44
+   },
+   {
+    "vs": "Track-only",
+    "task": "Soup-Cheese",
+    "joint": 94,
+    "other": 14,
+    "p": 2.2234099035275365e-33
+   },
+   {
+    "vs": "Track-only",
+    "task": "Moka-Moka",
+    "joint": 89,
+    "other": 26,
+    "p": 2.161486413996552e-20
+   },
+   {
+    "vs": "Track-only",
+    "task": "Book-Candy",
+    "joint": 100,
+    "other": 14,
+    "p": 6.905237166790152e-42
+   },
+   {
+    "vs": "Track-only",
+    "task": "Bowl-Drawer",
+    "joint": 100,
+    "other": 2,
+    "p": 1.1377326330670641e-55
+   },
+   {
+    "vs": "Track-only",
+    "task": "Tomato-Sauce",
+    "joint": 100,
+    "other": 48,
+    "p": 4.87362495790538e-20
+   },
+   {
+    "vs": "Track-only",
+    "task": "Cream-Butter",
+    "joint": 100,
+    "other": 66,
+    "p": 3.914636460718811e-12
+   },
+   {
+    "vs": "Track-only",
+    "task": "Microwave",
+    "joint": 100,
+    "other": 32,
+    "p": 1.0058000347029918e-28
+   },
+   {
+    "vs": "Track-only",
+    "task": "Chocolate-Pudding",
+    "joint": 91,
+    "other": 46,
+    "p": 3.831780827904869e-12
+   },
+   {
+    "vs": "Track-only",
+    "task": "Moka-Stove",
+    "joint": 98,
+    "other": 12,
+    "p": 3.119939702117304e-40
+   }
+  ],
+  "n_per_task_100_latent_sig_after_holm": [
+   "Mug-Mug",
+   "Soup-Cheese",
+   "Moka-Moka",
+   "Book-Candy",
+   "Tomato-Sauce",
+   "Cream-Butter",
+   "Chocolate-Pudding",
+   "Moka-Stove"
+  ],
+  "sign_test_joint_vs_latent": {
+   "wins": 10,
+   "of": 10,
+   "p_two_sided": 0.001953125
+  },
+  "joint_minus_latent_per_task": {
+   "Mug-Mug": 34,
+   "Soup-Cheese": 16,
+   "Moka-Moka": 22,
+   "Book-Candy": 37,
+   "Bowl-Drawer": 5,
+   "Tomato-Sauce": 7,
+   "Cream-Butter": 9,
+   "Microwave": 6,
+   "Chocolate-Pudding": 18,
+   "Moka-Stove": 36
+  },
+  "latent_only_vs_uwm_long": {
+   "latent_only_table3": 77.4,
+   "uwm_table1_long": 77.6
+  },
+  "averages": {
+   "Latent-only": {
+    "recomputed": 77.4,
+    "reported": 77.4
+   },
+   "Track-only": {
+    "recomputed": 26.2,
+    "reported": 26.2
+   },
+   "Joint": {
+    "recomputed": 96.4,
+    "reported": 96.4
+   }
+  }
+ },
+ "V5_real_robot": {
+  "per_method": {
+   "ACT (표 2)": {
+    "successes": [
+     4,
+     0,
+     7,
+     5
+    ],
+    "total": "16/40",
+    "rate": 0.4,
+    "wilson95": [
+     0.263,
+     0.554
+    ],
+    "avg_recomputed": 40.0,
+    "avg_reported": 40.0
+   },
+   "UWM (표 2)": {
+    "successes": [
+     1,
+     0,
+     8,
+     4
+    ],
+    "total": "13/40",
+    "rate": 0.325,
+    "wilson95": [
+     0.201,
+     0.48
+    ],
+    "avg_recomputed": 32.5,
+    "avg_reported": 32.5
+   },
+   "JOPAT (표 2, 4, 5)": {
+    "successes": [
+     6,
+     1,
+     10,
+     6
+    ],
+    "total": "23/40",
+    "rate": 0.575,
+    "wilson95": [
+     0.422,
+     0.715
+    ],
+    "avg_recomputed": 57.5,
+    "avg_reported": 57.5
+   },
+   "Latent-only (표 4)": {
+    "successes": [
+     4,
+     0,
+     7,
+     3
+    ],
+    "total": "14/40",
+    "rate": 0.35,
+    "wilson95": [
+     0.221,
+     0.505
+    ],
+    "avg_recomputed": 35.0,
+    "avg_reported": 35.0
+   },
+   "Track-only (표 4)": {
+    "successes": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "total": "6/40",
+    "rate": 0.15,
+    "wilson95": [
+     0.071,
+     0.291
+    ],
+    "avg_recomputed": 15.0,
+    "avg_reported": 15.0
+   },
+   "w/o visibility (표 5)": {
+    "successes": [
+     4,
+     0,
+     9,
+     6
+    ],
+    "total": "19/40",
+    "rate": 0.475,
+    "wilson95": [
+     0.329,
+     0.625
+    ],
+    "avg_recomputed": 47.5,
+    "avg_reported": 47.5
+   },
+   "w/o pretrain (그림 4)": {
+    "successes": [
+     0,
+     0,
+     1,
+     3
+    ],
+    "total": "4/40",
+    "rate": 0.1,
+    "wilson95": [
+     0.04,
+     0.231
+    ],
+    "avg_recomputed": 10.0,
+    "avg_reported": 10.0
+   }
+  },
+  "jopat_vs": [
+   {
+    "vs": "ACT (표 2)",
+    "pooled": "23/40 vs 16/40",
+    "fisher_pooled": 0.17925108563183245,
+    "cmh": {
+     "chi2": 2.5427509293680295,
+     "p": 0.11080158846901264,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.6562817986966593,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 0.21052631578947367,
+     "Pick-Grocery": 1.0
+    },
+    "holm_pooled_6": 0.3585021712636649,
+    "holm_cmh_6": 0.22160317693802528
+   },
+   {
+    "vs": "UWM (표 2)",
+    "pooled": "23/40 vs 13/40",
+    "fisher_pooled": 0.042426160793709394,
+    "cmh": {
+     "chi2": 6.2560975609756095,
+     "p": 0.012376654204672414,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.057275541795665644,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 0.4736842105263158,
+     "Pick-Grocery": 0.6562817986966593
+    },
+    "holm_pooled_6": 0.16970464317483758,
+    "holm_cmh_6": 0.049506616818689654
+   },
+   {
+    "vs": "Latent-only (표 4)",
+    "pooled": "23/40 vs 14/40",
+    "fisher_pooled": 0.07217100804140077,
+    "cmh": {
+     "chi2": 4.5204460966542745,
+     "p": 0.03349209755804584,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.6562817986966593,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 0.21052631578947367,
+     "Pick-Grocery": 0.3698499642772088
+    },
+    "holm_pooled_6": 0.2165130241242023,
+    "holm_cmh_6": 0.10047629267413752
+   },
+   {
+    "vs": "Track-only (표 4)",
+    "pooled": "23/40 vs 6/40",
+    "fisher_pooled": 0.00014788253093190644,
+    "cmh": {
+     "chi2": 16.377104377104377,
+     "p": 5.19084850139305e-05,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.057275541795665644,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 0.0030959752321981426,
+     "Pick-Grocery": 0.16980233388902116
+    },
+    "holm_pooled_6": 0.0007394126546595322,
+    "holm_cmh_6": 0.0002595424250696525
+   },
+   {
+    "vs": "w/o visibility (표 5)",
+    "pooled": "23/40 vs 19/40",
+    "fisher_pooled": 0.5020886784252087,
+    "cmh": {
+     "chi2": 0.7307692307692307,
+     "p": 0.39263396445458065,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.6562817986966593,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 1.0,
+     "Pick-Grocery": 1.0
+    },
+    "holm_pooled_6": 0.5020886784252087,
+    "holm_cmh_6": 0.39263396445458065
+   },
+   {
+    "vs": "w/o pretrain (그림 4)",
+    "pooled": "23/40 vs 4/40",
+    "fisher_pooled": 1.1398289507222162e-05,
+    "cmh": {
+     "chi2": 20.451827242524917,
+     "p": 6.1151145645896256e-06,
+     "strata_used": 4
+    },
+    "per_task_fisher": {
+     "Cook-Soup": 0.010835913312693497,
+     "Insert-Peg": 1.0,
+     "Push-Tomato": 0.00011907597046915932,
+     "Pick-Grocery": 0.3698499642772088
+    },
+    "holm_pooled_6": 6.838973704333297e-05,
+    "holm_cmh_6": 3.6690687387537755e-05
+   }
+  ],
+  "gain_by_task_vs_baselines": {
+   "ACT (표 2)": {
+    "Cook-Soup": 20,
+    "Insert-Peg": 10,
+    "Push-Tomato": 30,
+    "Pick-Grocery": 10
+   },
+   "UWM (표 2)": {
+    "Cook-Soup": 50,
+    "Insert-Peg": 10,
+    "Push-Tomato": 20,
+    "Pick-Grocery": 20
+   }
+  },
+  "loc": {
+   "rollouts": 926
+  }
+ },
+ "V6_pretraining": {
+  "same_value_96_4": {
+   "table1_long_jopat": 96.4,
+   "table3_joint_avg": 96.4,
+   "table6_droid_50": 96.4
+  },
+  "table1_protocol_text": "JOPAT is pretrained on LIBERO-90 for 100K steps (5.1)",
+  "table3_protocol_text": "All variants are pretrained on DROID action-free videos (Table 3 caption)",
+  "loc": {
+   "libero90": 376,
+   "droid_caption": 458
+  },
+  "fisher_n500": [
+   {
+    "demos": 10,
+    "droid_vs_none_p": 8.549604639949131e-69,
+    "openvid_vs_droid_p": 6.249037347893227e-07,
+    "openvid_minus_droid": -15.7
+   },
+   {
+    "demos": 25,
+    "droid_vs_none_p": 6.68071003906233e-63,
+    "openvid_vs_droid_p": 0.4934853504821306,
+    "openvid_minus_droid": 1.9
+   },
+   {
+    "demos": 50,
+    "droid_vs_none_p": 2.19275121030186e-38,
+    "openvid_vs_droid_p": 0.4309004527878189,
+    "openvid_minus_droid": -1.3
+   }
+  ],
+  "granularity_500": {
+   "w/o PT": [
+    10,
+    50
+   ],
+   "DROID PT": [
+    25
+   ],
+   "OpenVid-1M PT": [
+    10,
+    50
+   ]
+  },
+  "pt_effect_vs_track_effect_long_50demos": {
+   "droid_pt_minus_none": 30.3,
+   "joint_minus_latent_only": 19.0
+  }
+ },
+ "V7_ood": {
+  "avg": {
+   "Diffusion Policy": {
+    "recomputed": 0.326,
+    "reported": 0.32
+   },
+   "pi0.5 fine-tuned": {
+    "recomputed": 0.534,
+    "reported": 0.53
+   },
+   "UWM": {
+    "recomputed": 0.34,
+    "reported": 0.34
+   },
+   "JOPAT": {
+    "recomputed": 0.664,
+    "reported": 0.66
+   }
+  },
+  "text_diffs": {
+   "Diffusion Policy": 34.0,
+   "pi0.5 fine-tuned": 13.0,
+   "UWM": 32.0
+  },
+  "vs_uwm_per_task_points": {
+   "Book-Candy": 50,
+   "Soup-Cheese": 34,
+   "Bowl-Drawer": 16,
+   "Moka-Moka": 26,
+   "Mug-Mug": 36
+  },
+  "best_per_task": {
+   "Book-Candy": "pi0.5 fine-tuned",
+   "Soup-Cheese": "pi0.5 fine-tuned",
+   "Bowl-Drawer": "JOPAT",
+   "Moka-Moka": "pi0.5 fine-tuned",
+   "Mug-Mug": "JOPAT"
+  },
+  "pooled_vs_UWM": {
+   "k": "166/250 vs 85/250",
+   "fisher": 5.288796542366657e-13,
+   "cmh": {
+    "chi2": 54.804947668886776,
+    "p": 1.3310526266381025e-13,
+    "strata_used": 5
+   }
+  },
+  "pooled_vs_pi0.5 fine-tuned": {
+   "k": "166/250 vs 134/250",
+   "fisher": 0.004600115088389465,
+   "cmh": {
+    "chi2": 10.32548296071196,
+    "p": 0.0013120592226264357,
+    "strata_used": 5
+   }
+  },
+  "per_task_n50": [
+   {
+    "vs": "UWM",
+    "task": "Book-Candy",
+    "p": 3.0630728326087343e-07,
+    "holm10": 2.756765549347861e-06
+   },
+   {
+    "vs": "UWM",
+    "task": "Soup-Cheese",
+    "p": 0.0009192706293005049,
+    "holm10": 0.005515623775803029
+   },
+   {
+    "vs": "UWM",
+    "task": "Bowl-Drawer",
+    "p": 0.1526514048035966,
+    "holm10": 0.45795421441078976
+   },
+   {
+    "vs": "UWM",
+    "task": "Moka-Moka",
+    "p": 0.011344330518649382,
+    "holm10": 0.05672165259324691
+   },
+   {
+    "vs": "UWM",
+    "task": "Mug-Mug",
+    "p": 0.00020709625278266197,
+    "holm10": 0.0014496737694786339
+   },
+   {
+    "vs": "pi0.5 fine-tuned",
+    "task": "Book-Candy",
+    "p": 0.2686602075221612,
+    "holm10": 0.5373204150443224
+   },
+   {
+    "vs": "pi0.5 fine-tuned",
+    "task": "Soup-Cheese",
+    "p": 0.8031287822934504,
+    "holm10": 0.8031287822934504
+   },
+   {
+    "vs": "pi0.5 fine-tuned",
+    "task": "Bowl-Drawer",
+    "p": 1.2109925430713104e-08,
+    "holm10": 1.2109925430713104e-07
+   },
+   {
+    "vs": "pi0.5 fine-tuned",
+    "task": "Moka-Moka",
+    "p": 0.041429237300194766,
+    "holm10": 0.16571694920077906
+   },
+   {
+    "vs": "pi0.5 fine-tuned",
+    "task": "Mug-Mug",
+    "p": 5.09740747484717e-06,
+    "holm10": 4.077925979877736e-05
+   }
+  ],
+  "same_five_tasks_as_uwm_paper_perturbed_libero": true
+ },
+ "V8_figures": {
+  "fig5_source": "PDF 벡터 판독",
+  "fig5_H": [
+   16,
+   64,
+   128
+  ],
+  "fig5": {
+   "Cook-Soup": [
+    60.0,
+    60.0,
+    80.0
+   ],
+   "Insert-Peg": [
+    10.0,
+    0.0,
+    0.0
+   ],
+   "Push-Tomato": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "Pick-Grocery": [
+    60.0,
+    70.0,
+    60.0
+   ],
+   "Avg.": [
+    57.5,
+    57.5,
+    60.0
+   ]
+  },
+  "fig5_avg_recomputed": [
+   57.5,
+   57.5,
+   60.0
+  ],
+  "fig5_H16_equals_table2_jopat": true,
+  "fig5_successes_of_40": [
+   23,
+   23,
+   24
+  ],
+  "fig5_H128_vs_H16_fisher": 1.0,
+  "fig4": {
+   "w/o pretrain": [
+    0,
+    0,
+    10,
+    30
+   ],
+   "w/ pretrain": [
+    60,
+    10,
+    100,
+    60
+   ],
+   "labels_avg": [
+    10.0,
+    57.5
+   ]
+  }
+ },
+ "V9_text": {
+  "5.3 joint-latent 19.0": 19.0,
+  "5.3 joint-track 70.2": 70.2,
+  "5.2 vs ACT 17.5": 17.5,
+  "5.2 vs UWM 25.0": 25.0,
+  "5.3 real 22.5": 22.5,
+  "5.3 real 42.5": 42.5,
+  "5.4 vis 57.5 vs 47.5": 10.0,
+  "5.6 vs DP 34, UWM 32, pi0.5 13": [
+   34,
+   32,
+   13
+  ],
+  "5.6 Mug +36, Moka +26, Book +50": [
+   36,
+   26,
+   50
+  ],
+  "intro 97.8 = Table 1 avg": 97.8
+ },
+ "V10_tokens_params": {
+  "dit_params_without_adaln_M": 84.9,
+  "dit_params_with_adaln_zero_M": 127.4,
+  "resnet18_backbone_M": 11.2,
+  "track_grid": "2 x 19 x 25 x 25, patch (2, 5, 5)",
+  "track_tokens": {
+   "floor_no_pad": 225,
+   "pad_to_20": 250
+  },
+  "visual_tokens_by_patch_assumption": {
+   "patch1": 1568,
+   "patch2": 392,
+   "patch4": 98
+  },
+  "sequence_length_by_assumption": {
+   "vis_patch1_track_floor_no_pad": 1820,
+   "vis_patch1_track_pad_to_20": 1845,
+   "vis_patch2_track_floor_no_pad": 644,
+   "vis_patch2_track_pad_to_20": 669,
+   "vis_patch4_track_floor_no_pad": 350,
+   "vis_patch4_track_pad_to_20": 375
+  },
+  "action_token_fraction": {
+   "vis_patch1_track_floor_no_pad": 0.0104,
+   "vis_patch1_track_pad_to_20": 0.0103,
+   "vis_patch2_track_floor_no_pad": 0.0295,
+   "vis_patch2_track_pad_to_20": 0.0284,
+   "vis_patch4_track_floor_no_pad": 0.0543,
+   "vis_patch4_track_pad_to_20": 0.0507
+  },
+  "note": "19 = Hp는 시간 보폭 2로 나누어지지 않음. 채움(padding)이나 마지막 프레임 처리 방식은 논문에 없음. 시각 잠재 패치 크기, 행동 토큰화, adaLN 구조도 논문에 없어 위 값은 가정에 따른 범위.",
+  "eq_index_note": "식 Z의 z^p_{t:t+Hp-1}, 식 (6)의 V_{t+tau}, tau=0..Hp-1 은 t부터, 4.2절은 t+1:t+Hp 로 적음"
+ },
+ "V11_power": {
+  "real_40v40_base_0.35": 0.309,
+  "real_40v40_base_0.475": 0.299,
+  "real_10v10_base_0.4": 0.553,
+  "libero_500v500_base_0.954": 0.031,
+  "libero_2000v2000_base_0.974": 0.013,
+  "ood_250v250_base_0.53": 0.123
+ }
+}
