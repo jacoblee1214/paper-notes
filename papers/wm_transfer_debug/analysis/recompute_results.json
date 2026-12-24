@@ -1,0 +1,1522 @@
+{
+ "paper": "arXiv:2611.35226 v1",
+ "assumptions": [
+  "표 1·2의 성공률 칸은 시드 10개의 0/1(회복 여부) 평균으로 본다(부록 B).",
+  "롤아웃 칸은 회복한 시드의 '처음 회복한 격자 예산' 평균이고, 격자는 {100, 200, 500, 1000, 2000, 5000}이다(부록 B).",
+  "재귀 롤아웃 수 재현: T = L(Pong L = 3000은 1858), B = 2, M = 100, 모든 라운드 정확 열거, 비영 시점이 든 블록만 남는다.",
+  "MiniGrid: T = n + 2, 벌점 시점 균등 무작위.",
+  "표 4: 100걸음 gap은 정수 점수."
+ ],
+ "V1_success_pm": {
+  "table1": {
+   "cells_with_nonzero_pm": 5,
+   "matches_per_convention": {
+    "sd_ddof1": 5,
+    "sd_ddof0": 0,
+    "se_ddof1": 0,
+    "se_ddof0": 0
+   },
+   "rows": [
+    {
+     "method": "FLAT",
+     "L": 500,
+     "reported": "10 ± 32",
+     "k_of_10": 1,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "sd_ddof1"
+     ]
+    },
+    {
+     "method": "SHAP",
+     "L": 100,
+     "reported": "20 ± 42",
+     "k_of_10": 2,
+     "sd_ddof1": 42.16,
+     "sd_ddof0": 40.0,
+     "se_ddof1": 13.33,
+     "se_ddof0": 12.65,
+     "matches": [
+      "sd_ddof1"
+     ]
+    },
+    {
+     "method": "LIME",
+     "L": 100,
+     "reported": "10 ± 32",
+     "k_of_10": 1,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "sd_ddof1"
+     ]
+    },
+    {
+     "method": "LIME",
+     "L": 500,
+     "reported": "90 ± 32",
+     "k_of_10": 9,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "sd_ddof1"
+     ]
+    },
+    {
+     "method": "LIME",
+     "L": 1000,
+     "reported": "70 ± 48",
+     "k_of_10": 7,
+     "sd_ddof1": 48.3,
+     "sd_ddof0": 45.83,
+     "se_ddof1": 15.28,
+     "se_ddof0": 14.49,
+     "matches": [
+      "sd_ddof1"
+     ]
+    }
+   ]
+  },
+  "table2": {
+   "cells_with_nonzero_pm": 10,
+   "matches_per_convention": {
+    "sd_ddof1": 0,
+    "sd_ddof0": 0,
+    "se_ddof1": 3,
+    "se_ddof0": 10
+   },
+   "rows": [
+    {
+     "method": "A:LIME",
+     "L": 100,
+     "reported": "10 ± 9",
+     "k_of_10": 1,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:FLAT",
+     "L": 300,
+     "reported": "90 ± 9",
+     "k_of_10": 9,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:FLAT",
+     "L": 500,
+     "reported": "40 ± 15",
+     "k_of_10": 4,
+     "sd_ddof1": 51.64,
+     "sd_ddof0": 48.99,
+     "se_ddof1": 16.33,
+     "se_ddof0": 15.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:FLAT",
+     "L": 1000,
+     "reported": "20 ± 13",
+     "k_of_10": 2,
+     "sd_ddof1": 42.16,
+     "sd_ddof0": 40.0,
+     "se_ddof1": 13.33,
+     "se_ddof0": 12.65,
+     "matches": [
+      "se_ddof1",
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:SHAP",
+     "L": 300,
+     "reported": "50 ± 16",
+     "k_of_10": 5,
+     "sd_ddof1": 52.7,
+     "sd_ddof0": 50.0,
+     "se_ddof1": 16.67,
+     "se_ddof0": 15.81,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:SHAP",
+     "L": 500,
+     "reported": "20 ± 13",
+     "k_of_10": 2,
+     "sd_ddof1": 42.16,
+     "sd_ddof0": 40.0,
+     "se_ddof1": 13.33,
+     "se_ddof0": 12.65,
+     "matches": [
+      "se_ddof1",
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:SHAP",
+     "L": 1000,
+     "reported": "20 ± 13",
+     "k_of_10": 2,
+     "sd_ddof1": 42.16,
+     "sd_ddof0": 40.0,
+     "se_ddof1": 13.33,
+     "se_ddof0": 12.65,
+     "matches": [
+      "se_ddof1",
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:LIME",
+     "L": 100,
+     "reported": "30 ± 14",
+     "k_of_10": 3,
+     "sd_ddof1": 48.3,
+     "sd_ddof0": 45.83,
+     "se_ddof1": 15.28,
+     "se_ddof0": 14.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:LIME",
+     "L": 300,
+     "reported": "10 ± 9",
+     "k_of_10": 1,
+     "sd_ddof1": 31.62,
+     "sd_ddof0": 30.0,
+     "se_ddof1": 10.0,
+     "se_ddof0": 9.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    },
+    {
+     "method": "B:LIME",
+     "L": 500,
+     "reported": "30 ± 14",
+     "k_of_10": 3,
+     "sd_ddof1": 48.3,
+     "sd_ddof0": 45.83,
+     "se_ddof1": 15.28,
+     "se_ddof0": 14.49,
+     "matches": [
+      "se_ddof0"
+     ]
+    }
+   ]
+  },
+  "loc": {
+   "table1_caption": 412,
+   "table2_caption": 462
+  }
+ },
+ "V2_rollout_cells": {
+  "rows": [
+   {
+    "table": "table1",
+    "method": "FLAT",
+    "L": 100,
+    "reported": "750 ± 264",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 1,
+     "sd_ddof0": 0,
+     "se_ddof1": 0,
+     "se_ddof0": 0
+    },
+    "example": {
+     "sd_ddof1": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ]
+    }
+   },
+   {
+    "table": "table1",
+    "method": "FLAT",
+    "L": 300,
+    "reported": "4200 ± 1687",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 1,
+     "sd_ddof0": 0,
+     "se_ddof1": 0,
+     "se_ddof0": 0
+    },
+    "example": {
+     "sd_ddof1": [
+      1000,
+      1000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table1",
+    "method": "LIME",
+    "L": 300,
+    "reported": "120 ± 42",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 1,
+     "sd_ddof0": 0,
+     "se_ddof1": 0,
+     "se_ddof0": 0
+    },
+    "example": {
+     "sd_ddof1": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      200,
+      200
+     ]
+    }
+   },
+   {
+    "table": "table1",
+    "method": "LIME",
+    "L": 500,
+    "reported": "1089 ± 1600",
+    "n_seeds": 9,
+    "n_multisets": {
+     "sd_ddof1": 1,
+     "sd_ddof0": 0,
+     "se_ddof1": 0,
+     "se_ddof0": 0
+    },
+    "example": {
+     "sd_ddof1": [
+      100,
+      100,
+      200,
+      200,
+      200,
+      1000,
+      1000,
+      2000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table1",
+    "method": "LIME",
+    "L": 1000,
+    "reported": "1214 ± 1792",
+    "n_seeds": 7,
+    "n_multisets": {
+     "sd_ddof1": 1,
+     "sd_ddof0": 0,
+     "se_ddof1": 0,
+     "se_ddof0": 0
+    },
+    "example": {
+     "sd_ddof1": [
+      100,
+      200,
+      200,
+      500,
+      500,
+      2000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "A:FLAT",
+    "L": 100,
+    "reported": "620 ± 114",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      100,
+      500,
+      500,
+      500,
+      500,
+      1000,
+      1000,
+      1000,
+      1000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "A:FLAT",
+    "L": 300,
+    "reported": "3800 ± 611",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      1000,
+      1000,
+      1000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "A:SHAP",
+    "L": 100,
+    "reported": "800 ± 82",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      500,
+      500,
+      500,
+      500,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "A:SHAP",
+    "L": 300,
+    "reported": "3950 ± 550",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      500,
+      2000,
+      2000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:FLAT",
+    "L": 100,
+    "reported": "810 ± 165",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      500,
+      500,
+      500,
+      500,
+      1000,
+      1000,
+      1000,
+      1000,
+      2000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:FLAT",
+    "L": 300,
+    "reported": "1711 ± 653",
+    "n_seeds": 9,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      100,
+      200,
+      1000,
+      1000,
+      1000,
+      2000,
+      5000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:FLAT",
+    "L": 500,
+    "reported": "3125 ± 1125",
+    "n_seeds": 4,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      500,
+      2000,
+      5000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:SHAP",
+    "L": 100,
+    "reported": "1080 ± 271",
+    "n_seeds": 10,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      100,
+      100,
+      500,
+      1000,
+      1000,
+      2000,
+      2000,
+      2000,
+      2000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:SHAP",
+    "L": 300,
+    "reported": "1620 ± 863",
+    "n_seeds": 5,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      1000,
+      1000,
+      1000,
+      5000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:LIME",
+    "L": 100,
+    "reported": "467 ± 267",
+    "n_seeds": 3,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      200,
+      200,
+      1000
+     ]
+    }
+   },
+   {
+    "table": "table2",
+    "method": "B:LIME",
+    "L": 500,
+    "reported": "367 ± 133",
+    "n_seeds": 3,
+    "n_multisets": {
+     "sd_ddof1": 0,
+     "sd_ddof0": 0,
+     "se_ddof1": 1,
+     "se_ddof0": 0
+    },
+    "example": {
+     "se_ddof1": [
+      100,
+      500,
+      500
+     ]
+    }
+   }
+  ],
+  "cells_consistent_per_convention": {
+   "table1": {
+    "sd_ddof1": 5,
+    "sd_ddof0": 0,
+    "se_ddof1": 0,
+    "se_ddof0": 0,
+    "cells": 5
+   },
+   "table2": {
+    "sd_ddof1": 0,
+    "sd_ddof0": 0,
+    "se_ddof1": 11,
+    "se_ddof0": 0,
+    "cells": 11
+   }
+  },
+  "B_N1000_flat_two_seeds": {
+   "values": [
+    500,
+    5000
+   ],
+   "mean": 2750.0,
+   "sd_ddof1": 3182.0,
+   "sd_ddof0": 2250.0,
+   "se_ddof1": 2250.0,
+   "se_ddof0": 1591.0,
+   "text_claim": "±2250-rollout standard error",
+   "loc": 1192
+  },
+  "grid_note": "표 1·2의 평탄·SHAP·LIME 예산 격자 {100, 200, 500, 1000, 2000, 5000} (부록 B)"
+ },
+ "V3_ratios": {
+  "pong_ratios": {
+   "FLAT/REC L=100": 26.79,
+   "FLAT/REC L=300": 123.53,
+   "LIME/REC L=300": 3.53,
+   "LIME/REC L=500": 8.25,
+   "LIME/REC L=1000": 8.2
+  },
+  "pong_text": {
+   "flat": "> 25× more at L ∈ {100, 300}",
+   "lime": "4–8× more where it succeeds",
+   "loc": 437
+  },
+  "coinrun_ratios": {
+   "A FLAT 100": 22.14,
+   "A FLAT 300": 111.76,
+   "A SHAP 100": 28.57,
+   "A SHAP 300": 116.18,
+   "B FLAT 100": 20.25,
+   "B FLAT 300": 28.52,
+   "B FLAT 500": 11.32,
+   "B SHAP 100": 27.0,
+   "B SHAP 300": 27.0
+  },
+  "coinrun_range": [
+   11.32,
+   116.18
+  ],
+  "coinrun_text": {
+   "claim": "need 20–100× more rollouts when they recover at all",
+   "loc": 457
+  },
+  "B_N1000_flat_mean_over_recursive": 36.18,
+  "B_N1000_text": {
+   "claim": "with a 50× larger price tag",
+   "loc": null
+  },
+  "coinrun_N100_text": {
+   "claim": "> 20× recursive's deterministic cost of 28/40",
+   "values": [
+    22.14,
+    20.25
+   ],
+   "loc": 1169
+  }
+ },
+ "V4_recursive_counts": {
+  "assumption": "T = L (Pong L = 3000은 T = 1858), B = 2, M = 100, 비영 시점이 든 블록만 남고 모든 라운드가 정확 열거",
+  "schemes": "array_split: 앞쪽 블록이 1 큼(numpy), floor_linspace: 경계 floor(jT/N) (B = 2에서 마지막 라운드 전까지 포개짐)",
+  "array_split": {
+   "pong_L100": {
+    "positions": [
+     48
+    ],
+    "count": 34,
+    "reported": 28,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     2,
+     3,
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   "pong_L500": {
+    "positions": [
+     140,
+     463
+    ],
+    "count": 244,
+    "reported": 132,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     4,
+     6,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4
+    ]
+   },
+   "pong_L1000": {
+    "positions": [
+     219,
+     661
+    ],
+    "count": 228,
+    "reported": 148,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     4,
+     4,
+     6,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "pong_L3000": {
+    "positions": [
+     536,
+     1311
+    ],
+    "count": 228,
+    "reported": 156,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     4,
+     5,
+     4,
+     4,
+     4,
+     6,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "coinA_N100": {
+    "positions": [
+     37
+    ],
+    "count": 34,
+    "reported": 28,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     2,
+     3,
+     3,
+     2,
+     2,
+     1
+    ]
+   },
+   "coinA_N300": {
+    "positions": [
+     37
+    ],
+    "count": 38,
+    "reported": 34,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     2,
+     2,
+     1,
+     2
+    ]
+   },
+   "coinA_N500": {
+    "positions": [
+     37,
+     364
+    ],
+    "count": 164,
+    "reported": 132,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     4,
+     5,
+     4,
+     5,
+     5,
+     4,
+     3,
+     3
+    ]
+   },
+   "coinA_N1000": {
+    "positions": [
+     37,
+     364
+    ],
+    "count": 184,
+    "reported": 136,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     2,
+     4,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "pong_L3000_T_variants": {
+    "1857": 236,
+    "1858": 228,
+    "1859": 204,
+    "3000": 252
+   },
+   "pong_L300_single_step_positions_giving_34": 12,
+   "pong_L300_count_values": [
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+   ]
+  },
+  "array_split_matches": 0,
+  "floor_linspace": {
+   "pong_L100": {
+    "positions": [
+     48
+    ],
+    "count": 28,
+    "reported": 28,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "pong_L500": {
+    "positions": [
+     140,
+     463
+    ],
+    "count": 132,
+    "reported": 132,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "pong_L1000": {
+    "positions": [
+     219,
+     661
+    ],
+    "count": 148,
+    "reported": 148,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "pong_L3000": {
+    "positions": [
+     536,
+     1311
+    ],
+    "count": 164,
+    "reported": 156,
+    "match": false,
+    "per_round_blocks": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "coinA_N100": {
+    "positions": [
+     37
+    ],
+    "count": 28,
+    "reported": 28,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "coinA_N300": {
+    "positions": [
+     37
+    ],
+    "count": 34,
+    "reported": 34,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ]
+   },
+   "coinA_N500": {
+    "positions": [
+     37,
+     364
+    ],
+    "count": 132,
+    "reported": 132,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "coinA_N1000": {
+    "positions": [
+     37,
+     364
+    ],
+    "count": 136,
+    "reported": 136,
+    "match": true,
+    "per_round_blocks": [
+     2,
+     2,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   "pong_L3000_T_variants": {
+    "1857": 156,
+    "1858": 164,
+    "1859": 164,
+    "3000": 156
+   },
+   "pong_L300_single_step_positions_giving_34": 212,
+   "pong_L300_count_values": [
+    34,
+    36
+   ]
+  },
+  "floor_linspace_matches": 7,
+  "coinB_feasibility_fraction_of_random_sets": {
+   "N=100 (reported 40)": {
+    "K=1": 0.0,
+    "K=2": 0.02875,
+    "K=3": 0.00425,
+    "K=4": 0.00025
+   },
+   "N=300 (reported 60)": {
+    "K=1": 0.0,
+    "K=2": 0.05375,
+    "K=3": 0.01175,
+    "K=4": 0.003
+   },
+   "N=500 (reported 276)": {
+    "K=1": 0.0,
+    "K=2": 0.0,
+    "K=3": 0.00725,
+    "K=4": 0.0055
+   },
+   "N=1000 (reported 76)": {
+    "K=1": 0.0,
+    "K=2": 0.0945,
+    "K=3": 0.01625,
+    "K=4": 0.0025
+   }
+  },
+  "coinB_seed": 0,
+  "loc": {
+   "pong_counts": 422,
+   "pong_pos_L100": 919,
+   "coin_pos": 1157
+  }
+ },
+ "V5_minigrid": {
+  "distribution_300_random_sets_seed1": {
+   "T=102,K=1": {
+    "min": 26,
+    "median": 28.0,
+    "max": 28
+   },
+   "T=102,K=2": {
+    "min": 28,
+    "median": 88.0,
+    "max": 100
+   },
+   "T=102,K=5": {
+    "min": 236,
+    "median": 2644.0,
+    "max": 4372
+   },
+   "T=10002,K=1": {
+    "min": 54,
+    "median": 54.0,
+    "max": 56
+   },
+   "T=10002,K=2": {
+    "min": 128,
+    "median": 200.0,
+    "max": 212
+   },
+   "T=10002,K=5": {
+    "min": 2772,
+    "median": 9468.0,
+    "max": 11028
+   },
+   "T=1000002,K=1": {
+    "min": 78,
+    "median": 80.0,
+    "max": 80
+   },
+   "T=1000002,K=2": {
+    "min": 204,
+    "median": 300.0,
+    "max": 308
+   },
+   "T=1000002,K=5": {
+    "min": 8484,
+    "median": 16404.0,
+    "max": 17684
+   }
+  },
+  "reported": {
+   "L=100,K=5": 3860,
+   "L=1e4,K=5": 8148,
+   "max_any": 16916,
+   "min_any": 28
+  },
+  "eps_condition_eq12": {
+   "n=100": {
+    "eps_used": 0.001,
+    "upper_bound_(delta)B/T": 0.00196078431372549,
+    "satisfied": true
+   },
+   "n=500": {
+    "eps_used": 1e-05,
+    "upper_bound_(delta)B/T": 0.00039840637450199205,
+    "satisfied": true
+   },
+   "n=10000": {
+    "eps_used": 1e-05,
+    "upper_bound_(delta)B/T": 1.9996000799840032e-05,
+    "satisfied": true
+   },
+   "n=1000000": {
+    "eps_used": 1e-08,
+    "upper_bound_(delta)B/T": 1.9999960000080002e-07,
+    "satisfied": true
+   }
+  },
+  "ratio_16916_over_3860": 4.38,
+  "assumptions": "T = n + 2, 벌점 시점 균등 무작위, 가산 보상 게임이라 벌점 시점만 비영, 모든 라운드 정확 열거, floor_linspace 분할",
+  "loc": {
+   "3860": 1211,
+   "16916": 988,
+   "eps": 987
+  }
+ },
+ "V6_cost_formula": {
+  "rows": [
+   {
+    "case": "pong L=100",
+    "T": 100,
+    "nonnull_K": 1,
+    "rounds": 7,
+    "reported": 28,
+    "2^K*R": 14,
+    "2^(2K)*R": 28
+   },
+   {
+    "case": "pong L=500",
+    "T": 500,
+    "nonnull_K": 2,
+    "rounds": 9,
+    "reported": 132,
+    "2^K*R": 36,
+    "2^(2K)*R": 144
+   },
+   {
+    "case": "pong L=1000",
+    "T": 1000,
+    "nonnull_K": 2,
+    "rounds": 10,
+    "reported": 148,
+    "2^K*R": 40,
+    "2^(2K)*R": 160
+   },
+   {
+    "case": "pong L=3000",
+    "T": 1858,
+    "nonnull_K": 2,
+    "rounds": 11,
+    "reported": 156,
+    "2^K*R": 44,
+    "2^(2K)*R": 176
+   },
+   {
+    "case": "coinA N=1000",
+    "T": 1000,
+    "nonnull_K": 2,
+    "rounds": 10,
+    "reported": 136,
+    "2^K*R": 40,
+    "2^(2K)*R": 160
+   }
+  ],
+  "per_round_upper_2^(BK)_B2": {
+   "1": 4,
+   "2": 16,
+   "3": 64,
+   "4": 256,
+   "5": 1024,
+   "6": 4096,
+   "7": 16384,
+   "8": 65536
+  },
+  "smallest_K_where_round_exceeds_M": {
+   "100": 4,
+   "1500": 6,
+   "5000": 7,
+   "10000": 7,
+   "70000": 9
+  },
+  "text": {
+   "remark_E8": "O(2^K · log_B T)",
+   "loc_E8": 1891,
+   "sec32": "effective number of players n is bounded by the split size B times the number of active blocks",
+   "loc_sec32": 325
+  }
+ },
+ "V7_table5": {
+  "pong_direction": {
+   "n": 14,
+   "mean": 2.714,
+   "sd_ddof1": 1.729,
+   "sd_ddof0": 1.666,
+   "top1": 3,
+   "sparse_lt10": 14
+  },
+  "pong_magnitude": {
+   "n": 14,
+   "mean": 5.357,
+   "sd_ddof1": 4.717,
+   "sd_ddof0": 4.545,
+   "top1": 2,
+   "sparse_lt10": 12
+  },
+  "reported": {
+   "pong_direction": "2.7 ± 1.7, sparse 14, top-1 3",
+   "pong_magnitude": "5.4 ± 4.7, sparse 12, top-1 2",
+   "cube_magnitude": "5.2 ± 2.0, sparse 18, top-1 2; 18개는 3.3 ± 1.0"
+  },
+  "cube_magnitude_18_sparse": {
+   "n": 18,
+   "mean": 3.333,
+   "sd_ddof1": 1.029,
+   "sd_ddof0": 1.0,
+   "top1": 2,
+   "sparse_lt10": 18
+  },
+  "cube_magnitude_other27_mean_implied": 6.444,
+  "sign_tests": {
+   "pong_dir_vs_frame (9,3)": {
+    "p_two_sided": 0.14599609375,
+    "reported": 0.15
+   },
+   "pong_dir_vs_latent (12,1)": {
+    "p_two_sided": 0.00341796875,
+    "reported": 0.003
+   },
+   "pong_mag_vs_frame (8,4)": {
+    "p_two_sided": 0.3876953125,
+    "reported": null
+   },
+   "pong_mag_vs_latent (11,2)": {
+    "p_two_sided": 0.0224609375,
+    "reported": null
+   },
+   "cube_mag_vs_latent (24,12)": {
+    "p_two_sided": 0.06524533522315325,
+    "reported": 0.065
+   },
+   "cube_dir_vs_latent (16,25)": {
+    "p_two_sided": 0.21102359760880063,
+    "reported": null
+   },
+   "pong_dir_vs_mag (8,1)": {
+    "p_two_sided": 0.0390625,
+    "reported": null
+   },
+   "cube_dir_vs_mag (2,23)": {
+    "p_two_sided": 1.9431114196777344e-05,
+    "reported": null
+   }
+  },
+  "holm_family_of_4_reported_comparisons": {
+   "pong_dir_vs_frame (9,3)": 0.292,
+   "pong_dir_vs_latent (12,1)": 0.0137,
+   "cube_mag_vs_latent (24,12)": 0.1957,
+   "cube_dir_vs_latent (16,25)": 0.292
+  },
+  "table3_note": "표 3의 RECURSIVE-ϕ 행은 Pong에서 방향 순위(2.7), Cube에서 크기 순위(5.2)를 씀 (표 5)",
+  "loc": {
+   "table3": 558,
+   "lists": 1263,
+   "sign": 1273
+  }
+ },
+ "V8_table4": {
+  "slope_points_per_1000": 12.34,
+  "intercept": -0.599,
+  "r": 0.99978,
+  "text": "about 12 points per 1000 steps",
+  "loc": 1233,
+  "gap100_integer_feasible_sets_(16_over,32_zero)": [
+   {
+    "ones": 1,
+    "twos": 15,
+    "threes": 0,
+    "fours": 0,
+    "mean": 0.646,
+    "sd": 0.934
+   },
+   {
+    "ones": 2,
+    "twos": 14,
+    "threes": 0,
+    "fours": 0,
+    "mean": 0.625,
+    "sd": 0.914
+   },
+   {
+    "ones": 3,
+    "twos": 12,
+    "threes": 1,
+    "fours": 0,
+    "mean": 0.625,
+    "sd": 0.937
+   },
+   {
+    "ones": 3,
+    "twos": 13,
+    "threes": 0,
+    "fours": 0,
+    "mean": 0.604,
+    "sd": 0.893
+   },
+   {
+    "ones": 4,
+    "twos": 11,
+    "threes": 1,
+    "fours": 0,
+    "mean": 0.604,
+    "sd": 0.917
+   },
+   {
+    "ones": 4,
+    "twos": 12,
+    "threes": 0,
+    "fours": 0,
+    "mean": 0.583,
+    "sd": 0.871
+   }
+  ],
+  "n_feasible": 17,
+  "assumption": "100걸음 gap은 정수 점수, 과대 예측 16시드(1–4점), 나머지 32시드 0, ±는 표본표준편차"
+ },
+ "V9_cases": {
+  "cube_rounds": {
+   "coalitions": [
+    4,
+    16,
+    256,
+    1024
+   ],
+   "sum": 1300,
+   "table6": 1300,
+   "players10_rounds": 4,
+   "blocks_per_round": [
+    2,
+    4,
+    8,
+    10
+   ]
+  },
+  "driving": {
+   "2^9": 512,
+   "table6": 512
+  },
+  "cube_gap": {
+   "real": 424,
+   "imagined": 42,
+   "gap": 382,
+   "total_attribution_text": -382,
+   "top3": [
+    -265,
+    -89,
+    -58
+   ],
+   "top3_sum": -412,
+   "rest_sum": 30
+  },
+  "cube_repairs": {
+   "inject_35_closes_%": 98.4,
+   "inject_first_block_closes_%": 65.7,
+   "within_10%_rule": "|Ŷ − Y| ≤ 0.1 × 382 = 38.2 → 418은 수리, 293은 아님"
+  },
+  "cube_step_labels": {
+   "budget_steps": 50,
+   "block_size": 5,
+   "block_starts": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45
+   ],
+   "C6_mentions": [
+    181,
+    13
+   ],
+   "loc": 1570
+  },
+  "cube_sign_convention": {
+   "C5": "goal cost 424, 42 (양수)",
+   "C6": "−424, −42, 임계 −331",
+   "loc_C6": 1566,
+   "first_block_C5": 293,
+   "first_block_C6": -292
+  },
+  "example1_rounds": 11,
+  "trace_distance": 64,
+  "loc": {
+   "cube_rounds": 1298,
+   "fig7": 546
+  }
+ },
+ "V10_fig1_vs_fig9e": {
+  "fig1_return_gap": 6,
+  "fig9e_gap": 3,
+  "fig9e_P": 20,
+  "text_blackouts_in_1860_rollout": 15,
+  "hypergeom_mean_below_1858": 12.39,
+  "P(X=15)": 0.0936,
+  "P(X>=15)": 0.1647,
+  "assumption": "|P| = 20 지점이 {0, …, 2999}에서 비복원으로 고르게 뽑히고, 1858 뒤 지점은 실현되지 않음",
+  "loc": {
+   "fig1": 61,
+   "fig9e": 1368,
+   "15blackouts": 945
+  }
+ },
+ "V11_kernel_algo4": {
+  "T": 6,
+  "seed": 2,
+  "max_abs_diff_kernel_vs_permutation": 1.6930901125533637e-15,
+  "efficiency_sum_phi": -0.17874637079406785,
+  "f_full": -0.17874637079406783,
+  "algo4_as_written_vs_exact_max_abs_diff": 0.6140144827114283,
+  "algo4_as_written_sum": 3.469446951953614e-18,
+  "loc": {
+   "eq1": 140,
+   "algo4_line14": 1967
+  }
+ },
+ "V12_D2_counterexample": {
+  "game": "f(∅)=0, f({1})=1, f({2})=2, f({1,2})=1 (f = Y − Y^z, 전이 갭 f(X) = 1)",
+  "phi": [
+   0.0,
+   1.0
+  ],
+  "marginals_step1": [
+   1.0,
+   -1.0
+  ],
+  "K_delta_sparse": "K = 1, δ = 1: |ϕ2| = 1 ≥ δ, ϕ1 = 0 → 정의 E.3 만족",
+  "sign_consistency": "원인 시점 하나라 E.5 만족",
+  "D2_violated": true,
+  "story": "1번 시점만 세계 모델로 바꾸면 1점 회복, 2번만 바꾸면 2점 회복, 둘 다 바꾸면 1점 회복 (1번 수정이 궤적을 바꿔 2번의 수정 효과를 없앰)",
+  "loc": {
+   "D2_proof": 1717
+  }
+ }
+}
