@@ -1,0 +1,1731 @@
+{
+ "source": "arXiv:2605.17077v1 paper.txt",
+ "assumptions": {
+  "robocasa_n_per_task": 100,
+  "molmospaces_n_per_bench": 180,
+  "table8_n": [
+   340,
+   1700
+  ],
+  "composite_n": 360
+ },
+ "V1_table2_averages": {
+  "VLA": {
+   "Baseline": {
+    "robocasa_mean17": 0.4429,
+    "robocasa_reported": 0.44,
+    "robocasa_diff_pp": 0.29,
+    "molmo_mean4": 0.445,
+    "molmo_reported": 0.44,
+    "molmo_diff_pp": 0.5
+   },
+   "Physical Motion": {
+    "robocasa_mean17": 0.4635,
+    "robocasa_reported": 0.46,
+    "robocasa_diff_pp": 0.35,
+    "molmo_mean4": 0.4625,
+    "molmo_reported": 0.46,
+    "molmo_diff_pp": 0.25
+   },
+   "Scene Composition": {
+    "robocasa_mean17": 0.4412,
+    "robocasa_reported": 0.44,
+    "robocasa_diff_pp": 0.12,
+    "molmo_mean4": 0.4675,
+    "molmo_reported": 0.47,
+    "molmo_diff_pp": -0.25
+   },
+   "Arm Pose": {
+    "robocasa_mean17": 0.3753,
+    "robocasa_reported": 0.38,
+    "robocasa_diff_pp": -0.47,
+    "molmo_mean4": 0.4425,
+    "molmo_reported": 0.44,
+    "molmo_diff_pp": 0.25
+   },
+   "Reasoning": {
+    "robocasa_mean17": 0.3688,
+    "robocasa_reported": 0.37,
+    "robocasa_diff_pp": -0.12,
+    "molmo_mean4": 0.4775,
+    "molmo_reported": 0.48,
+    "molmo_diff_pp": -0.25
+   },
+   "w/ instructor": {
+    "robocasa_mean17": 0.4941,
+    "robocasa_reported": 0.49,
+    "robocasa_diff_pp": 0.41,
+    "molmo_mean4": 0.4875,
+    "molmo_reported": 0.49,
+    "molmo_diff_pp": -0.25
+   },
+   "oracle": {
+    "robocasa_mean17": 0.5188,
+    "robocasa_reported": 0.52,
+    "robocasa_diff_pp": -0.12,
+    "molmo_mean4": 0.51,
+    "molmo_reported": 0.51,
+    "molmo_diff_pp": 0.0
+   }
+  },
+  "WAM": {
+   "Baseline": {
+    "robocasa_mean17": 0.1782,
+    "robocasa_reported": 0.18,
+    "robocasa_diff_pp": -0.18,
+    "molmo_mean4": 0.1625,
+    "molmo_reported": 0.16,
+    "molmo_diff_pp": 0.25
+   },
+   "Physical Motion": {
+    "robocasa_mean17": 0.1847,
+    "robocasa_reported": 0.18,
+    "robocasa_diff_pp": 0.47,
+    "molmo_mean4": 0.1825,
+    "molmo_reported": 0.18,
+    "molmo_diff_pp": 0.25
+   },
+   "Scene Composition": {
+    "robocasa_mean17": 0.1771,
+    "robocasa_reported": 0.18,
+    "robocasa_diff_pp": -0.29,
+    "molmo_mean4": 0.18,
+    "molmo_reported": 0.18,
+    "molmo_diff_pp": 0.0
+   },
+   "Arm Pose": {
+    "robocasa_mean17": 0.1494,
+    "robocasa_reported": 0.15,
+    "robocasa_diff_pp": -0.06,
+    "molmo_mean4": 0.1575,
+    "molmo_reported": 0.16,
+    "molmo_diff_pp": -0.25
+   },
+   "Reasoning": {
+    "robocasa_mean17": 0.1471,
+    "robocasa_reported": 0.15,
+    "robocasa_diff_pp": -0.29,
+    "molmo_mean4": 0.1775,
+    "molmo_reported": 0.18,
+    "molmo_diff_pp": -0.25
+   },
+   "w/ instructor": {
+    "robocasa_mean17": 0.1912,
+    "robocasa_reported": 0.19,
+    "robocasa_diff_pp": 0.12,
+    "molmo_mean4": 0.1975,
+    "molmo_reported": 0.2,
+    "molmo_diff_pp": -0.25
+   },
+   "oracle": {
+    "robocasa_mean17": 0.2035,
+    "robocasa_reported": 0.2,
+    "robocasa_diff_pp": 0.35,
+    "molmo_mean4": 0.1925,
+    "molmo_reported": 0.19,
+    "molmo_diff_pp": 0.25
+   }
+  }
+ },
+ "V2_table7_to_table2": {
+  "VLA": {
+   "Baseline": {
+    "derived_pick_pnp_nextto_color": [
+     0.475,
+     0.635,
+     0.25,
+     0.41
+    ],
+    "table2": [
+     0.48,
+     0.64,
+     0.25,
+     0.41
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.143,
+    "t7_pnp_avg_check_stdhard": -0.005,
+    "t7_nextto_avg_check": 0.0
+   },
+   "Physical Motion": {
+    "derived_pick_pnp_nextto_color": [
+     0.59,
+     0.6,
+     0.2,
+     0.46
+    ],
+    "table2": [
+     0.59,
+     0.6,
+     0.2,
+     0.46
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": 0.003,
+    "t7_pnp_avg_check_3way": -0.14,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "Scene Composition": {
+    "derived_pick_pnp_nextto_color": [
+     0.61,
+     0.6,
+     0.26,
+     0.4
+    ],
+    "table2": [
+     0.61,
+     0.6,
+     0.26,
+     0.4
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": 0.003,
+    "t7_pnp_avg_check_3way": -0.12,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "Arm Pose": {
+    "derived_pick_pnp_nextto_color": [
+     0.535,
+     0.6,
+     0.18,
+     0.45
+    ],
+    "table2": [
+     0.54,
+     0.6,
+     0.18,
+     0.45
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.113,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "Reasoning": {
+    "derived_pick_pnp_nextto_color": [
+     0.585,
+     0.595,
+     0.33,
+     0.39
+    ],
+    "table2": [
+     0.59,
+     0.6,
+     0.33,
+     0.39
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.123,
+    "t7_pnp_avg_check_stdhard": -0.005,
+    "t7_nextto_avg_check": -0.005
+   },
+   "w/ instructor": {
+    "derived_pick_pnp_nextto_color": [
+     0.6,
+     0.6,
+     0.27,
+     0.48
+    ],
+    "table2": [
+     0.6,
+     0.6,
+     0.27,
+     0.48
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": 0.003,
+    "t7_pnp_avg_check_3way": -0.11,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": 0.0
+   },
+   "oracle": {
+    "derived_pick_pnp_nextto_color": [
+     0.625,
+     0.635,
+     0.33,
+     0.48
+    ],
+    "table2": [
+     0.61,
+     0.64,
+     0.33,
+     0.46
+    ],
+    "max_abs_diff": 0.02,
+    "t7_pick_avg_check": 0.0,
+    "t7_pnp_avg_check_3way": -0.127,
+    "t7_pnp_avg_check_stdhard": -0.005,
+    "t7_nextto_avg_check": 0.0
+   }
+  },
+  "WAM": {
+   "Baseline": {
+    "derived_pick_pnp_nextto_color": [
+     0.255,
+     0.19,
+     0.06,
+     0.14
+    ],
+    "table2": [
+     0.26,
+     0.19,
+     0.06,
+     0.14
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": 0.0,
+    "t7_pnp_avg_check_3way": -0.057,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": 0.0
+   },
+   "Physical Motion": {
+    "derived_pick_pnp_nextto_color": [
+     0.295,
+     0.21,
+     0.07,
+     0.15
+    ],
+    "table2": [
+     0.3,
+     0.21,
+     0.07,
+     0.15
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": 0.003,
+    "t7_pnp_avg_check_3way": -0.05,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": 0.0
+   },
+   "Scene Composition": {
+    "derived_pick_pnp_nextto_color": [
+     0.295,
+     0.195,
+     0.09,
+     0.13
+    ],
+    "table2": [
+     0.3,
+     0.2,
+     0.09,
+     0.13
+    ],
+    "max_abs_diff": 0.005,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.043,
+    "t7_pnp_avg_check_stdhard": -0.005,
+    "t7_nextto_avg_check": -0.005
+   },
+   "Arm Pose": {
+    "derived_pick_pnp_nextto_color": [
+     0.25,
+     0.17,
+     0.06,
+     0.15
+    ],
+    "table2": [
+     0.25,
+     0.17,
+     0.06,
+     0.15
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.027,
+    "t7_pnp_avg_check_stdhard": -0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "Reasoning": {
+    "derived_pick_pnp_nextto_color": [
+     0.28,
+     0.19,
+     0.11,
+     0.13
+    ],
+    "table2": [
+     0.28,
+     0.19,
+     0.11,
+     0.13
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.037,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "w/ instructor": {
+    "derived_pick_pnp_nextto_color": [
+     0.31,
+     0.23,
+     0.09,
+     0.16
+    ],
+    "table2": [
+     0.31,
+     0.23,
+     0.09,
+     0.16
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": -0.003,
+    "t7_pnp_avg_check_3way": -0.043,
+    "t7_pnp_avg_check_stdhard": -0.0,
+    "t7_nextto_avg_check": -0.005
+   },
+   "oracle": {
+    "derived_pick_pnp_nextto_color": [
+     0.3,
+     0.21,
+     0.11,
+     0.15
+    ],
+    "table2": [
+     0.3,
+     0.21,
+     0.11,
+     0.15
+    ],
+    "max_abs_diff": 0.0,
+    "t7_pick_avg_check": -0.0,
+    "t7_pnp_avg_check_3way": -0.04,
+    "t7_pnp_avg_check_stdhard": 0.0,
+    "t7_nextto_avg_check": -0.005
+   }
+  }
+ },
+ "V3_oracle_rule": {
+  "table2_VLA": {
+   "n_cols": 21,
+   "match_max_of_5_fixed": 21,
+   "match_max_incl_instructor": 15,
+   "cols_only_incl_instructor": [],
+   "cols_match_neither": [],
+   "cols_instructor_above_oracle": [
+    5,
+    8,
+    9,
+    11,
+    15,
+    21
+   ],
+   "instructor_minus_oracle_pp": {
+    "5": 33.0,
+    "8": 6.0,
+    "9": 1.0,
+    "11": 10.0,
+    "15": 6.0,
+    "21": 2.0
+   },
+   "oracle_robocasa_mean_of_colmax": 0.5188,
+   "oracle_robocasa_reported": 0.52,
+   "instructor_above_oracle_tasks": [
+    "OpenDrawer",
+    "PnPCounterToStove",
+    "PnPDrawerToCounter",
+    "PnPToasterToCounter",
+    "TurnOnMicrowave"
+   ]
+  },
+  "table2_WAM": {
+   "n_cols": 21,
+   "match_max_of_5_fixed": 21,
+   "match_max_incl_instructor": 10,
+   "cols_only_incl_instructor": [],
+   "cols_match_neither": [],
+   "cols_instructor_above_oracle": [
+    4,
+    5,
+    7,
+    9,
+    11,
+    14,
+    15,
+    16,
+    18,
+    19,
+    21
+   ],
+   "instructor_minus_oracle_pp": {
+    "4": 2.0,
+    "5": 7.0,
+    "7": 1.0,
+    "9": 2.0,
+    "11": 1.0,
+    "14": 2.0,
+    "15": 5.0,
+    "16": 2.0,
+    "18": 1.0,
+    "19": 2.0,
+    "21": 1.0
+   },
+   "oracle_robocasa_mean_of_colmax": 0.2035,
+   "oracle_robocasa_reported": 0.2,
+   "instructor_above_oracle_tasks": [
+    "OpenCabinet",
+    "OpenDrawer",
+    "PnPCounterToCabinet",
+    "PnPDrawerToCounter",
+    "PnPToasterToCounter",
+    "TurnOnElectricKettle",
+    "TurnOnMicrowave",
+    "TurnOnSinkFaucet"
+   ]
+  },
+  "table7_VLA": {
+   "n_cols": 9,
+   "match_max_of_5_fixed": 5,
+   "match_max_incl_instructor": 9,
+   "cols_only_incl_instructor": [
+    0,
+    2,
+    6,
+    11
+   ],
+   "cols_match_neither": [],
+   "cols_instructor_above_oracle": [],
+   "instructor_minus_oracle_pp": {}
+  },
+  "table7_WAM": {
+   "n_cols": 9,
+   "match_max_of_5_fixed": 9,
+   "match_max_incl_instructor": 4,
+   "cols_only_incl_instructor": [],
+   "cols_match_neither": [],
+   "cols_instructor_above_oracle": [
+    0,
+    4,
+    5,
+    6,
+    11
+   ],
+   "instructor_minus_oracle_pp": {
+    "0": 4.0,
+    "4": 3.0,
+    "5": 1.0,
+    "6": 1.0,
+    "11": 1.0
+   }
+  }
+ },
+ "V4_text_claims": {
+  "SlideDishwasherRack_base_PM": [
+   0.38,
+   0.75
+  ],
+  "CoffeeSetupMug_base_PM": [
+   0.29,
+   0.6
+  ],
+  "CloseToasterOvenDoor_base_PM": [
+   0.6,
+   0.74
+  ],
+  "molmo_pick_SC_minus_base_pp": 13.0,
+  "molmo_nextto_R_minus_base_pp": 8.0,
+  "robocasa_vla_avgs": {
+   "Baseline": 0.44,
+   "Physical Motion": 0.46,
+   "Scene Composition": 0.44,
+   "Arm Pose": 0.38,
+   "Reasoning": 0.37,
+   "w/ instructor": 0.49,
+   "oracle": 0.52
+  },
+  "molmo_vla_avgs": {
+   "Baseline": 0.44,
+   "Physical Motion": 0.46,
+   "Scene Composition": 0.47,
+   "Arm Pose": 0.44,
+   "Reasoning": 0.48,
+   "w/ instructor": 0.49,
+   "oracle": 0.51
+  },
+  "robocasa_wam_avgs": {
+   "Baseline": 0.18,
+   "Physical Motion": 0.18,
+   "Scene Composition": 0.18,
+   "Arm Pose": 0.15,
+   "Reasoning": 0.15,
+   "w/ instructor": 0.19,
+   "oracle": 0.2
+  },
+  "molmo_wam_avgs": {
+   "Baseline": 0.16,
+   "Physical Motion": 0.18,
+   "Scene Composition": 0.18,
+   "Arm Pose": 0.16,
+   "Reasoning": 0.18,
+   "w/ instructor": 0.2,
+   "oracle": 0.19
+  },
+  "claim_inst_minus_base_robocasa_pp": 5.0,
+  "claim_oracle_minus_inst_robocasa_pp": 3.0,
+  "claim_oracle_minus_inst_molmo_pp": 2.0,
+  "wam_inst_minus_base_robocasa_pp": 1.0
+ },
+ "V5_robocasa_tests": {
+  "VLA": {
+   "Physical Motion": {
+    "k_total": 788,
+    "k_base_total": 753,
+    "pooled_fisher_p": 0.24146380405307627,
+    "wilson_arm": [
+     0.4399,
+     0.4873
+    ],
+    "wilson_base": [
+     0.4195,
+     0.4667
+    ],
+    "cmh_by_task": {
+     "chi2": 1.916,
+     "p": 0.16628461655657303,
+     "sum_diff": 35
+    },
+    "per_task_holm_sig": [
+     "CoffeeSetupMug +",
+     "SlideDishwasherRack +",
+     "TurnOnMicrowave -",
+     "TurnOnSinkFaucet -"
+    ],
+    "n_tasks_up": 10,
+    "n_tasks_down": 7,
+    "sign_test_p": 0.629058837890625
+   },
+   "Scene Composition": {
+    "k_total": 750,
+    "k_base_total": 753,
+    "pooled_fisher_p": 0.9449395149703294,
+    "wilson_arm": [
+     0.4177,
+     0.4649
+    ],
+    "wilson_base": [
+     0.4195,
+     0.4667
+    ],
+    "cmh_by_task": {
+     "chi2": 0.014,
+     "p": 0.9056925916009717,
+     "sum_diff": -3
+    },
+    "per_task_holm_sig": [
+     "SlideDishwasherRack +",
+     "TurnOnSinkFaucet -"
+    ],
+    "n_tasks_up": 8,
+    "n_tasks_down": 8,
+    "sign_test_p": 1.0
+   },
+   "Arm Pose": {
+    "k_total": 638,
+    "k_base_total": 753,
+    "pooled_fisher_p": 6.948256029334359e-05,
+    "wilson_arm": [
+     0.3526,
+     0.3986
+    ],
+    "wilson_base": [
+     0.4195,
+     0.4667
+    ],
+    "cmh_by_task": {
+     "chi2": 21.139,
+     "p": 4.271627668184341e-06,
+     "sum_diff": -115
+    },
+    "per_task_holm_sig": [
+     "PnPToasterToCounter -",
+     "TurnOnElectricKettle -",
+     "TurnOnMicrowave -",
+     "TurnOnSinkFaucet -"
+    ],
+    "n_tasks_up": 6,
+    "n_tasks_down": 9,
+    "sign_test_p": 0.6072387695312499
+   },
+   "Reasoning": {
+    "k_total": 627,
+    "k_base_total": 753,
+    "pooled_fisher_p": 1.2554792922754964e-05,
+    "wilson_arm": [
+     0.3462,
+     0.392
+    ],
+    "wilson_base": [
+     0.4195,
+     0.4667
+    ],
+    "cmh_by_task": {
+     "chi2": 24.588,
+     "p": 7.10031436764817e-07,
+     "sum_diff": -126
+    },
+    "per_task_holm_sig": [
+     "TurnOnElectricKettle -"
+    ],
+    "n_tasks_up": 4,
+    "n_tasks_down": 12,
+    "sign_test_p": 0.076812744140625
+   },
+   "w/ instructor": {
+    "k_total": 840,
+    "k_base_total": 753,
+    "pooled_fisher_p": 0.0031144929868547762,
+    "wilson_arm": [
+     0.4704,
+     0.5179
+    ],
+    "wilson_base": [
+     0.4195,
+     0.4667
+    ],
+    "cmh_by_task": {
+     "chi2": 11.101,
+     "p": 0.0008626876432491904,
+     "sum_diff": 87
+    },
+    "per_task_holm_sig": [
+     "CoffeeSetupMug +",
+     "OpenDrawer +"
+    ],
+    "n_tasks_up": 10,
+    "n_tasks_down": 4,
+    "sign_test_p": 0.1795654296875
+   }
+  },
+  "WAM": {
+   "Physical Motion": {
+    "k_total": 314,
+    "k_base_total": 303,
+    "pooled_fisher_p": 0.6563580530765271,
+    "wilson_arm": [
+     0.167,
+     0.2039
+    ],
+    "wilson_base": [
+     0.1608,
+     0.1971
+    ],
+    "cmh_by_task": {
+     "chi2": 0.255,
+     "p": 0.6136317046556636,
+     "sum_diff": 11
+    },
+    "per_task_holm_sig": [],
+    "n_tasks_up": 8,
+    "n_tasks_down": 9,
+    "sign_test_p": 1.0
+   },
+   "Scene Composition": {
+    "k_total": 301,
+    "k_base_total": 303,
+    "pooled_fisher_p": 0.9642146053367288,
+    "wilson_arm": [
+     0.1596,
+     0.1959
+    ],
+    "wilson_base": [
+     0.1608,
+     0.1971
+    ],
+    "cmh_by_task": {
+     "chi2": 0.009,
+     "p": 0.9262733611243239,
+     "sum_diff": -2
+    },
+    "per_task_holm_sig": [],
+    "n_tasks_up": 6,
+    "n_tasks_down": 7,
+    "sign_test_p": 1.0
+   },
+   "Arm Pose": {
+    "k_total": 254,
+    "k_base_total": 303,
+    "pooled_fisher_p": 0.0260758589152006,
+    "wilson_arm": [
+     0.1333,
+     0.1671
+    ],
+    "wilson_base": [
+     0.1608,
+     0.1971
+    ],
+    "cmh_by_task": {
+     "chi2": 5.482,
+     "p": 0.019216866340920968,
+     "sum_diff": -49
+    },
+    "per_task_holm_sig": [],
+    "n_tasks_up": 5,
+    "n_tasks_down": 12,
+    "sign_test_p": 0.143463134765625
+   },
+   "Reasoning": {
+    "k_total": 250,
+    "k_base_total": 303,
+    "pooled_fisher_p": 0.015616955060401689,
+    "wilson_arm": [
+     0.131,
+     0.1647
+    ],
+    "wilson_base": [
+     0.1608,
+     0.1971
+    ],
+    "cmh_by_task": {
+     "chi2": 6.418,
+     "p": 0.01129675251795741,
+     "sum_diff": -53
+    },
+    "per_task_holm_sig": [],
+    "n_tasks_up": 1,
+    "n_tasks_down": 15,
+    "sign_test_p": 0.000518798828125
+   },
+   "w/ instructor": {
+    "k_total": 325,
+    "k_base_total": 303,
+    "pooled_fisher_p": 0.3533755888741785,
+    "wilson_arm": [
+     0.1732,
+     0.2106
+    ],
+    "wilson_base": [
+     0.1608,
+     0.1971
+    ],
+    "cmh_by_task": {
+     "chi2": 0.992,
+     "p": 0.3191923800614132,
+     "sum_diff": 22
+    },
+    "per_task_holm_sig": [],
+    "n_tasks_up": 10,
+    "n_tasks_down": 5,
+    "sign_test_p": 0.30175781249999994
+   }
+  }
+ },
+ "V6_molmospaces_tests": {
+  "VLA": {
+   "Physical Motion": {
+    "pooled_diff_pp": 2.53,
+    "cmh_by_bench": {
+     "chi2": 2.728,
+     "p": 0.09863189981506931,
+     "sum_diff": 41
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.0248
+   },
+   "Scene Composition": {
+    "pooled_diff_pp": 3.77,
+    "cmh_by_bench": {
+     "chi2": 6.017,
+     "p": 0.01416701396401509,
+     "sum_diff": 61
+    },
+    "holm_sig": [
+     "Pick Std +"
+    ],
+    "min_raw_p": 0.0013
+   },
+   "Arm Pose": {
+    "pooled_diff_pp": 0.8,
+    "cmh_by_bench": {
+     "chi2": 0.278,
+     "p": 0.5979765000014774,
+     "sum_diff": 13
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.096
+   },
+   "Reasoning": {
+    "pooled_diff_pp": 3.77,
+    "cmh_by_bench": {
+     "chi2": 5.968,
+     "p": 0.014564575626296056,
+     "sum_diff": 61
+    },
+    "holm_sig": [
+     "Pick Std +"
+    ],
+    "min_raw_p": 0.0003
+   },
+   "w/ instructor": {
+    "pooled_diff_pp": 5.25,
+    "cmh_by_bench": {
+     "chi2": 11.512,
+     "p": 0.0006913779911433963,
+     "sum_diff": 85
+    },
+    "holm_sig": [
+     "Pick Std +"
+    ],
+    "min_raw_p": 0.0001
+   }
+  },
+  "WAM": {
+   "Physical Motion": {
+    "pooled_diff_pp": 1.91,
+    "cmh_by_bench": {
+     "chi2": 2.611,
+     "p": 0.10615404583763591,
+     "sum_diff": 31
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.1108
+   },
+   "Scene Composition": {
+    "pooled_diff_pp": 1.67,
+    "cmh_by_bench": {
+     "chi2": 1.995,
+     "p": 0.15781200263595263,
+     "sum_diff": 27
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.0269
+   },
+   "Arm Pose": {
+    "pooled_diff_pp": -0.19,
+    "cmh_by_bench": {
+     "chi2": 0.026,
+     "p": 0.872712000452667,
+     "sum_diff": -3
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.0097
+   },
+   "Reasoning": {
+    "pooled_diff_pp": 1.42,
+    "cmh_by_bench": {
+     "chi2": 1.445,
+     "p": 0.22932610009981502,
+     "sum_diff": 23
+    },
+    "holm_sig": [],
+    "min_raw_p": 0.0269
+   },
+   "w/ instructor": {
+    "pooled_diff_pp": 3.4,
+    "cmh_by_bench": {
+     "chi2": 7.953,
+     "p": 0.0048004485335533245,
+     "sum_diff": 55
+    },
+    "holm_sig": [
+     "P+P OOD +"
+    ],
+    "min_raw_p": 0.0033
+   }
+  }
+ },
+ "V7_interaction": {
+  "robocasa_VLA_5rows": {
+   "deviance_additive": 203.31,
+   "df": 64,
+   "p": 2.0583413034170746e-16,
+   "dispersion": 3.177
+  },
+  "robocasa_VLA_4aspects": {
+   "deviance_additive": 125.89,
+   "df": 48,
+   "p": 6.580405305494381e-09,
+   "dispersion": 2.623
+  },
+  "molmo_VLA_5rows": {
+   "deviance_additive": 51.55,
+   "df": 32,
+   "p": 0.01573118346113256,
+   "dispersion": 1.611
+  },
+  "robocasa_VLA_wins_incl_ties": {
+   "Physical Motion": 6,
+   "Arm Pose": 2,
+   "Reasoning": 1,
+   "Scene Composition": 4,
+   "Baseline": 6
+  },
+  "robocasa_VLA_unique_wins": {
+   "Arm Pose": 1,
+   "Physical Motion": 5,
+   "Scene Composition": 4,
+   "Baseline": 6
+  },
+  "robocasa_WAM_5rows": {
+   "deviance_additive": 50.02,
+   "df": 64,
+   "p": 0.8996350624838537,
+   "dispersion": 0.782
+  },
+  "robocasa_WAM_4aspects": {
+   "deviance_additive": 36.35,
+   "df": 48,
+   "p": 0.8911362860067109,
+   "dispersion": 0.757
+  },
+  "molmo_WAM_5rows": {
+   "deviance_additive": 23.03,
+   "df": 32,
+   "p": 0.8774093899313299,
+   "dispersion": 0.72
+  },
+  "robocasa_WAM_wins_incl_ties": {
+   "Baseline": 7,
+   "Arm Pose": 2,
+   "Physical Motion": 6,
+   "Scene Composition": 5,
+   "Reasoning": 1
+  },
+  "robocasa_WAM_unique_wins": {
+   "Baseline": 5,
+   "Arm Pose": 1,
+   "Physical Motion": 4,
+   "Scene Composition": 2,
+   "Reasoning": 1
+  }
+ },
+ "V8_table8_lattice": {
+  "340": {
+   "Baseline": false,
+   "GT physical_motion": false,
+   "GT scene_composition": false,
+   "GT arm_pose": true,
+   "GT reasoning": false,
+   "Random per-episode": false,
+   "SFT Instructor": false,
+   "Oracle": true
+  },
+  "1700": {
+   "Baseline": true,
+   "GT physical_motion": true,
+   "GT scene_composition": true,
+   "GT arm_pose": true,
+   "GT reasoning": true,
+   "Random per-episode": true,
+   "SFT Instructor": true,
+   "Oracle": true
+  },
+  "deltas_check": {
+   "Baseline": 0.0,
+   "GT physical_motion": 1.8,
+   "GT scene_composition": 4.1,
+   "GT arm_pose": 3.1,
+   "GT reasoning": 5.8,
+   "Random per-episode": 2.3,
+   "SFT Instructor": 6.1,
+   "Oracle": 8.1
+  },
+  "inst_minus_random": 3.8
+ },
+ "V8_table8_tests": {
+  "340": {
+   "SFT_vs_random": 0.357143585405349,
+   "SFT_vs_baseline": 0.14443234950473757,
+   "GTreasoning_vs_baseline": 0.16671011834596877,
+   "oracle_vs_SFT": 0.6453044208284912
+  },
+  "1700": {
+   "SFT_vs_random": 0.02806497622591935,
+   "SFT_vs_baseline": 0.00040188444787868507,
+   "GTreasoning_vs_baseline": 0.0007585373225874728,
+   "oracle_vs_SFT": 0.25748735048261673
+  }
+ },
+ "V8_table8_vs_table2": {
+  "table8_baseline": 44.3,
+  "table2_baseline_avg": 44.0,
+  "table8_oracle": 52.4,
+  "table2_oracle_avg": 52.0,
+  "table8_sft": 50.4,
+  "table2_instructor_avg": 49.0,
+  "table8_GT_reasoning": 50.1,
+  "table2_reasoning_trained_avg": 37.0
+ },
+ "V9_async": {
+  "steps_per_s": 11.71,
+  "ms_per_step": 85.4,
+  "frac_of_400_unannotated": 0.0547,
+  "median_23_is_multiple_of_8": false,
+  "sync_vs_async_fisher_p_n1700": 0.7837609741260283,
+  "table3_sync_time_listed": 0,
+  "caption_says_sync_latency_delays_policy": true
+ },
+ "V10_composite": {
+  "full_task_k": {
+   "fix_base": 47,
+   "fix_demian": 54,
+   "dyn_base_gt": 68,
+   "dyn_demian_gt": 79,
+   "dyn_demian_instr": 65
+  },
+  "fix_demian_vs_base_p": 0.5198012380020641,
+  "dyn_demian_gt_vs_base_gt_p": 0.3552280119884076,
+  "dyn_instr_vs_base_gt_p": 0.8477521573201302,
+  "dyn_demian_gt_vs_fix_base_p": 0.002271948142119182,
+  "dyn_demian_gt_minus_fix_base_pp": 9,
+  "phase1_instr_vs_base_gt_p": 0.2887120891974356,
+  "wilson_dyn_demian_gt": [
+   0.1798,
+   0.265
+  ],
+  "wilson_dyn_base_gt": [
+   0.1518,
+   0.2325
+  ],
+  "mde_80pct_power_at_19pct_pp": 8.9
+ },
+ "V11_cost": {
+  "F_call": 50100000000000.0,
+  "F_cap_1aspect_1M": 5.01e+19,
+  "F_cap_4aspects_1M": 2.004e+20,
+  "usd_1aspect": 1144.0,
+  "usd_per_call": 0.001144,
+  "usd_4aspects": 4576.0,
+  "implied_baseline_compute": 2.096774193548387e+20,
+  "implied_demian_compute": 7.96774193548387e+19,
+  "implied_demian_training_if_1aspect_charged": 2.9577419354838696e+19,
+  "annotation_share_of_demian_budget_1aspect": 0.629,
+  "four_aspects_exceed_demian_budget": true,
+  "egoverse_50k_4aspects_if_same_tokens": 1.002e+19,
+  "pi05_train_flops_per_step_assumed": 4055040000000000.0,
+  "steps_equivalent_of_baseline_compute": 51708.0,
+  "steps_equivalent_of_1aspect_annotation": 12355.0,
+  "assumption": "pi0.5: 3.3e9 params, 800 tokens/sample (2 views x 256 + text + action), 6ND, batch 256"
+ },
+ "V12_routing_vs_table2": {
+  "agree": 4,
+  "n": 17,
+  "rows": [
+   {
+    "task": "CloseBlenderLid",
+    "routed": "agent_arm_start_state",
+    "table2_winners": [
+     "Physical Motion",
+     "Arm Pose",
+     "Reasoning"
+    ],
+    "agree": true,
+    "table2_value_of_routed": 0.03,
+    "table2_best": 0.03,
+    "instructor": 0.03
+   },
+   {
+    "task": "CloseFridge",
+    "routed": "current_action",
+    "table2_winners": [
+     "Arm Pose"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.63,
+    "table2_best": 0.71,
+    "instructor": 0.47
+   },
+   {
+    "task": "CloseToasterOvenDoor",
+    "routed": "environment-simple",
+    "table2_winners": [
+     "Physical Motion"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.52,
+    "table2_best": 0.74,
+    "instructor": 0.55
+   },
+   {
+    "task": "CoffeeSetupMug",
+    "routed": "None",
+    "table2_winners": [
+     "Physical Motion"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.29,
+    "table2_best": 0.6,
+    "instructor": 0.53
+   },
+   {
+    "task": "OpenCabinet",
+    "routed": "current_action",
+    "table2_winners": [
+     "Scene Composition"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.38,
+    "table2_best": 0.42,
+    "instructor": 0.41
+   },
+   {
+    "task": "OpenDrawer",
+    "routed": "action_for_policy",
+    "table2_winners": [
+     "Scene Composition"
+    ],
+    "agree": false,
+    "table2_value_of_routed": null,
+    "table2_best": 0.14,
+    "instructor": 0.47
+   },
+   {
+    "task": "OpenStandMixerHead",
+    "routed": "environment-simple",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.77,
+    "table2_best": 0.84,
+    "instructor": 0.8
+   },
+   {
+    "task": "PnPCounterToCabinet",
+    "routed": "current_action",
+    "table2_winners": [
+     "Scene Composition"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.61,
+    "table2_best": 0.62,
+    "instructor": 0.53
+   },
+   {
+    "task": "PnPCounterToStove",
+    "routed": "environment-simple",
+    "table2_winners": [
+     "Physical Motion"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.57,
+    "table2_best": 0.58,
+    "instructor": 0.64
+   },
+   {
+    "task": "PnPDrawerToCounter",
+    "routed": "action_for_policy",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": false,
+    "table2_value_of_routed": null,
+    "table2_best": 0.2,
+    "instructor": 0.21
+   },
+   {
+    "task": "PnPSinkToCounter",
+    "routed": "None",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": true,
+    "table2_value_of_routed": 0.76,
+    "table2_best": 0.76,
+    "instructor": 0.76
+   },
+   {
+    "task": "PnPToasterToCounter",
+    "routed": "environment-simple",
+    "table2_winners": [
+     "Scene Composition"
+    ],
+    "agree": true,
+    "table2_value_of_routed": 0.62,
+    "table2_best": 0.62,
+    "instructor": 0.72
+   },
+   {
+    "task": "SlideDishwasherRack",
+    "routed": "None",
+    "table2_winners": [
+     "Physical Motion"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.38,
+    "table2_best": 0.75,
+    "instructor": 0.55
+   },
+   {
+    "task": "TurnOffStove",
+    "routed": "None",
+    "table2_winners": [
+     "Physical Motion"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.05,
+    "table2_best": 0.1,
+    "instructor": 0.1
+   },
+   {
+    "task": "TurnOnElectricKettle",
+    "routed": "None",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": true,
+    "table2_value_of_routed": 0.86,
+    "table2_best": 0.86,
+    "instructor": 0.72
+   },
+   {
+    "task": "TurnOnMicrowave",
+    "routed": "current_action",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.18,
+    "table2_best": 0.42,
+    "instructor": 0.48
+   },
+   {
+    "task": "TurnOnSinkFaucet",
+    "routed": "current_action",
+    "table2_winners": [
+     "Baseline"
+    ],
+    "agree": false,
+    "table2_value_of_routed": 0.18,
+    "table2_best": 0.43,
+    "instructor": 0.43
+   }
+  ],
+  "routing_types": {
+   "agent_arm_start_state": 1,
+   "current_action": 5,
+   "environment-simple": 4,
+   "None": 5,
+   "action_for_policy": 2
+  },
+  "top_weight": 0.8,
+  "other_weights": [
+   0.1,
+   0.1
+  ],
+  "reasoning_short_routed_tasks": 0
+ },
+ "V12_molmobot_dev_table": {
+  "n20_grid": {
+   "pick_std": true,
+   "pnp_std": true,
+   "pick_hard": true,
+   "pick_ood": true,
+   "pnp_nextto": false,
+   "pnp_color": true
+  },
+  "n18_grid_nextto": true,
+  "se_at_p05_n20": 0.112,
+  "pnp_std_argmax_vs_second_fisher_p": 1.0
+ },
+ "V13_seed_overlap": {
+  "rule": "ep_seed = base_seed + task_idx*10000 + ep",
+  "test_5x20": {
+   "n_episodes": 100,
+   "distinct_env_seeds": 24,
+   "max_multiplicity": 5,
+   "multiplicity_hist": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 16
+   }
+  },
+  "test_5x100_slurm_default": {
+   "n_episodes": 500,
+   "distinct_env_seeds": 104,
+   "max_multiplicity": 5,
+   "multiplicity_hist": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 96
+   }
+  },
+  "dev_5x4": {
+   "n_episodes": 20,
+   "distinct_env_seeds": 8,
+   "max_multiplicity": 4,
+   "multiplicity_hist": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2
+   }
+  },
+  "dev_5x20": {
+   "n_episodes": 100,
+   "distinct_env_seeds": 24,
+   "max_multiplicity": 5,
+   "multiplicity_hist": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 16
+   }
+  },
+  "n_eff_by_icc_test_5x20": {
+   "0.0": 100.0,
+   "0.2": 58.1,
+   "0.5": 35.7,
+   "1.0": 21.7
+  }
+ },
+ "V14_annotation_scale": {
+  "released_complete_total_readme": 542321,
+  "released_complete_total_manifest": 542321,
+  "manifest_unique_records_total": 743260,
+  "manifest_lines_in_total": 1895793,
+  "pnp_arm_pose_coverage": 88475,
+  "pnp_unique": 257698,
+  "paper_claims": {
+   "molmobot_clips": "1M",
+   "table2_subset": 223000,
+   "subset_fraction": 0.2
+  },
+  "subset_implied_total": 1115000.0,
+  "molmobot_paper_note": "MolmoBot 원 논문(arXiv:2603.16861)의 궤적 수는 이 표에 넣지 않음"
+ },
+ "V15_softmax_top3": {
+  "rule": "p_k ∝ exp(w_k / 2) for the 3 largest w_k, others 0 (w = success rate in [0, 1])",
+  "upper_bound_top1_if_w_1_0_0": 0.452,
+  "uniform_top3": 0.333,
+  "table2_vla_robocasa": {
+   "weights_sorted_top3": {
+    "CloseBlenderLid": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "CloseFridge": [
+     0.341,
+     0.331,
+     0.329
+    ],
+    "CloseToasterOvenDoor": [
+     0.346,
+     0.332,
+     0.322
+    ],
+    "CoffeeSetupMug": [
+     0.355,
+     0.331,
+     0.315
+    ],
+    "OpenCabinet": [
+     0.338,
+     0.331,
+     0.331
+    ],
+    "OpenDrawer": [
+     0.337,
+     0.333,
+     0.33
+    ],
+    "OpenStandMixerHead": [
+     0.342,
+     0.33,
+     0.328
+    ],
+    "PnPCounterToCabinet": [
+     0.339,
+     0.337,
+     0.324
+    ],
+    "PnPCounterToStove": [
+     0.337,
+     0.336,
+     0.327
+    ],
+    "PnPDrawerToCounter": [
+     0.339,
+     0.331,
+     0.331
+    ],
+    "PnPSinkToCounter": [
+     0.336,
+     0.334,
+     0.331
+    ],
+    "PnPToasterToCounter": [
+     0.339,
+     0.334,
+     0.327
+    ],
+    "SlideDishwasherRack": [
+     0.353,
+     0.336,
+     0.311
+    ],
+    "TurnOffStove": [
+     0.337,
+     0.334,
+     0.329
+    ],
+    "TurnOnElectricKettle": [
+     0.348,
+     0.326,
+     0.326
+    ],
+    "TurnOnMicrowave": [
+     0.351,
+     0.324,
+     0.324
+    ],
+    "TurnOnSinkFaucet": [
+     0.349,
+     0.344,
+     0.308
+    ]
+   },
+   "top1_weight_min": 0.333,
+   "top1_weight_max": 0.355,
+   "top1_weight_mean": 0.342
+  },
+  "table2_wam_robocasa": {
+   "weights_sorted_top3": {
+    "CloseBlenderLid": [
+     0.334,
+     0.333,
+     0.333
+    ],
+    "CloseFridge": [
+     0.336,
+     0.332,
+     0.332
+    ],
+    "CloseToasterOvenDoor": [
+     0.341,
+     0.334,
+     0.326
+    ],
+    "CoffeeSetupMug": [
+     0.341,
+     0.331,
+     0.328
+    ],
+    "OpenCabinet": [
+     0.336,
+     0.332,
+     0.332
+    ],
+    "OpenDrawer": [
+     0.334,
+     0.334,
+     0.332
+    ],
+    "OpenStandMixerHead": [
+     0.338,
+     0.332,
+     0.33
+    ],
+    "PnPCounterToCabinet": [
+     0.335,
+     0.333,
+     0.332
+    ],
+    "PnPCounterToStove": [
+     0.334,
+     0.334,
+     0.332
+    ],
+    "PnPDrawerToCounter": [
+     0.334,
+     0.334,
+     0.331
+    ],
+    "PnPSinkToCounter": [
+     0.335,
+     0.333,
+     0.332
+    ],
+    "PnPToasterToCounter": [
+     0.334,
+     0.334,
+     0.332
+    ],
+    "SlideDishwasherRack": [
+     0.337,
+     0.332,
+     0.331
+    ],
+    "TurnOffStove": [
+     0.336,
+     0.333,
+     0.331
+    ],
+    "TurnOnElectricKettle": [
+     0.334,
+     0.333,
+     0.333
+    ],
+    "TurnOnMicrowave": [
+     0.337,
+     0.332,
+     0.332
+    ],
+    "TurnOnSinkFaucet": [
+     0.339,
+     0.336,
+     0.325
+    ]
+   },
+   "top1_weight_min": 0.334,
+   "top1_weight_max": 0.341,
+   "top1_weight_mean": 0.336
+  },
+  "repo_molmobot_dev_table": {
+   "weights_sorted_top3": {
+    "pick_std": [
+     0.336,
+     0.336,
+     0.328
+    ],
+    "pnp_std": [
+     0.342,
+     0.333,
+     0.325
+    ],
+    "pick_hard": [
+     0.342,
+     0.333,
+     0.325
+    ],
+    "pick_ood": [
+     0.336,
+     0.336,
+     0.328
+    ],
+    "pnp_nextto": [
+     0.349,
+     0.33,
+     0.321
+    ],
+    "pnp_color": [
+     0.336,
+     0.336,
+     0.328
+    ]
+   },
+   "top1_weight_min": 0.336,
+   "top1_weight_max": 0.349,
+   "top1_weight_mean": 0.34
+  },
+  "table8_aggregate": {
+   "weights_sorted_top3": {
+    "dev_agg": [
+     0.336,
+     0.333,
+     0.331
+    ]
+   },
+   "top1_weight_min": 0.336,
+   "top1_weight_max": 0.336,
+   "top1_weight_mean": 0.336
+  },
+  "if_percent_units_table2_vla": {
+   "weights_sorted_top3": {
+    "CloseBlenderLid": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "CloseFridge": [
+     0.926,
+     0.046,
+     0.028
+    ],
+    "CloseToasterOvenDoor": [
+     0.981,
+     0.018,
+     0.001
+    ],
+    "CoffeeSetupMug": [
+     0.999,
+     0.001,
+     0.0
+    ],
+    "OpenCabinet": [
+     0.787,
+     0.107,
+     0.107
+    ],
+    "OpenDrawer": [
+     0.665,
+     0.245,
+     0.09
+    ],
+    "OpenStandMixerHead": [
+     0.954,
+     0.029,
+     0.017
+    ],
+    "PnPCounterToCabinet": [
+     0.618,
+     0.375,
+     0.007
+    ],
+    "PnPCounterToStove": [
+     0.604,
+     0.366,
+     0.03
+    ],
+    "PnPDrawerToCounter": [
+     0.859,
+     0.071,
+     0.071
+    ],
+    "PnPSinkToCounter": [
+     0.547,
+     0.331,
+     0.122
+    ],
+    "PnPToasterToCounter": [
+     0.798,
+     0.178,
+     0.024
+    ],
+    "SlideDishwasherRack": [
+     0.993,
+     0.007,
+     0.0
+    ],
+    "TurnOffStove": [
+     0.69,
+     0.254,
+     0.057
+    ],
+    "TurnOnElectricKettle": [
+     0.997,
+     0.001,
+     0.001
+    ],
+    "TurnOnMicrowave": [
+     0.999,
+     0.0,
+     0.0
+    ],
+    "TurnOnSinkFaucet": [
+     0.818,
+     0.182,
+     0.0
+    ]
+   },
+   "top1_weight_min": 0.333,
+   "top1_weight_max": 0.999,
+   "top1_weight_mean": 0.798
+  },
+  "repo_robocasa_routing_table_weights": [
+   0.8,
+   0.1,
+   0.1
+  ],
+  "repo_molmobot_instructor_target": "argmax (reward_table_mix5_argmax)"
+ }
+}
