@@ -2,9 +2,9 @@
 
 로봇 학습(VLA, 제어, 물리 기반 학습) 논문을 깊게 읽고, 공개된 수치를 재계산하거나 코드와 대조하며 정리한 노트입니다.
 
-학회별로 묶었습니다(477편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
+학회별로 묶었습니다(478편). 학회는 arXiv Comments·Journal ref, 원문, 프로젝트 페이지의 표기를 따랐고 각 글 머리말의 `venue`(묶음)와 `venue_note`(근거)에 적었습니다. 묶음 안에서는 날짜 역순입니다.
 
-Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (41) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
+Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크숍 (3) · NeurIPS 2026 (42) · IROS 2026 (24) · IROS 2026 워크숍 (2) · ICLR 2026 (6) · ICML 2026 (4) · RSS 2026 (4) · CVPR 2026 (2) · ECCV 2026 (1) · Humanoids 2026 (1) · ICRA 2026 (1) · RA-L 2026 (1) · Robot Learning 2026 (1) · Science Robotics 2026 (1) · RSS 2025 (11) · ICRA 2025 (7) · CoRL 2025 (4) · ICCV 2025 (3) · ICLR 2025 (3) · NeurIPS 2025 (3) · ICML 2025 (2) · RA-L 2025 (2) · BMVC 2025 (1) · CVPR 2025 (1) · IEEE T-RO 2025 (1) · Nature 2025 (1) · CoRL 2024 (8) · RSS 2024 (6) · ICLR 2024 (2) · ICML 2024 (2) · IROS 2024 (2) · ICRA 2024 (1) · IJRR 2024 (1) · NeurIPS 2024 (1) · CoRL 2023 (3) · RSS 2023 (3) · ICRA 2023 (2) · ICLR 2023 (1) · ICML 2023 (1) · NeurIPS 2023 (1) · CoRL 2022 (1) · ICLR 2016 (1) · 학회 표기 없음 (arXiv) (97) · 기술 보고서·블로그 (15)
 
 ## Computer Physics Communications 2027 (1)
 
@@ -222,10 +222,11 @@ Computer Physics Communications 2027 (1) · CoRL 2026 (197) · CoRL 2026 워크�
 | 2026-11-22 | [목표는 맞고 몸이 다르다: 고정 VLA의 액추에이션 시프트 읽기](papers/right_goal_wrong_body/) | 가중치를 고정한 VLA가 배포 때 지연과 이득이 바뀌어도 성공하는지 보는 ReGround를 읽었습니다. 표 2의 과제별 값으로 표 1을 다시 맞추고, 회복률 주장과 복합 시프트의 Oracle 정의를 확인했습니다. 재현은 하지 않았습니다. |
 | 2026-11-21 | [Right Checkpoint: 다지 손 VLA 미세조정에서 SFT 성공률을 믿어도 되는가](papers/dexvla_checkpoint/) | π0.5를 LEAP 16자유도 손에 맞출 때, SFT 롤아웃 성공률로 체크포인트를 고르는 관행이 잠재 잡음 조종 후 성능을 예측하는지 표 수치로 재계산했습니다. 공식 코드는 없습니다. |
 
-## NeurIPS 2026 (41)
+## NeurIPS 2026 (42)
 
 | 날짜 | 글 | 요약 |
 |---|---|---|
+| 2026-12-25 | [RAW-Dream 읽기: 과제 무관 월드 모델 안 VLA 강화학습의 이득은 어디서 나오나](papers/vla_rl_in_wm/) | NeurIPS 2026 논문 RAW-Dream(arXiv v2, v1과 비교)의 표와 본문 수치를 재계산하고 검정했습니다. 스위트당 500회를 가정하면 네 월드 모델 조건 모두 1-shot SFT보다 평균으로 분명히 높지만, 16칸 가운데 4칸은 Holm 보정 뒤 구분되지 않고 온라인 RL 대비 우위는 주로 LIBERO-Long에서 나옵니다. '실제 데이터 50배'는 데이터 예산이 같은 비교이고 학습 step 수는 1·10 대 50입니다. 이중 잡음 검증(DNV)은 표 3의 8칸 모두에서 양수지만 칸마다 0.2–5.8점이라 칸별로는 구분되지 않습니다. 과제 이름으로 보면 Object 스위트 물체 10개 중 9개, Long 장면 9개 모두가 사전학습에 쓴 LIBERO-90에 나옵니다. 실로봇은 합산 60/120 → 86/120으로 분명하고 과제별로는 구분되지 않습니다. 직접 짠 numpy toy에서 DNV는 잡음 탓 환각은 잘 거르지만, 환각이 잡음을 바꿔도 반복되는 비율이 0.6–0.7을 넘으면 없는 것보다 나빴습니다. |
 | 2026-12-25 | [Feedback World Model 읽기: 월드 모델 보정은 잔차의 지수 이동 평균이다](papers/feedback_wm/) | NeurIPS 2026 논문 Feedback World Model(arXiv v2, v1과 비교)의 보정식을 다시 풀고 표와 본문 수치를 재계산했습니다. 식 (10)–(12)의 보정량은 과거 한 단계 잔차의 지수 이동 평균(가중 δt·l)과 같고, 후보 행동과 무관한 상수라 행동에 따라 달라지는 모델 오차는 고치지 못합니다. 초록의 '최대 76.4%'는 실로봇 Drawer-Open 20 에피소드 값이고 시뮬 일곱 과제 평균은 31.8%입니다. 표 1은 과제 하나씩으로는 Holm 보정 뒤 유의한 차이가 없고, 일곱 과제를 묶은 CMH 검정에서 기본 정책 대비 p = 0.0018, 롤아웃 유도 대비 0.060입니다. 시행 수로 나올 수 없는 성공률이 표 1에 넷, 표 13에 넷 있습니다. 공식 MIT 코드의 공개 설정은 행동 인지 유도가 꺼져 있어 표 2의 '+Feedback WM' 행에 해당합니다. 직접 짠 numpy toy로 잡음·행동 의존 오차·폐루프에서 이득의 효과를 살폈습니다. |
 | 2026-12-24 | [점 궤적을 더한 월드 액션 모델: JOPAT 다시 읽기](papers/point_track_wam/) | NeurIPS 2026 논문 JOPAT(arXiv v1)를 표 재계산, 시행 수 격자 검사, 실로봇 층화 검정, 그림 5 벡터 판독, 직접 짠 CPU 토이로 읽었습니다. 같은 백본의 픽셀 WAM 대비 궤적 추가 효과는 LIBERO-Long 10과제 모두에서 나타납니다(96.4 대 77.4). 표 1의 평균 97.8은 CogVLA 97.4·OpenVLA-OFT 97.1과 스위트당 500회 가정에서 구분되지 않고, 스위트 평균은 97.725입니다. 사전학습의 몫(+30.3점)이 궤적의 몫(+19.0점)보다 크고, 표 1과 표 3의 사전학습 서술이 다릅니다. 실로봇 가시성 효과는 23/40 대 19/40(p = 0.50)이고, 초록의 '가림·화면 밖 운동 과제에서 가장 큰 이득'에는 과제 분류가 없습니다. 토이에서는 조명·질감 방해가 있을 때 픽셀 목표 잠재의 위치 정보가 사라지고 궤적 목표는 남았습니다. |
 | 2026-12-24 | [세계 모델의 어느 오류가 실제 실패를 만들었나: Counterfactual Debugging 다시 읽기](papers/wm_transfer_debug/) | NeurIPS 2026 논문 Counterfactual Debugging the World Model Transfer Gap을 식 유도, 표 재계산, 롤아웃 수 재현, CPU toy로 읽었습니다. RECURSIVE-ϕ가 보고한 롤아웃 수는 본문의 원인 위치에서 8칸 중 7칸을 정확히 다시 셀 수 있고, 그 값은 라운드당 4^K(B = 2)를 따라 본문의 O(2^K log T)와 다릅니다. 표 1의 ±는 표본표준편차, 표 2의 ±는 표준오차이고, Pong·CoinRun B의 채점 K는 RECURSIVE 자신의 순위로 정합니다. 정리 3.3의 성질 D2는 논문의 가정을 만족하는 2인 게임에서 성립하지 않고, 반사실 규칙상 앞 시점을 고치면 뒤 오류가 사라져 같은 오류 둘이 3:1로 나뉠 수 있습니다. 학습된 모델 실험의 수리 목록과 부호 검정 p는 본문과 같습니다. |

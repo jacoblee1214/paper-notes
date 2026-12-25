@@ -1,0 +1,1655 @@
+{
+ "assumptions": {
+  "n_per_suite": 500,
+  "n_real_per_task": 30,
+  "note": "학습 시드 수는 논문에 없어 한 번의 학습으로 보고 평가 에피소드 잡음만 검정함. 비쌍체 검정."
+ },
+ "table2": {
+  "rows": {
+   "Zero-Shot from 90": {
+    "mean_recomputed": 3.65,
+    "mean_reported": 3.7,
+    "mean_ok": true
+   },
+   "1-shot SFT": {
+    "mean_recomputed": 43.35,
+    "mean_reported": 43.4,
+    "mean_ok": true
+   },
+   "Online RL (Short)": {
+    "mean_recomputed": 47.85,
+    "mean_reported": 47.9,
+    "mean_ok": true,
+    "delta_recomputed": [
+     3.8,
+     13.8,
+     3.0,
+     -2.6,
+     4.5
+    ],
+    "delta_ok": true
+   },
+   "Online RL (Long)": {
+    "mean_recomputed": 58.8,
+    "mean_reported": 58.8,
+    "mean_ok": true,
+    "delta_recomputed": [
+     14.2,
+     32.4,
+     13.0,
+     2.2,
+     15.45
+    ],
+    "delta_ok": true
+   },
+   "Zero-Shot WM": {
+    "mean_recomputed": 52.25,
+    "mean_reported": 52.3,
+    "mean_ok": true,
+    "delta_recomputed": [
+     11.2,
+     0.8,
+     8.0,
+     15.6,
+     8.9
+    ],
+    "delta_ok": true
+   },
+   "Co-Train WM": {
+    "mean_recomputed": 57.1,
+    "mean_reported": 57.1,
+    "mean_ok": true,
+    "delta_recomputed": [
+     18.6,
+     13.8,
+     6.2,
+     16.4,
+     13.75
+    ],
+    "delta_ok": true
+   },
+   "ID-FT WM": {
+    "mean_recomputed": 65.95,
+    "mean_reported": 66.0,
+    "mean_ok": true,
+    "delta_recomputed": [
+     27.4,
+     33.4,
+     11.2,
+     18.4,
+     22.6
+    ],
+    "delta_ok": true
+   },
+   "WoVR WM": {
+    "mean_recomputed": 60.9,
+    "mean_reported": 60.9,
+    "mean_ok": true,
+    "delta_recomputed": [
+     27.0,
+     25.2,
+     14.2,
+     3.8,
+     17.55
+    ],
+    "delta_ok": true
+   }
+  },
+  "integer_check": {
+   "Zero-Shot from 90": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "1-shot SFT": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Online RL (Short)": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Online RL (Long)": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Zero-Shot WM": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "Co-Train WM": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ID-FT WM": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "WoVR WM": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "vs_sft": {
+   "Online RL (Short)": {
+    "per_suite": {
+     "Spatial": {
+      "k": "292/500",
+      "sft": "273/500",
+      "diff_pp": 3.8,
+      "fisher_p": 0.2509,
+      "holm_p_24": 1.0
+     },
+     "Object": {
+      "k": "301/500",
+      "sft": "232/500",
+      "diff_pp": 13.8,
+      "fisher_p": 1.585e-05,
+      "holm_p_24": 0.000206
+     },
+     "Goal": {
+      "k": "276/500",
+      "sft": "261/500",
+      "diff_pp": 3.0,
+      "fisher_p": 0.3746,
+      "holm_p_24": 1.0
+     },
+     "Long": {
+      "k": "88/500",
+      "sft": "101/500",
+      "diff_pp": -2.6,
+      "fisher_p": 0.3324,
+      "holm_p_24": 1.0
+     }
+    },
+    "cmh_p": 0.002663,
+    "mh_odds_ratio": 1.222
+   },
+   "Online RL (Long)": {
+    "per_suite": {
+     "Spatial": {
+      "k": "344/500",
+      "sft": "273/500",
+      "diff_pp": 14.2,
+      "fisher_p": 5.044e-06,
+      "holm_p_24": 7.567e-05
+     },
+     "Object": {
+      "k": "394/500",
+      "sft": "232/500",
+      "diff_pp": 32.4,
+      "fisher_p": 1.697e-26,
+      "holm_p_24": 3.904e-25
+     },
+     "Goal": {
+      "k": "326/500",
+      "sft": "261/500",
+      "diff_pp": 13.0,
+      "fisher_p": 3.845e-05,
+      "holm_p_24": 0.000423
+     },
+     "Long": {
+      "k": "112/500",
+      "sft": "101/500",
+      "diff_pp": 2.2,
+      "fisher_p": 0.4399,
+      "holm_p_24": 1.0
+     }
+    },
+    "cmh_p": 2.274e-25,
+    "mh_odds_ratio": 2.018
+   },
+   "Zero-Shot WM": {
+    "per_suite": {
+     "Spatial": {
+      "k": "329/500",
+      "sft": "273/500",
+      "diff_pp": 11.2,
+      "fisher_p": 0.0003747,
+      "holm_p_24": 0.003747
+     },
+     "Object": {
+      "k": "236/500",
+      "sft": "232/500",
+      "diff_pp": 0.8,
+      "fisher_p": 0.8492,
+      "holm_p_24": 1.0
+     },
+     "Goal": {
+      "k": "301/500",
+      "sft": "261/500",
+      "diff_pp": 8.0,
+      "fisher_p": 0.01289,
+      "holm_p_24": 0.1031
+     },
+     "Long": {
+      "k": "179/500",
+      "sft": "101/500",
+      "diff_pp": 15.6,
+      "fisher_p": 5.067e-08,
+      "holm_p_24": 8.108e-07
+     }
+    },
+    "cmh_p": 6.093e-09,
+    "mh_odds_ratio": 1.463
+   },
+   "Co-Train WM": {
+    "per_suite": {
+     "Spatial": {
+      "k": "366/500",
+      "sft": "273/500",
+      "diff_pp": 18.6,
+      "fisher_p": 1.187e-09,
+      "holm_p_24": 2.137e-08
+     },
+     "Object": {
+      "k": "301/500",
+      "sft": "232/500",
+      "diff_pp": 13.8,
+      "fisher_p": 1.585e-05,
+      "holm_p_24": 0.000206
+     },
+     "Goal": {
+      "k": "292/500",
+      "sft": "261/500",
+      "diff_pp": 6.2,
+      "fisher_p": 0.05632,
+      "holm_p_24": 0.3942
+     },
+     "Long": {
+      "k": "183/500",
+      "sft": "101/500",
+      "diff_pp": 16.4,
+      "fisher_p": 1.133e-08,
+      "holm_p_24": 1.926e-07
+     }
+    },
+    "cmh_p": 2.014e-19,
+    "mh_odds_ratio": 1.813
+   },
+   "ID-FT WM": {
+    "per_suite": {
+     "Spatial": {
+      "k": "410/500",
+      "sft": "273/500",
+      "diff_pp": 27.4,
+      "fisher_p": 8.339e-21,
+      "holm_p_24": 1.835e-19
+     },
+     "Object": {
+      "k": "399/500",
+      "sft": "232/500",
+      "diff_pp": 33.4,
+      "fisher_p": 2.843e-28,
+      "holm_p_24": 6.823e-27
+     },
+     "Goal": {
+      "k": "317/500",
+      "sft": "261/500",
+      "diff_pp": 11.2,
+      "fisher_p": 0.000423,
+      "holm_p_24": 0.003807
+     },
+     "Long": {
+      "k": "193/500",
+      "sft": "101/500",
+      "diff_pp": 18.4,
+      "fisher_p": 2.086e-10,
+      "holm_p_24": 3.964e-09
+     }
+    },
+    "cmh_p": 3.34e-51,
+    "mh_odds_ratio": 2.783
+   },
+   "WoVR WM": {
+    "per_suite": {
+     "Spatial": {
+      "k": "408/500",
+      "sft": "273/500",
+      "diff_pp": 27.0,
+      "fisher_p": 3.672e-20,
+      "holm_p_24": 7.712e-19
+     },
+     "Object": {
+      "k": "358/500",
+      "sft": "232/500",
+      "diff_pp": 25.2,
+      "fisher_p": 6.128e-16,
+      "holm_p_24": 1.226e-14
+     },
+     "Goal": {
+      "k": "332/500",
+      "sft": "261/500",
+      "diff_pp": 14.2,
+      "fisher_p": 6.356e-06,
+      "holm_p_24": 8.899e-05
+     },
+     "Long": {
+      "k": "120/500",
+      "sft": "101/500",
+      "diff_pp": 3.8,
+      "fisher_p": 0.17,
+      "holm_p_24": 1.0
+     }
+    },
+    "cmh_p": 1.577e-32,
+    "mh_odds_ratio": 2.251
+   },
+   "holm_note": "6개 방법 x 4스위트 = 24개 비교에 Holm"
+  },
+  "claims": {
+   "zero_shot_wm_vs_online_short (52.3 vs 47.9)": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 7.4,
+      "fisher_p": 0.01889
+     },
+     "Object": {
+      "diff_pp": -13.0,
+      "fisher_p": 4.819e-05
+     },
+     "Goal": {
+      "diff_pp": 5.0,
+      "fisher_p": 0.1244
+     },
+     "Long": {
+      "diff_pp": 18.2,
+      "fisher_p": 9.115e-11
+     }
+    },
+    "pooled": "1045/2000 vs 957/2000",
+    "avg_diff_pp": 4.4,
+    "cmh_p": 0.003805,
+    "mh_odds_ratio": 1.207
+   },
+   "co_train_vs_online_long (57.1 vs 58.8)": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 4.4,
+      "fisher_p": 0.1433
+     },
+     "Object": {
+      "diff_pp": -18.6,
+      "fisher_p": 2.08e-10
+     },
+     "Goal": {
+      "diff_pp": -6.8,
+      "fisher_p": 0.03167
+     },
+     "Long": {
+      "diff_pp": 14.2,
+      "fisher_p": 1.112e-06
+     }
+    },
+    "pooled": "1142/2000 vs 1176/2000",
+    "avg_diff_pp": -1.7,
+    "cmh_p": 0.2471,
+    "mh_odds_ratio": 0.9254
+   },
+   "id_ft_vs_online_long (66.0 vs 58.8)": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 13.2,
+      "fisher_p": 1.636e-06
+     },
+     "Object": {
+      "diff_pp": 1.0,
+      "fisher_p": 0.7549
+     },
+     "Goal": {
+      "diff_pp": -1.8,
+      "fisher_p": 0.5975
+     },
+     "Long": {
+      "diff_pp": 16.2,
+      "fisher_p": 3.424e-08
+     }
+    },
+    "pooled": "1319/2000 vs 1176/2000",
+    "avg_diff_pp": 7.15,
+    "cmh_p": 3.746e-07,
+    "mh_odds_ratio": 1.434
+   },
+   "id_ft_vs_wovr (66.0 vs 60.9)": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 0.4,
+      "fisher_p": 0.9347
+     },
+     "Object": {
+      "diff_pp": 8.2,
+      "fisher_p": 0.003138
+     },
+     "Goal": {
+      "diff_pp": -3.0,
+      "fisher_p": 0.3536
+     },
+     "Long": {
+      "diff_pp": 14.6,
+      "fisher_p": 8.397e-07
+     }
+    },
+    "pooled": "1319/2000 vs 1218/2000",
+    "avg_diff_pp": 5.05,
+    "cmh_p": 0.0002893,
+    "mh_odds_ratio": 1.296
+   },
+   "zero_shot_wm_vs_online_long": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": -3.0,
+      "fisher_p": 0.3453
+     },
+     "Object": {
+      "diff_pp": -31.6,
+      "fisher_p": 2.317e-25
+     },
+     "Goal": {
+      "diff_pp": -5.0,
+      "fisher_p": 0.1165
+     },
+     "Long": {
+      "diff_pp": 13.4,
+      "fisher_p": 4.039e-06
+     }
+    },
+    "pooled": "1045/2000 vs 1176/2000",
+    "avg_diff_pp": -6.55,
+    "cmh_p": 1.183e-05,
+    "mh_odds_ratio": 0.7516
+   },
+   "data_ratio_online_short_over_zero_shot": 52.2,
+   "data_ratio_online_long_over_id_ft": 5.04,
+   "online_rl_steps": {
+    "short": "512 episodes, 1 GRPO step (A.4)",
+    "long": "2560 episodes, 10 steps = 256/step (A.4)",
+    "wm_rl": "50 steps (Object 20), 한 step의 상상 rollout 수는 논문에 없음",
+    "if_wm_rl_used_256_per_step": {
+     "Spatial/Goal/Long": 12800,
+     "Object": 5120
+    }
+   },
+   "wm_cells_holm_sig_vs_sft": 12,
+   "wm_cells_raw_sig_vs_sft": 13,
+   "wm_cells_total": 16,
+   "wm_cells_not_sig": [
+    "Zero-Shot WM/Object",
+    "Zero-Shot WM/Goal",
+    "Co-Train WM/Goal",
+    "WoVR WM/Long"
+   ]
+  },
+  "mde_pp_n500_power0.8": {
+   "0.2": 7.6,
+   "0.5": 8.9
+  }
+ },
+ "table3": {
+  "consistency_with_table2": {
+   "Zero-Shot": true,
+   "Co-Train": true
+  },
+  "dnv_effect": {
+   "Zero-Shot": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 1.8,
+      "fisher_p": 0.5961
+     },
+     "Object": {
+      "diff_pp": 1.2,
+      "fisher_p": 0.7513
+     },
+     "Goal": {
+      "diff_pp": 3.4,
+      "fisher_p": 0.3045
+     },
+     "Long": {
+      "diff_pp": 5.0,
+      "fisher_p": 0.1072
+     }
+    },
+    "cmh_p": 0.06335,
+    "mh_odds_ratio": 1.129,
+    "avg_diff_pp": 2.85
+   },
+   "Co-Train": {
+    "per_suite": {
+     "Spatial": {
+      "diff_pp": 0.8,
+      "fisher_p": 0.8312
+     },
+     "Object": {
+      "diff_pp": 3.8,
+      "fisher_p": 0.2483
+     },
+     "Goal": {
+      "diff_pp": 0.2,
+      "fisher_p": 1.0
+     },
+     "Long": {
+      "diff_pp": 5.8,
+      "fisher_p": 0.06096
+     }
+    },
+    "cmh_p": 0.0787,
+    "mh_odds_ratio": 1.124,
+    "avg_diff_pp": 2.65
+   },
+   "holm_p_8": [
+    1.0,
+    1.0,
+    1.0,
+    0.7507,
+    1.0,
+    1.0,
+    1.0,
+    0.4877
+   ],
+   "all8_cmh_p": 0.01057,
+   "diffs_pp": [
+    1.8,
+    1.2,
+    3.4,
+    5.0,
+    0.8,
+    3.8,
+    0.2,
+    5.8
+   ],
+   "positive_cells": 8,
+   "sign_test_p_two_sided": 0.007812
+  },
+  "reward_models": {
+   "Zero-Shot: Qwen3-VL vs Robometer, w/o DNV": {
+    "diffs_pp": [
+     -4.4,
+     -4.0,
+     -5.0,
+     8.8
+    ],
+    "fisher_p": [
+     0.1603,
+     0.2291,
+     0.1223,
+     0.002005
+    ],
+    "cmh_p": 0.4458,
+    "avg_diff_pp": -1.15
+   },
+   "Zero-Shot: Qwen3-VL vs 1-shot RM, w/o DNV": {
+    "diffs_pp": [
+     13.4,
+     22.8,
+     19.6,
+     15.2
+    ],
+    "fisher_p": [
+     2.38e-05,
+     3.938e-14,
+     7.036e-10,
+     1.535e-08
+    ],
+    "cmh_p": 2.452e-32,
+    "avg_diff_pp": 17.75
+   },
+   "Zero-Shot: 1-shot RM below SFT suites": [
+    "Spatial",
+    "Object",
+    "Goal",
+    "Long"
+   ],
+   "Co-Train: Qwen3-VL vs Robometer, w/o DNV": {
+    "diffs_pp": [
+     -0.6,
+     -8.4,
+     5.0,
+     9.0
+    ],
+    "fisher_p": [
+     0.8871,
+     0.007932,
+     0.1265,
+     0.001548
+    ],
+    "cmh_p": 0.399,
+    "avg_diff_pp": 1.25
+   },
+   "Co-Train: Qwen3-VL vs 1-shot RM, w/o DNV": {
+    "diffs_pp": [
+     23.0,
+     10.6,
+     14.2,
+     10.0
+    ],
+    "fisher_p": [
+     1.099e-13,
+     0.0009938,
+     9.199e-06,
+     0.0003865
+    ],
+    "cmh_p": 2.656e-21,
+    "avg_diff_pp": 14.45
+   },
+   "Co-Train: 1-shot RM below SFT suites": [
+    "Spatial",
+    "Object",
+    "Goal"
+   ]
+  },
+  "rows": {
+   "Zero-Shot / Qwen3-VL, w/ DNV": {
+    "mean": 52.25,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Zero-Shot / Qwen3-VL, w/o DNV": {
+    "mean": 49.4,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Zero-Shot / 1-shot RM, w/o DNV": {
+    "mean": 31.65,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Zero-Shot / Robometer, w/o DNV": {
+    "mean": 50.55,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Co-Train / Qwen3-VL, w/ DNV": {
+    "mean": 57.1,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Co-Train / Qwen3-VL, w/o DNV": {
+    "mean": 54.45,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Co-Train / 1-shot RM, w/o DNV": {
+    "mean": 40.0,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   },
+   "Co-Train / Robometer, w/o DNV": {
+    "mean": 53.2,
+    "mean_ok": true,
+    "delta_ok": true,
+    "int_ok": true
+   }
+  }
+ },
+ "table6": {
+  "delta_ok": {
+   "Zero-Shot w/o": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "Zero-Shot w/": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "Co-Train w/o": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "Co-Train w/": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "int_ok": {
+   "Zero-Shot w/o": true,
+   "Zero-Shot w/": true,
+   "Co-Train w/o": true,
+   "Co-Train w/": true
+  },
+  "object_at20_equals_table3_final": {
+   "Zero-Shot": {
+    "w/": [
+     47.2,
+     47.2
+    ],
+    "w/o": [
+     46.0,
+     46.0
+    ]
+   },
+   "Co-Train": {
+    "w/": [
+     60.2,
+     60.2
+    ],
+    "w/o": [
+     56.4,
+     56.4
+    ]
+   }
+  },
+  "wins": {
+   "Zero-Shot": {
+    "cells": {
+     "Spatial@10": 0.2,
+     "Spatial@20": 3.6,
+     "Object@10": -4.2,
+     "Object@20": 1.2,
+     "Goal@10": 0.8,
+     "Goal@20": 4.4,
+     "Long@10": -0.2,
+     "Long@20": 0.0
+    },
+    "fisher_p": {
+     "Spatial@10": 1.0,
+     "Spatial@20": 0.2733,
+     "Object@10": 0.2058,
+     "Object@20": 0.7513,
+     "Goal@10": 0.8488,
+     "Goal@20": 0.1805,
+     "Long@10": 1.0,
+     "Long@20": 1.0
+    },
+    "win": 5,
+    "tie": 1,
+    "loss": 2,
+    "min_p": 0.1805
+   },
+   "Co-Train": {
+    "cells": {
+     "Spatial@10": 2.2,
+     "Spatial@20": -0.6,
+     "Object@10": 1.8,
+     "Object@20": 3.8,
+     "Goal@10": 2.2,
+     "Goal@20": 2.6,
+     "Long@10": 3.4,
+     "Long@20": 0.6
+    },
+    "fisher_p": {
+     "Spatial@10": 0.517,
+     "Spatial@20": 0.8931,
+     "Object@10": 0.6093,
+     "Object@20": 0.2483,
+     "Goal@10": 0.5226,
+     "Goal@20": 0.4415,
+     "Long@10": 0.2354,
+     "Long@20": 0.8863
+    },
+    "win": 7,
+    "tie": 0,
+    "loss": 1,
+    "min_p": 0.2354
+   }
+  },
+  "late_gain_step20_to_final": {
+   "Zero-Shot w/": {
+    "Spatial": 4.4,
+    "Object": 0.0,
+    "Goal": 1.6,
+    "Long": 9.0
+   },
+   "Zero-Shot w/o": {
+    "Spatial": 6.2,
+    "Object": 0.0,
+    "Goal": 2.6,
+    "Long": 4.0
+   },
+   "Co-Train w/": {
+    "Spatial": 6.6,
+    "Object": 0.0,
+    "Goal": -1.2,
+    "Long": 9.6
+   },
+   "Co-Train w/o": {
+    "Spatial": 5.2,
+    "Object": 0.0,
+    "Goal": 1.2,
+    "Long": 4.4
+   }
+  }
+ },
+ "table4": {
+  "per_task": {
+   "Stack block": {
+    "sft": "12/30",
+    "rl": "15/30",
+    "diff_pp": 10.0,
+    "wilson_sft": [
+     0.2459,
+     0.5768
+    ],
+    "wilson_rl": [
+     0.3315,
+     0.6685
+    ],
+    "fisher_p": 0.6042,
+    "holm_p_4": 0.6042
+   },
+   "Place pot": {
+    "sft": "22/30",
+    "rl": "27/30",
+    "diff_pp": 16.7,
+    "wilson_sft": [
+     0.5555,
+     0.8582
+    ],
+    "wilson_rl": [
+     0.7438,
+     0.9654
+    ],
+    "fisher_p": 0.1806,
+    "holm_p_4": 0.3612
+   },
+   "Put spoon": {
+    "sft": "11/30",
+    "rl": "20/30",
+    "diff_pp": 30.0,
+    "wilson_sft": [
+     0.2187,
+     0.5449
+    ],
+    "wilson_rl": [
+     0.4878,
+     0.8077
+    ],
+    "fisher_p": 0.03789,
+    "holm_p_4": 0.1167
+   },
+   "Place cup": {
+    "sft": "15/30",
+    "rl": "24/30",
+    "diff_pp": 30.0,
+    "wilson_sft": [
+     0.3315,
+     0.6685
+    ],
+    "wilson_rl": [
+     0.6269,
+     0.9049
+    ],
+    "fisher_p": 0.02918,
+    "holm_p_4": 0.1167
+   }
+  },
+  "pct_ok": true,
+  "pooled": {
+   "sft": "60/120",
+   "rl": "86/120",
+   "avg_sft": 50.0,
+   "avg_rl": 71.67,
+   "cmh_p": 0.0003716,
+   "mh_odds_ratio": 2.749,
+   "fisher_pooled_p": 0.0009003,
+   "wilson_sft": [
+    0.4119,
+    0.5881
+   ],
+   "wilson_rl": [
+    0.6303,
+    0.7896
+   ]
+  },
+  "min_success_for_p05_vs_15of30": "24/30"
+ },
+ "table5": {
+  "f1_check": {
+   "Spatial": {
+    "qwen_f1": 82.8,
+    "qwen_ok": true,
+    "qwen_f1_range_from_rounded_PR": [
+     82.75,
+     82.85
+    ],
+    "qwen_in_range": true,
+    "robometer_f1": 31.57,
+    "robometer_ok": false,
+    "robometer_f1_range_from_rounded_PR": [
+     31.5,
+     31.63
+    ],
+    "robometer_in_range": true
+   },
+   "Object": {
+    "qwen_f1": 91.2,
+    "qwen_ok": true,
+    "qwen_f1_range_from_rounded_PR": [
+     91.15,
+     91.25
+    ],
+    "qwen_in_range": true,
+    "robometer_f1": 94.55,
+    "robometer_ok": false,
+    "robometer_f1_range_from_rounded_PR": [
+     94.5,
+     94.6
+    ],
+    "robometer_in_range": true
+   },
+   "Goal": {
+    "qwen_f1": 34.98,
+    "qwen_ok": true,
+    "qwen_f1_range_from_rounded_PR": [
+     34.92,
+     35.03
+    ],
+    "qwen_in_range": true,
+    "robometer_f1": 13.45,
+    "robometer_ok": true,
+    "robometer_f1_range_from_rounded_PR": [
+     13.38,
+     13.51
+    ],
+    "robometer_in_range": true
+   },
+   "Long": {
+    "qwen_f1": 71.98,
+    "qwen_ok": true,
+    "qwen_f1_range_from_rounded_PR": [
+     71.93,
+     72.04
+    ],
+    "qwen_in_range": true,
+    "robometer_f1": 62.27,
+    "robometer_ok": false,
+    "robometer_f1_range_from_rounded_PR": [
+     62.22,
+     62.32
+    ],
+    "robometer_in_range": true
+   }
+  },
+  "implied": {
+   "Spatial": {
+    "qwen|base=0.3": {
+     "FPR": 0.057,
+     "TPR": 0.8,
+     "slope_R_minus_FPR": 0.743
+    },
+    "robometer|base=0.3": {
+     "FPR": 0.031,
+     "TPR": 0.201,
+     "slope_R_minus_FPR": 0.17
+    },
+    "qwen|base=0.5": {
+     "FPR": 0.132,
+     "TPR": 0.8,
+     "slope_R_minus_FPR": 0.668
+    },
+    "robometer|base=0.5": {
+     "FPR": 0.072,
+     "TPR": 0.201,
+     "slope_R_minus_FPR": 0.129
+    }
+   },
+   "Object": {
+    "qwen|base=0.3": {
+     "FPR": 0.041,
+     "TPR": 0.9179999999999999,
+     "slope_R_minus_FPR": 0.877
+    },
+    "robometer|base=0.3": {
+     "FPR": 0.025,
+     "TPR": 0.948,
+     "slope_R_minus_FPR": 0.923
+    },
+    "qwen|base=0.5": {
+     "FPR": 0.095,
+     "TPR": 0.9179999999999999,
+     "slope_R_minus_FPR": 0.823
+    },
+    "robometer|base=0.5": {
+     "FPR": 0.057,
+     "TPR": 0.948,
+     "slope_R_minus_FPR": 0.891
+    }
+   },
+   "Goal": {
+    "qwen|base=0.3": {
+     "FPR": 0.067,
+     "TPR": 0.245,
+     "slope_R_minus_FPR": 0.178
+    },
+    "robometer|base=0.3": {
+     "FPR": 0.101,
+     "TPR": 0.08900000000000001,
+     "slope_R_minus_FPR": -0.012
+    },
+    "qwen|base=0.5": {
+     "FPR": 0.156,
+     "TPR": 0.245,
+     "slope_R_minus_FPR": 0.089
+    },
+    "robometer|base=0.5": {
+     "FPR": 0.235,
+     "TPR": 0.08900000000000001,
+     "slope_R_minus_FPR": -0.146
+    }
+   },
+   "Long": {
+    "qwen|base=0.3": {
+     "FPR": 0.225,
+     "TPR": 0.858,
+     "slope_R_minus_FPR": 0.633
+    },
+    "robometer|base=0.3": {
+     "FPR": 0.272,
+     "TPR": 0.7390000000000001,
+     "slope_R_minus_FPR": 0.467
+    },
+    "qwen|base=0.5": {
+     "FPR": 0.526,
+     "TPR": 0.858,
+     "slope_R_minus_FPR": 0.332
+    },
+    "robometer|base=0.5": {
+     "FPR": 0.635,
+     "TPR": 0.7390000000000001,
+     "slope_R_minus_FPR": 0.104
+    }
+   }
+  },
+  "note": "FPR = b R (1 - P) / (P (1 - b)), b는 오프라인 데이터의 성공 비율(논문에 없음, 0.3과 0.5 가정). 보상 기대값 E[r] = FPR + (TPR - FPR) s 이므로 정책 성공률 s에 대한 기울기가 TPR - FPR.",
+  "robometer_lower_f1_suites": [
+   "Spatial",
+   "Goal",
+   "Long"
+  ]
+ },
+ "table1": {
+  "idft_beats_wovr_cells": "16/16",
+  "long_zero_shot_beats_wovr": {
+   "PSNR": true,
+   "SSIM": true,
+   "LPIPS": true,
+   "FVD": true,
+   "LPIPS_gap": 0.01
+  },
+  "cells": [
+   {
+    "cell": "Spatial/Zero-Shot",
+    "FVD": 92.29,
+    "PSNR": 19.17,
+    "rl_gain_pp": 11.2
+   },
+   {
+    "cell": "Spatial/Co-Train",
+    "FVD": 60.76,
+    "PSNR": 21.34,
+    "rl_gain_pp": 18.6
+   },
+   {
+    "cell": "Spatial/ID-FT",
+    "FVD": 23.52,
+    "PSNR": 24.99,
+    "rl_gain_pp": 27.4
+   },
+   {
+    "cell": "Spatial/WoVR",
+    "FVD": 45.39,
+    "PSNR": 22.8,
+    "rl_gain_pp": 27.0
+   },
+   {
+    "cell": "Object/Zero-Shot",
+    "FVD": 233.29,
+    "PSNR": 19.36,
+    "rl_gain_pp": 0.8
+   },
+   {
+    "cell": "Object/Co-Train",
+    "FVD": 114.06,
+    "PSNR": 19.94,
+    "rl_gain_pp": 13.8
+   },
+   {
+    "cell": "Object/ID-FT",
+    "FVD": 26.82,
+    "PSNR": 25.91,
+    "rl_gain_pp": 33.4
+   },
+   {
+    "cell": "Object/WoVR",
+    "FVD": 92.11,
+    "PSNR": 22.73,
+    "rl_gain_pp": 25.2
+   },
+   {
+    "cell": "Goal/Zero-Shot",
+    "FVD": 89.83,
+    "PSNR": 19.5,
+    "rl_gain_pp": 8.0
+   },
+   {
+    "cell": "Goal/Co-Train",
+    "FVD": 50.33,
+    "PSNR": 21.94,
+    "rl_gain_pp": 6.2
+   },
+   {
+    "cell": "Goal/ID-FT",
+    "FVD": 21.65,
+    "PSNR": 25.33,
+    "rl_gain_pp": 11.2
+   },
+   {
+    "cell": "Goal/WoVR",
+    "FVD": 41.78,
+    "PSNR": 22.92,
+    "rl_gain_pp": 14.2
+   },
+   {
+    "cell": "Long/Zero-Shot",
+    "FVD": 56.43,
+    "PSNR": 19.14,
+    "rl_gain_pp": 15.6
+   },
+   {
+    "cell": "Long/Co-Train",
+    "FVD": 44.48,
+    "PSNR": 19.6,
+    "rl_gain_pp": 16.4
+   },
+   {
+    "cell": "Long/ID-FT",
+    "FVD": 38.84,
+    "PSNR": 20.32,
+    "rl_gain_pp": 18.4
+   },
+   {
+    "cell": "Long/WoVR",
+    "FVD": 80.52,
+    "PSNR": 18.03,
+    "rl_gain_pp": 3.8
+   }
+  ],
+  "spearman_fvd_vs_gain_16": {
+   "rho": -0.496,
+   "p": 0.05073
+  },
+  "spearman_psnr_vs_gain_16": {
+   "rho": 0.5975,
+   "p": 0.01452
+  },
+  "within_suite": {
+   "Spatial": {
+    "fvd_best_to_worst": [
+     "ID-FT",
+     "WoVR",
+     "Co-Train",
+     "Zero-Shot"
+    ],
+    "rl_best_to_worst": [
+     "ID-FT",
+     "WoVR",
+     "Co-Train",
+     "Zero-Shot"
+    ],
+    "ours_rl_monotone_zero_co_id": true,
+    "ours_rl": [
+     65.8,
+     73.2,
+     82.0
+    ],
+    "spearman_4wm": 1.0
+   },
+   "Object": {
+    "fvd_best_to_worst": [
+     "ID-FT",
+     "WoVR",
+     "Co-Train",
+     "Zero-Shot"
+    ],
+    "rl_best_to_worst": [
+     "ID-FT",
+     "WoVR",
+     "Co-Train",
+     "Zero-Shot"
+    ],
+    "ours_rl_monotone_zero_co_id": true,
+    "ours_rl": [
+     47.2,
+     60.2,
+     79.8
+    ],
+    "spearman_4wm": 1.0
+   },
+   "Goal": {
+    "fvd_best_to_worst": [
+     "ID-FT",
+     "WoVR",
+     "Co-Train",
+     "Zero-Shot"
+    ],
+    "rl_best_to_worst": [
+     "WoVR",
+     "ID-FT",
+     "Zero-Shot",
+     "Co-Train"
+    ],
+    "ours_rl_monotone_zero_co_id": false,
+    "ours_rl": [
+     60.2,
+     58.4,
+     63.4
+    ],
+    "spearman_4wm": 0.6
+   },
+   "Long": {
+    "fvd_best_to_worst": [
+     "ID-FT",
+     "Co-Train",
+     "Zero-Shot",
+     "WoVR"
+    ],
+    "rl_best_to_worst": [
+     "ID-FT",
+     "Co-Train",
+     "Zero-Shot",
+     "WoVR"
+    ],
+    "ours_rl_monotone_zero_co_id": true,
+    "ours_rl": [
+     35.8,
+     36.6,
+     38.6
+    ],
+    "spearman_4wm": 1.0
+   }
+  },
+  "goal_zero_vs_cotrain_rl_fisher_p": 0.6066
+ },
+ "appA2_std_scaling": {
+  "G": 8,
+  "rows": {
+   "flagged=0": {
+    "pop_std_ratio_full_over_reliable": 1.0,
+    "adv_scale_pop": 1.0,
+    "adv_scale_sample_std": 1.0
+   },
+   "flagged=1": {
+    "pop_std_ratio_full_over_reliable": 0.9354,
+    "adv_scale_pop": 1.069,
+    "adv_scale_sample_std": 1.0801
+   },
+   "flagged=2": {
+    "pop_std_ratio_full_over_reliable": 0.866,
+    "adv_scale_pop": 1.1547,
+    "adv_scale_sample_std": 1.1832
+   }
+  },
+  "note": "표시된 보상을 남은 평균으로 바꾸고 8개 전체로 표준편차를 내면 이점이 묶음마다 다른 배율로 커짐(표시 수에 따라 1.00-1.18)."
+ },
+ "appA5_vote_threshold": {
+  "per_vote_positive_prob_q": {
+   "0.1": {
+    ">=3/5": 0.0086,
+    ">=4/5": 0.0005,
+    ">=5/5": 0.0
+   },
+   "0.2": {
+    ">=3/5": 0.0579,
+    ">=4/5": 0.0067,
+    ">=5/5": 0.0003
+   },
+   "0.3": {
+    ">=3/5": 0.1631,
+    ">=4/5": 0.0308,
+    ">=5/5": 0.0024
+   },
+   "0.5": {
+    ">=3/5": 0.5,
+    ">=4/5": 0.1875,
+    ">=5/5": 0.0312
+   },
+   "0.7": {
+    ">=3/5": 0.8369,
+    ">=4/5": 0.5282,
+    ">=5/5": 0.1681
+   },
+   "0.8": {
+    ">=3/5": 0.9421,
+    ">=4/5": 0.7373,
+    ">=5/5": 0.3277
+   },
+   "0.9": {
+    ">=3/5": 0.9914,
+    ">=4/5": 0.9185,
+    ">=5/5": 0.5905
+   }
+  },
+  "note": "온도 0.7로 5번 뽑아 4표 이상이면 성공. 한 번 뽑을 때 성공이라 할 확률 q에서 최종 성공 판정 확률."
+ },
+ "appC3_overhead": {
+  "overhead_x": 1.3,
+  "implied_fraction_regenerated": 0.3,
+  "note": "두 번째 생성이 성공 판정 rollout에만 일어나고 생성 비용이 같다면 1.3배는 rollout의 약 30%가 첫 판정에서 성공이라는 뜻(VLM 판정 시간 제외 가정)."
+ },
+ "libero_overlap": {
+  "object_nouns_in_libero90": {
+   "alphabet_soup": {
+    "n_tasks": 3,
+    "basket_tasks": 2
+   },
+   "cream_cheese": {
+    "n_tasks": 2,
+    "basket_tasks": 1
+   },
+   "salad_dressing": {
+    "n_tasks": 1,
+    "basket_tasks": 0
+   },
+   "bbq_sauce": {
+    "n_tasks": 0,
+    "basket_tasks": 0
+   },
+   "ketchup": {
+    "n_tasks": 3,
+    "basket_tasks": 1
+   },
+   "tomato_sauce": {
+    "n_tasks": 3,
+    "basket_tasks": 2
+   },
+   "butter": {
+    "n_tasks": 4,
+    "basket_tasks": 1
+   },
+   "milk": {
+    "n_tasks": 1,
+    "basket_tasks": 1
+   },
+   "chocolate_pudding": {
+    "n_tasks": 4,
+    "basket_tasks": 0
+   },
+   "orange_juice": {
+    "n_tasks": 1,
+    "basket_tasks": 1
+   }
+  },
+  "best_match": {
+   "Spatial": {
+    "rows": [
+     {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.375
+     },
+     {
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.375
+     },
+     {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.333
+     },
+     {
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.375
+     },
+     {
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet",
+      "jaccard": 0.5
+     },
+     {
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.333
+     },
+     {
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.375
+     }
+    ],
+    "median_jaccard": 0.375
+   },
+   "Object": {
+    "rows": [
+     {
+      "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket",
+      "jaccard": 0.667
+     },
+     {
+      "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket",
+      "jaccard": 0.571
+     },
+     {
+      "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_ketchup_and_put_it_in_the_basket",
+      "jaccard": 0.6
+     },
+     {
+      "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket",
+      "jaccard": 0.667
+     },
+     {
+      "task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE2_pick_up_the_butter_and_put_it_in_the_basket",
+      "jaccard": 0.6
+     },
+     {
+      "task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket",
+      "jaccard": 0.6
+     },
+     {
+      "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE4_pick_up_the_chocolate_pudding_and_put_it_in_the_tray",
+      "jaccard": 0.429
+     },
+     {
+      "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket",
+      "jaccard": 0.667
+     }
+    ],
+    "median_jaccard": 0.6
+   },
+   "Goal": {
+    "rows": [
+     {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "best_libero90": "KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet",
+      "jaccard": 0.6
+     },
+     {
+      "task": "put_the_bowl_on_the_stove",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.4
+     },
+     {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "best_libero90": "KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet",
+      "jaccard": 0.571
+     },
+     {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "best_libero90": "KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet_and_put_the_bowl_in_it",
+      "jaccard": 0.833
+     },
+     {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_top_of_the_cabinet",
+      "jaccard": 0.8
+     },
+     {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "best_libero90": "KITCHEN_SCENE2_put_the_black_bowl_at_the_front_on_the_plate",
+      "jaccard": 0.25
+     },
+     {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "best_libero90": "LIVING_ROOM_SCENE3_pick_up_the_cream_cheese_and_put_it_in_the_tray",
+      "jaccard": 0.5
+     },
+     {
+      "task": "turn_on_the_stove",
+      "best_libero90": "KITCHEN_SCENE3_turn_on_the_stove",
+      "jaccard": 1.0
+     },
+     {
+      "task": "put_the_bowl_on_the_plate",
+      "best_libero90": "KITCHEN_SCENE1_put_the_black_bowl_on_the_plate",
+      "jaccard": 0.75
+     },
+     {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "best_libero90": "KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack",
+      "jaccard": 1.0
+     }
+    ],
+    "median_jaccard": 0.675
+   },
+   "Long": {
+    "rows": [
+     {
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket",
+      "jaccard": 0.571
+     },
+     {
+      "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket",
+      "jaccard": 0.714
+     },
+     {
+      "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "best_libero90": "KITCHEN_SCENE3_put_the_moka_pot_on_the_stove",
+      "jaccard": 0.8
+     },
+     {
+      "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "best_libero90": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet",
+      "jaccard": 0.857
+     },
+     {
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "best_libero90": "LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate",
+      "jaccard": 0.857
+     },
+     {
+      "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "best_libero90": "STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "jaccard": 1.0
+     },
+     {
+      "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "best_libero90": "LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "jaccard": 0.714
+     },
+     {
+      "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "best_libero90": "LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket",
+      "jaccard": 0.625
+     },
+     {
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "best_libero90": "KITCHEN_SCENE3_put_the_moka_pot_on_the_stove",
+      "jaccard": 0.6
+     },
+     {
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "best_libero90": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug",
+      "jaccard": 0.571
+     }
+    ],
+    "median_jaccard": 0.714
+   }
+  },
+  "scenes_long_in_libero90": {
+   "LIVING_ROOM_SCENE2": true,
+   "KITCHEN_SCENE3": true,
+   "KITCHEN_SCENE4": true,
+   "LIVING_ROOM_SCENE5": true,
+   "STUDY_SCENE1": true,
+   "LIVING_ROOM_SCENE6": true,
+   "LIVING_ROOM_SCENE1": true,
+   "KITCHEN_SCENE8": true,
+   "KITCHEN_SCENE6": true
+  },
+  "object_suite_objects_present": 9,
+  "object_suite_same_basket_template": 7,
+  "long_scenes_present": "9/9",
+  "note": "이름 기준 비교다. 장면 배치·물체 모델(asset)·카메라가 같은지는 이름으로 알 수 없다. Object 스위트는 LIBERO-90과 다른 장면에서 물체를 바구니에 넣는다."
+ }
+}
