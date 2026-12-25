@@ -1,0 +1,679 @@
+{
+ "table5_mse_reduction": {
+  "per_task": {
+   "Square": {
+    "n_episodes": 50,
+    "feedback_vs_base_pct": 73.33,
+    "rollout_vs_base_pct": 4.76
+   },
+   "Tool-Hang": {
+    "n_episodes": 50,
+    "feedback_vs_base_pct": 36.03,
+    "rollout_vs_base_pct": -22.57
+   },
+   "Transport": {
+    "n_episodes": 50,
+    "feedback_vs_base_pct": 35.8,
+    "rollout_vs_base_pct": 19.01
+   },
+   "Kitchen-S3": {
+    "n_episodes": 44,
+    "feedback_vs_base_pct": 14.52,
+    "rollout_vs_base_pct": -11.7
+   },
+   "Kitchen-S6": {
+    "n_episodes": 42,
+    "feedback_vs_base_pct": 25.34,
+    "rollout_vs_base_pct": 2.51
+   },
+   "Kitchen-S8": {
+    "n_episodes": 34,
+    "feedback_vs_base_pct": 16.06,
+    "rollout_vs_base_pct": 6.62
+   },
+   "LivingRoom-S6": {
+    "n_episodes": 42,
+    "feedback_vs_base_pct": 21.68,
+    "rollout_vs_base_pct": 10.73
+   },
+   "Peach-P&P": {
+    "n_episodes": 20,
+    "feedback_vs_base_pct": 65.37,
+    "rollout_vs_base_pct": null
+   },
+   "Drawer-Open": {
+    "n_episodes": 20,
+    "feedback_vs_base_pct": 76.39,
+    "rollout_vs_base_pct": null
+   }
+  },
+  "max_task": "Drawer-Open",
+  "mean_all9_pct": 40.5,
+  "median_all9_pct": 35.8,
+  "mean_sim7_pct": 31.82,
+  "mean_libero4_pct": 19.4,
+  "min_task": "Kitchen-S3",
+  "note": "본문 73.3%(Square), 65.4%/76.4%(Peach/Drawer) 재현. 표 3 로봇 초기 상태 MSE 감소 19.4%는 LIBERO 4과제 감소율의 단순 평균과 같다."
+ },
+ "table1_average": {
+  "recomputed": {
+   "Base": 0.4029,
+   "Mixed BC": 0.3243,
+   "Filtered BC": 0.3614,
+   "Std. Guid.": 0.4286,
+   "Rollout Guid.": 0.4471,
+   "Ours": 0.5229
+  },
+  "reported": {
+   "Base": 0.4,
+   "Mixed BC": 0.32,
+   "Filtered BC": 0.36,
+   "Std. Guid.": 0.43,
+   "Rollout Guid.": 0.45,
+   "Ours": 0.52
+  },
+  "ours_over_base_relative": 0.2978,
+  "note": "v1 초록의 'OOD 성공률 30% 향상'은 평균 0.5229/0.4029-1=0.298(상대 향상)이다. v2 초록에서는 빠졌다."
+ },
+ "table1_integer_check": {
+  "assumption": "Robomimic n=50(코드 configs/eval n_test=50, 표 5 n=50), LIBERO n=변형 수 44/42/34/42(부록 C, eval_libero_plus.py 한 변형 한 에피소드)",
+  "not_attainable": {
+   "Tool-Hang": [
+    "Base",
+    "Rollout Guid."
+   ],
+   "Kitchen-S6": [
+    "Filtered BC"
+   ],
+   "Kitchen-S8": [
+    "Mixed BC"
+   ]
+  },
+  "tool_hang_compatible_n_20_200": [
+   59,
+   74,
+   77,
+   78,
+   80,
+   81,
+   85,
+   88,
+   90,
+   91,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103
+  ]
+ },
+ "table1_tests": {
+  "Base": {
+   "per_task": {
+    "Square": {
+     "ours": "23/50",
+     "Base": "18/50",
+     "p": 0.4162,
+     "p_holm7": 1.0
+    },
+    "Tool-Hang": {
+     "ours": "18/50",
+     "Base": "14/50",
+     "p": 0.5205,
+     "p_holm7": 1.0
+    },
+    "Transport": {
+     "ours": "30/50",
+     "Base": "17/50",
+     "p": 0.0158,
+     "p_holm7": 0.1104
+    },
+    "Kitchen-S3": {
+     "ours": "30/44",
+     "Base": "24/44",
+     "p": 0.2736,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S6": {
+     "ours": "23/42",
+     "Base": "19/42",
+     "p": 0.513,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S8": {
+     "ours": "22/34",
+     "Base": "20/34",
+     "p": 0.8032,
+     "p_holm7": 1.0
+    },
+    "LR-S6": {
+     "ours": "15/42",
+     "Base": "11/42",
+     "p": 0.4794,
+     "p_holm7": 1.0
+    }
+   },
+   "pooled": "161/312 vs 123/312",
+   "pooled_rates": [
+    0.516,
+    0.3942
+   ],
+   "cmh_chi2": 9.73,
+   "cmh_p": 0.00181,
+   "n_tasks_p_lt_0.05_raw": 1,
+   "n_tasks_p_lt_0.05_holm": 0
+  },
+  "Std. Guid.": {
+   "per_task": {
+    "Square": {
+     "ours": "23/50",
+     "Std. Guid.": "20/50",
+     "p": 0.6865,
+     "p_holm7": 1.0
+    },
+    "Tool-Hang": {
+     "ours": "18/50",
+     "Std. Guid.": "11/50",
+     "p": 0.1856,
+     "p_holm7": 1.0
+    },
+    "Transport": {
+     "ours": "30/50",
+     "Std. Guid.": "23/50",
+     "p": 0.2292,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S3": {
+     "ours": "30/44",
+     "Std. Guid.": "27/44",
+     "p": 0.6557,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S6": {
+     "ours": "23/42",
+     "Std. Guid.": "20/42",
+     "p": 0.6627,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S8": {
+     "ours": "22/34",
+     "Std. Guid.": "21/34",
+     "p": 1.0,
+     "p_holm7": 1.0
+    },
+    "LR-S6": {
+     "ours": "15/42",
+     "Std. Guid.": "9/42",
+     "p": 0.2269,
+     "p_holm7": 1.0
+    }
+   },
+   "pooled": "161/312 vs 131/312",
+   "pooled_rates": [
+    0.516,
+    0.4199
+   ],
+   "cmh_chi2": 6.179,
+   "cmh_p": 0.01293,
+   "n_tasks_p_lt_0.05_raw": 0,
+   "n_tasks_p_lt_0.05_holm": 0
+  },
+  "Rollout Guid.": {
+   "per_task": {
+    "Square": {
+     "ours": "23/50",
+     "Rollout Guid.": "22/50",
+     "p": 1.0,
+     "p_holm7": 1.0
+    },
+    "Tool-Hang": {
+     "ours": "18/50",
+     "Rollout Guid.": "16/50",
+     "p": 0.833,
+     "p_holm7": 1.0
+    },
+    "Transport": {
+     "ours": "30/50",
+     "Rollout Guid.": "26/50",
+     "p": 0.5459,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S3": {
+     "ours": "30/44",
+     "Rollout Guid.": "22/44",
+     "p": 0.1286,
+     "p_holm7": 0.9001
+    },
+    "Kitchen-S6": {
+     "ours": "23/42",
+     "Rollout Guid.": "21/42",
+     "p": 0.8272,
+     "p_holm7": 1.0
+    },
+    "Kitchen-S8": {
+     "ours": "22/34",
+     "Rollout Guid.": "21/34",
+     "p": 1.0,
+     "p_holm7": 1.0
+    },
+    "LR-S6": {
+     "ours": "15/42",
+     "Rollout Guid.": "10/42",
+     "p": 0.34,
+     "p_holm7": 1.0
+    }
+   },
+   "pooled": "161/312 vs 138/312",
+   "pooled_rates": [
+    0.516,
+    0.4423
+   ],
+   "cmh_chi2": 3.548,
+   "cmh_p": 0.05961,
+   "n_tasks_p_lt_0.05_raw": 0,
+   "n_tasks_p_lt_0.05_holm": 0
+  }
+ },
+ "table2_ablation": {
+  "assumption": "n=50 에피소드(코드 n_test=50)",
+  "per_task": {
+   "Square": {
+    "feedback_minus_stdguid_pp": 0.0,
+    "actionaware_minus_feedback_pp": 6.0,
+    "p_fisher_actionaware_vs_feedback_n50": 0.6865,
+    "p_fisher_feedback_vs_stdguid_n50": 1.0
+   },
+   "Transport": {
+    "feedback_minus_stdguid_pp": 8.0,
+    "actionaware_minus_feedback_pp": 6.0,
+    "p_fisher_actionaware_vs_feedback_n50": 0.6865,
+    "p_fisher_feedback_vs_stdguid_n50": 0.5487
+   },
+   "Tool-Hang": {
+    "feedback_minus_stdguid_pp": 10.0,
+    "actionaware_minus_feedback_pp": 4.0,
+    "p_fisher_actionaware_vs_feedback_n50": 0.833,
+    "p_fisher_feedback_vs_stdguid_n50": 0.3678
+   }
+  },
+  "note": "표 1 Std. Guid.(피드백 없음)와 표 2 +Feedback WM을 견주면 Square는 0.40 대 0.40으로 같다."
+ },
+ "table6_table3": {
+  "ours_ge_base_settings": "18/20",
+  "settings_ours_lt_base": [
+   "Lighting K-S3",
+   "Background textures K-S3"
+  ],
+  "robot_init_pooled": {
+   "base": "74/162 = 45.68%",
+   "ours": "90/162 = 55.56%",
+   "cmh_chi2": 3.332,
+   "cmh_p": 0.0679,
+   "fisher_pooled_p": 0.0954
+  },
+  "per_category": {
+   "Robot initial states": {
+    "unweighted_mean_base_pct": 46.25,
+    "unweighted_mean_ours_pct": 56.0,
+    "reported_pooled_base_pct": 45.7,
+    "reported_pooled_ours_pct": 55.6,
+    "reported_delta_pp": 9.9,
+    "n_count_combinations_20_100": 5006,
+    "total_trials_range": [
+     151,
+     387
+    ],
+    "reported_mse_reduction_pct": 19.4
+   },
+   "Lighting": {
+    "unweighted_mean_base_pct": 42.75,
+    "unweighted_mean_ours_pct": 49.0,
+    "reported_pooled_base_pct": 42.2,
+    "reported_pooled_ours_pct": 46.7,
+    "reported_delta_pp": 4.5,
+    "n_count_combinations_20_100": 368,
+    "total_trials_range": [
+     135,
+     334
+    ],
+    "reported_mse_reduction_pct": 47.8
+   },
+   "Background textures": {
+    "unweighted_mean_base_pct": 60.0,
+    "unweighted_mean_ours_pct": 66.0,
+    "reported_pooled_base_pct": 59.5,
+    "reported_pooled_ours_pct": 64.9,
+    "reported_delta_pp": 5.4,
+    "n_count_combinations_20_100": 443,
+    "total_trials_range": [
+     131,
+     353
+    ],
+    "reported_mse_reduction_pct": 42.2
+   },
+   "Object layout": {
+    "unweighted_mean_base_pct": 66.5,
+    "unweighted_mean_ours_pct": 75.0,
+    "reported_pooled_base_pct": 67.2,
+    "reported_pooled_ours_pct": 75.2,
+    "reported_delta_pp": 8.0,
+    "n_count_combinations_20_100": 1699,
+    "total_trials_range": [
+     125,
+     387
+    ],
+    "reported_mse_reduction_pct": 12.3
+   },
+   "Sensor noise": {
+    "unweighted_mean_base_pct": 81.25,
+    "unweighted_mean_ours_pct": 86.25,
+    "reported_pooled_base_pct": 81.8,
+    "reported_pooled_ours_pct": 86.6,
+    "reported_delta_pp": 4.8,
+    "n_count_combinations_20_100": 8368,
+    "total_trials_range": [
+     187,
+     380
+    ],
+    "reported_mse_reduction_pct": 6.8
+   }
+  },
+  "robot_init_mse_check": {
+   "mean_of_4_task_reductions_from_table5": 19.4,
+   "table3_reported": 19.4
+  },
+  "assumption": "로봇 초기 상태 외 네 범주는 과제별 시행 수가 논문에 없어 n=20..100 범위에서 표 6 반올림과 표 3 풀링을 함께 만족하는 조합을 셌다."
+ },
+ "table6_sensitivity_n40": {
+  "assumption": "과제당 n=40 가정(논문에 없음)",
+  "per_category": {
+   "Lighting": {
+    "cmh_p_n40_each": 0.1965
+   },
+   "Background textures": {
+    "cmh_p_n40_each": 0.2045
+   },
+   "Object layout": {
+    "cmh_p_n40_each": 0.0785
+   },
+   "Sensor noise": {
+    "cmh_p_n40_each": 0.2032
+   }
+  }
+ },
+ "real_world": {
+  "Peach-P&P ID": {
+   "base": "18/20",
+   "ours": "19/20",
+   "wilson_base": [
+    0.699,
+    0.9721
+   ],
+   "wilson_ours": [
+    0.7639,
+    0.9911
+   ],
+   "fisher_p": 1.0,
+   "p_holm4": 1.0
+  },
+  "Peach-P&P OOD": {
+   "base": "8/20",
+   "ours": "16/20",
+   "wilson_base": [
+    0.2188,
+    0.6134
+   ],
+   "wilson_ours": [
+    0.584,
+    0.9193
+   ],
+   "fisher_p": 0.0225,
+   "p_holm4": 0.0674
+  },
+  "Drawer-Open ID": {
+   "base": "14/20",
+   "ours": "15/20",
+   "wilson_base": [
+    0.481,
+    0.8545
+   ],
+   "wilson_ours": [
+    0.5313,
+    0.8881
+   ],
+   "fisher_p": 1.0,
+   "p_holm4": 1.0
+  },
+  "Drawer-Open OOD": {
+   "base": "4/20",
+   "ours": "14/20",
+   "wilson_base": [
+    0.0807,
+    0.416
+   ],
+   "wilson_ours": [
+    0.481,
+    0.8545
+   ],
+   "fisher_p": 0.0036,
+   "p_holm4": 0.0146
+  }
+ },
+ "fast_wam_joint": {
+  "ID": {
+   "gains": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "recomputed_pct": [
+    4.85,
+    6.43,
+    7.73
+   ],
+   "reported_pct": [
+    4.9,
+    6.4,
+    7.8
+   ],
+   "max_pct_within_rounding_at_0.5": 7.79
+  },
+  "OOD": {
+   "gains": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "recomputed_pct": [
+    10.22,
+    13.9,
+    18.28
+   ],
+   "reported_pct": [
+    10.2,
+    13.9,
+    18.3
+   ],
+   "max_pct_within_rounding_at_0.5": 18.31
+  },
+  "policy": {
+   "n_assumed": 393,
+   "base": "303/393",
+   "ours": "320/393",
+   "wilson_base": [
+    0.7269,
+    0.8098
+   ],
+   "wilson_ours": [
+    0.7728,
+    0.8496
+   ],
+   "fisher_p_unpaired": 0.1591,
+   "assumption": "393 변형 각 1회(부록 J의 OOD 예측 평가가 393 에피소드). 쌍체 McNemar는 불일치 쌍 수가 논문에 없어 계산하지 못함.",
+   "mcnemar_best_case_p": 1.5e-05
+  },
+  "note": "부록 J의 피드백은 b <- 0.7b + 0.3(G-F), F_fb = F + kappa*b 형식이다. 그림 6의 gain은 kappa이며 식 (10)-(11)의 l과 다른 양이다.",
+  "fast_wam_paper_libero_long": "Fast-WAM 원논문 표 2의 Fast-WAM-Joint LIBERO-Long 484/500=96.8%"
+ },
+ "table7_ratio": {
+  "square_shuffled_over_correct": 20.94,
+  "transport_shuffled_over_correct": 36.56,
+  "square_persistence_over_correct": 11.88,
+  "transport_persistence_over_correct": 12.96
+ },
+ "table10": {
+  "Kitchen-S3": {
+   "ours_vs_base_pct": 31.15,
+   "ours_vs_kf_pct": 8.45,
+   "kf_vs_base_pct": 24.8,
+   "table5_reduction_same_task_pct": 14.52,
+   "table10_base_over_table5_base": 2.91
+  },
+  "Kitchen-S6": {
+   "ours_vs_base_pct": 57.11,
+   "ours_vs_kf_pct": 21.59,
+   "kf_vs_base_pct": 45.29,
+   "table5_reduction_same_task_pct": 25.34,
+   "table10_base_over_table5_base": 3.54
+  },
+  "LivingRoom-S6": {
+   "ours_vs_base_pct": 41.1,
+   "ours_vs_kf_pct": 11.59,
+   "kf_vs_base_pct": 33.38,
+   "table5_reduction_same_task_pct": 21.68,
+   "table10_base_over_table5_base": 2.24
+  }
+ },
+ "table12_gain": {
+  "best_l_per_task": {
+   "Kitchen-S3": 0.3,
+   "Kitchen-S6": 0.2,
+   "Kitchen-S8": 0.1,
+   "LR-S6": 0.3
+  },
+  "paper_appM_used": {
+   "Kitchen-S3": 0.05,
+   "Kitchen-S6": 0.5,
+   "Kitchen-S8": 0.05,
+   "LR-S6": 0.1
+  },
+  "code_config_l": {
+   "Kitchen-S3": 0.0666667,
+   "Kitchen-S6": 0.6666667,
+   "Kitchen-S8": 0.0666667,
+   "LR-S6": 0.1333333
+  },
+  "code_dt_times_l": {
+   "Kitchen-S3": 0.05,
+   "Kitchen-S6": 0.5,
+   "Kitchen-S8": 0.05,
+   "LR-S6": 0.1
+  },
+  "paper_used_in_grid": {
+   "Kitchen-S3": false,
+   "Kitchen-S6": true,
+   "Kitchen-S8": false,
+   "LR-S6": true
+  },
+  "table12_at_used_gain": {
+   "Kitchen-S3": null,
+   "Kitchen-S6": 19.9,
+   "Kitchen-S8": null,
+   "LR-S6": 19.9
+  },
+  "table5_reduction": {
+   "Kitchen-S3": 14.52,
+   "Kitchen-S6": 25.34,
+   "Kitchen-S8": 16.06,
+   "LR-S6": 21.68
+  },
+  "dt_l_at_l1": 0.75,
+  "robomimic_code": {
+   "Square": {
+    "l": 0.5,
+    "dt": 0.4,
+    "dt_l": 0.2
+   },
+   "Tool-Hang": {
+    "l": 0.1,
+    "dt": 0.75,
+    "dt_l": 0.075
+   },
+   "Transport": {
+    "l": 0.5,
+    "dt": 0.75,
+    "dt_l": 0.375
+   }
+  },
+  "note": "부록 M의 LIBERO 이득 0.05/0.5/0.05/0.1은 코드 설정의 dt*l과 같고, Robomimic 0.5/0.1/0.5는 코드의 l과 같다."
+ },
+ "table13_beta": {
+  "per_task": {
+   "Kitchen-S8": {
+    "spread_pp": 4.0,
+    "attainable_with_n_variants": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "smallest_multiple_of_n_variants_fitting_all": null,
+    "table1_ours": 0.65
+   },
+   "Kitchen-S3": {
+    "spread_pp": 3.8,
+    "attainable_with_n_variants": [
+     false,
+     true,
+     false,
+     true
+    ],
+    "smallest_multiple_of_n_variants_fitting_all": 3,
+    "table1_ours": 0.68
+   }
+  },
+  "beta": [
+   0.2,
+   0.3,
+   0.7,
+   1.0
+  ],
+  "note": "코드 configs/eval의 LIBERO 설정은 use_action_aware: false, action_aware_beta: 0.0"
+ },
+ "fig13_cost": {
+  "sum_ms": 1025,
+  "pct_base": 47.3,
+  "pct_guid": 51.3,
+  "pct_feedback": 1.46,
+  "pct_two_modules_upper": 1.56
+ },
+ "bias_left_after_episode": {
+  "max_updates": {
+   "LIBERO (500 step / 15)": 33.3,
+   "Robomimic Square (600/8)": 75.0,
+   "Robomimic Tool-Hang/Transport (700/15)": 46.7
+  },
+  "remaining_fraction_of_constant_bias_after_33_updates": {
+   "Kitchen-S3/S8 0.05": 0.184,
+   "LR-S6 0.1": 0.031,
+   "Kitchen-S6 0.5": 0.0,
+   "Square 0.2": 0.001,
+   "Tool-Hang 0.075": 0.076,
+   "Transport 0.375": 0.0
+  },
+  "remaining_after_10_updates": {
+   "Kitchen-S3/S8 0.05": 0.599,
+   "LR-S6 0.1": 0.349,
+   "Kitchen-S6 0.5": 0.001,
+   "Square 0.2": 0.107,
+   "Tool-Hang 0.075": 0.459,
+   "Transport 0.375": 0.009
+  },
+  "note": "상수 잔차에서 보정되지 않고 남는 비율은 (1-dt*l)^t. 최대 스텝 기준 갱신 수이며 성공 에피소드는 더 짧다."
+ }
+}
