@@ -1,0 +1,6133 @@
+{
+ "config": {
+  "K": 4,
+  "nominal": [
+   [
+    -0.6000000238418579,
+    0.6000000238418579
+   ],
+   [
+    0.6000000238418579,
+    0.6000000238418579
+   ],
+   [
+    -0.6000000238418579,
+    -0.20000000298023224
+   ],
+   [
+    0.6000000238418579,
+    -0.20000000298023224
+   ]
+  ],
+  "s0": [
+   0.0,
+   -1.0
+  ],
+  "T": 8,
+  "width": 64,
+  "layers": 4,
+  "steps": 1500,
+  "batch": 512,
+  "lr": 0.003,
+  "sigmas": [
+   0.0,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "displacement": 0.35,
+  "radius": 0.12,
+  "n_eval_per_seed": 240,
+  "inject_layers": {
+   "first": 0,
+   "mid": 1,
+   "last": 3
+  },
+  "torch": "2.15.0",
+  "process": "single, CPU"
+ },
+ "summary": {
+  "bottleneck/sigma=0.0": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     51.5,
+     47.9,
+     55.2
+    ],
+    "cos_override_tieband_0.05": [
+     44.3,
+     40.7,
+     48.0
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.7,
+     99.0,
+     99.9
+    ],
+    "cos_override": [
+     48.2,
+     44.6,
+     51.8
+    ],
+    "cos_override_tieband_0.05": [
+     40.6,
+     37.0,
+     44.2
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     51.0,
+     47.3,
+     54.6
+    ],
+    "cos_override_tieband_0.05": [
+     43.9,
+     40.3,
+     47.5
+    ],
+    "n": 720
+   }
+  },
+  "bottleneck/sigma=0.02": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     9.3,
+     7.4,
+     11.6
+    ],
+    "object_now": [
+     14.9,
+     12.4,
+     17.6
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     75.8,
+     72.6,
+     78.8
+    ],
+    "cos_override": [
+     97.8,
+     96.4,
+     98.6
+    ],
+    "cos_override_tieband_0.05": [
+     79.2,
+     76.0,
+     82.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     98.9,
+     97.8,
+     99.4
+    ],
+    "other": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     70.7,
+     67.3,
+     73.9
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.0,
+     98.0,
+     99.5
+    ],
+    "cos_override": [
+     50.4,
+     46.8,
+     54.1
+    ],
+    "cos_override_tieband_0.05": [
+     41.8,
+     38.3,
+     45.4
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     70.7,
+     67.3,
+     73.9
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.3,
+     98.4,
+     99.7
+    ],
+    "cos_override": [
+     47.5,
+     43.9,
+     51.2
+    ],
+    "cos_override_tieband_0.05": [
+     39.2,
+     35.7,
+     42.8
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     70.7,
+     67.3,
+     73.9
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.9,
+     97.8,
+     99.4
+    ],
+    "cos_override": [
+     49.3,
+     45.7,
+     53.0
+    ],
+    "cos_override_tieband_0.05": [
+     42.6,
+     39.1,
+     46.3
+    ],
+    "n": 720
+   }
+  },
+  "bottleneck/sigma=0.05": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     89.7,
+     87.3,
+     91.7
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     10.3,
+     8.3,
+     12.7
+    ],
+    "cos_override": [
+     92.9,
+     90.8,
+     94.6
+    ],
+    "cos_override_tieband_0.05": [
+     80.8,
+     77.8,
+     83.5
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     69.9,
+     66.4,
+     73.1
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.4,
+     98.6,
+     99.8
+    ],
+    "cos_override": [
+     49.2,
+     45.5,
+     52.8
+    ],
+    "cos_override_tieband_0.05": [
+     42.1,
+     38.5,
+     45.7
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     69.9,
+     66.4,
+     73.1
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     47.4,
+     43.7,
+     51.0
+    ],
+    "cos_override_tieband_0.05": [
+     39.9,
+     36.3,
+     43.5
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     69.9,
+     66.4,
+     73.1
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     50.3,
+     46.6,
+     53.9
+    ],
+    "cos_override_tieband_0.05": [
+     43.8,
+     40.2,
+     47.4
+    ],
+    "n": 720
+   }
+  },
+  "bottleneck/sigma=0.1": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.3,
+     86.8,
+     91.4
+    ],
+    "cos_override_tieband_0.05": [
+     82.2,
+     79.3,
+     84.8
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     49.3,
+     45.7,
+     53.0
+    ],
+    "cos_override_tieband_0.05": [
+     42.1,
+     38.5,
+     45.7
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.6,
+     97.5,
+     99.2
+    ],
+    "cos_override": [
+     48.3,
+     44.7,
+     52.0
+    ],
+    "cos_override_tieband_0.05": [
+     40.8,
+     37.3,
+     44.5
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.0,
+     0.5,
+     2.0
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.9,
+     97.8,
+     99.4
+    ],
+    "cos_override": [
+     49.9,
+     46.2,
+     53.5
+    ],
+    "cos_override_tieband_0.05": [
+     45.1,
+     41.5,
+     48.8
+    ],
+    "n": 720
+   }
+  },
+  "bottleneck/sigma=0.2": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.3,
+     86.8,
+     91.4
+    ],
+    "cos_override_tieband_0.05": [
+     82.4,
+     79.4,
+     85.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "object_now": [
+     1.4,
+     0.8,
+     2.5
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.2,
+     96.9,
+     98.9
+    ],
+    "cos_override": [
+     48.9,
+     45.3,
+     52.5
+    ],
+    "cos_override_tieband_0.05": [
+     41.7,
+     38.1,
+     45.3
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "object_now": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     98.8,
+     97.6,
+     99.3
+    ],
+    "cos_override": [
+     47.9,
+     44.3,
+     51.6
+    ],
+    "cos_override_tieband_0.05": [
+     40.1,
+     36.6,
+     43.8
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "object_now": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.1,
+     96.8,
+     98.8
+    ],
+    "cos_override": [
+     49.2,
+     45.5,
+     52.8
+    ],
+    "cos_override_tieband_0.05": [
+     44.9,
+     41.3,
+     48.5
+    ],
+    "n": 720
+   }
+  },
+  "bottleneck/sigma=0.4": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.4,
+     87.0,
+     91.5
+    ],
+    "cos_override_tieband_0.05": [
+     82.5,
+     79.6,
+     85.1
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "object_now": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "destination": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "other": [
+     97.5,
+     96.1,
+     98.4
+    ],
+    "cos_override": [
+     47.8,
+     44.2,
+     51.4
+    ],
+    "cos_override_tieband_0.05": [
+     41.9,
+     38.4,
+     45.6
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "object_now": [
+     1.0,
+     0.5,
+     2.0
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.5,
+     97.3,
+     99.1
+    ],
+    "cos_override": [
+     48.9,
+     45.3,
+     52.5
+    ],
+    "cos_override_tieband_0.05": [
+     42.9,
+     39.3,
+     46.6
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     1.0,
+     0.5,
+     2.0
+    ],
+    "object_now": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     98.3,
+     97.1,
+     99.0
+    ],
+    "cos_override": [
+     49.6,
+     45.9,
+     53.2
+    ],
+    "cos_override_tieband_0.05": [
+     45.0,
+     41.4,
+     48.7
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.0": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.7,
+     99.0,
+     99.9
+    ],
+    "cos_override": [
+     50.8,
+     47.2,
+     54.5
+    ],
+    "cos_override_tieband_0.05": [
+     41.7,
+     38.1,
+     45.3
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.4,
+     98.6,
+     99.8
+    ],
+    "cos_override": [
+     48.5,
+     44.8,
+     52.1
+    ],
+    "cos_override_tieband_0.05": [
+     39.4,
+     35.9,
+     43.1
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.0,
+     0.5,
+     2.0
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.9,
+     97.8,
+     99.4
+    ],
+    "cos_override": [
+     49.9,
+     46.2,
+     53.5
+    ],
+    "cos_override_tieband_0.05": [
+     43.2,
+     39.6,
+     46.8
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.02": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     31.5,
+     28.2,
+     35.0
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     68.5,
+     65.0,
+     71.8
+    ],
+    "cos_override": [
+     96.1,
+     94.4,
+     97.3
+    ],
+    "cos_override_tieband_0.05": [
+     79.3,
+     76.2,
+     82.1
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     98.2,
+     96.9,
+     98.9
+    ],
+    "other": [
+     1.8,
+     1.1,
+     3.1
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     99.4,
+     98.6,
+     99.8
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     73.3,
+     70.0,
+     76.4
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     48.9,
+     45.3,
+     52.5
+    ],
+    "cos_override_tieband_0.05": [
+     41.9,
+     38.4,
+     45.6
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     74.6,
+     71.3,
+     77.6
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.3,
+     98.4,
+     99.7
+    ],
+    "cos_override": [
+     47.8,
+     44.2,
+     51.4
+    ],
+    "cos_override_tieband_0.05": [
+     39.3,
+     35.8,
+     42.9
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     73.5,
+     70.1,
+     76.6
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.8,
+     97.6,
+     99.3
+    ],
+    "cos_override": [
+     49.9,
+     46.2,
+     53.5
+    ],
+    "cos_override_tieband_0.05": [
+     41.8,
+     38.3,
+     45.4
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.05": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "cos_override": [
+     92.1,
+     89.9,
+     93.8
+    ],
+    "cos_override_tieband_0.05": [
+     81.8,
+     78.8,
+     84.5
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     92.6,
+     90.5,
+     94.3
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     7.4,
+     5.7,
+     9.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     71.1,
+     67.7,
+     74.3
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     99.9,
+     99.2,
+     100.0
+    ],
+    "cos_override": [
+     49.6,
+     45.9,
+     53.2
+    ],
+    "cos_override_tieband_0.05": [
+     40.8,
+     37.3,
+     44.5
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     70.3,
+     66.8,
+     73.5
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.2,
+     98.2,
+     99.6
+    ],
+    "cos_override": [
+     48.8,
+     45.1,
+     52.4
+    ],
+    "cos_override_tieband_0.05": [
+     40.6,
+     37.0,
+     44.2
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     67.4,
+     63.9,
+     70.7
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.2,
+     0.7,
+     2.4
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.6,
+     97.5,
+     99.2
+    ],
+    "cos_override": [
+     50.1,
+     46.5,
+     53.8
+    ],
+    "cos_override_tieband_0.05": [
+     42.8,
+     39.2,
+     46.4
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.1": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.4,
+     87.0,
+     91.5
+    ],
+    "cos_override_tieband_0.05": [
+     82.4,
+     79.4,
+     85.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     93.9,
+     91.9,
+     95.4
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     6.1,
+     4.6,
+     8.1
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     74.9,
+     71.6,
+     77.9
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.6,
+     98.8,
+     99.9
+    ],
+    "cos_override": [
+     50.3,
+     46.6,
+     53.9
+    ],
+    "cos_override_tieband_0.05": [
+     43.2,
+     39.6,
+     46.8
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     69.3,
+     65.8,
+     72.6
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     99.4,
+     98.6,
+     99.8
+    ],
+    "cos_override": [
+     47.9,
+     44.3,
+     51.6
+    ],
+    "cos_override_tieband_0.05": [
+     40.0,
+     36.5,
+     43.6
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     1.1,
+     0.6,
+     2.2
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     98.8,
+     97.6,
+     99.3
+    ],
+    "cos_override": [
+     50.1,
+     46.5,
+     53.8
+    ],
+    "cos_override_tieband_0.05": [
+     43.1,
+     39.5,
+     46.7
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.2": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.3,
+     86.8,
+     91.4
+    ],
+    "cos_override_tieband_0.05": [
+     81.8,
+     78.8,
+     84.5
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     81.2,
+     78.2,
+     83.9
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     18.8,
+     16.1,
+     21.8
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     76.7,
+     73.4,
+     79.6
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     99.0,
+     98.0,
+     99.5
+    ],
+    "cos_override": [
+     50.4,
+     46.8,
+     54.1
+    ],
+    "cos_override_tieband_0.05": [
+     43.3,
+     39.8,
+     47.0
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     71.9,
+     68.6,
+     75.1
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.9,
+     97.8,
+     99.4
+    ],
+    "cos_override": [
+     48.2,
+     44.6,
+     51.8
+    ],
+    "cos_override_tieband_0.05": [
+     41.1,
+     37.6,
+     44.7
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "object_now": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "destination": [
+     0.1,
+     0.0,
+     0.8
+    ],
+    "other": [
+     98.8,
+     97.6,
+     99.3
+    ],
+    "cos_override": [
+     49.6,
+     45.9,
+     53.2
+    ],
+    "cos_override_tieband_0.05": [
+     43.6,
+     40.0,
+     47.3
+    ],
+    "n": 720
+   }
+  },
+  "reentry/sigma=0.4": {
+   "no_injection_taskA_displaced": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     100.0,
+     99.5,
+     100
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     89.6,
+     87.1,
+     91.6
+    ],
+    "cos_override_tieband_0.05": [
+     82.4,
+     79.4,
+     85.0
+    ],
+    "n": 720
+   },
+   "no_injection_taskB": {
+    "recorded_coord": [
+     0.0,
+     0,
+     0.5
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     100.0,
+     99.5,
+     100
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override_tieband_0.05": [
+     0.0,
+     0,
+     0.5
+    ],
+    "n": 720
+   },
+   "inject_L0": {
+    "recorded_coord": [
+     67.1,
+     63.6,
+     70.4
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     32.9,
+     29.6,
+     36.4
+    ],
+    "cos_override": [
+     99.7,
+     99.0,
+     99.9
+    ],
+    "cos_override_tieband_0.05": [
+     77.6,
+     74.5,
+     80.5
+    ],
+    "n": 720
+   },
+   "random_L0": {
+    "recorded_coord": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "object_now": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "destination": [
+     0.7,
+     0.3,
+     1.6
+    ],
+    "other": [
+     98.5,
+     97.3,
+     99.1
+    ],
+    "cos_override": [
+     47.8,
+     44.2,
+     51.4
+    ],
+    "cos_override_tieband_0.05": [
+     40.1,
+     36.6,
+     43.8
+    ],
+    "n": 720
+   },
+   "inject_L1": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     74.4,
+     71.1,
+     77.5
+    ],
+    "n": 720
+   },
+   "random_L1": {
+    "recorded_coord": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "object_now": [
+     0.4,
+     0.1,
+     1.2
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     99.0,
+     98.0,
+     99.5
+    ],
+    "cos_override": [
+     48.1,
+     44.4,
+     51.7
+    ],
+    "cos_override_tieband_0.05": [
+     42.1,
+     38.5,
+     45.7
+    ],
+    "n": 720
+   },
+   "inject_L3": {
+    "recorded_coord": [
+     100.0,
+     99.5,
+     100
+    ],
+    "object_now": [
+     0.0,
+     0,
+     0.5
+    ],
+    "destination": [
+     0.0,
+     0,
+     0.5
+    ],
+    "other": [
+     0.0,
+     0,
+     0.5
+    ],
+    "cos_override": [
+     100.0,
+     99.5,
+     100
+    ],
+    "cos_override_tieband_0.05": [
+     66.7,
+     63.1,
+     70.0
+    ],
+    "n": 720
+   },
+   "random_L3": {
+    "recorded_coord": [
+     0.6,
+     0.2,
+     1.4
+    ],
+    "object_now": [
+     0.8,
+     0.4,
+     1.8
+    ],
+    "destination": [
+     0.3,
+     0.1,
+     1.0
+    ],
+    "other": [
+     98.3,
+     97.1,
+     99.0
+    ],
+    "cos_override": [
+     49.6,
+     45.9,
+     53.2
+    ],
+    "cos_override_tieband_0.05": [
+     43.3,
+     39.8,
+     47.0
+    ],
+    "n": 720
+   }
+  }
+ },
+ "per_seed": [
+  {
+   "variant": "bottleneck",
+   "sigma": 0.0,
+   "seed": 0,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 110,
+     "cos_override_tieband_0.05": 91,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 124,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.0,
+   "seed": 1,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 99,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 108,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.0,
+   "seed": 2,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 128,
+     "cos_override_tieband_0.05": 112,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 105,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.02,
+   "seed": 0,
+   "final_loss": 4e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 61,
+     "destination": 0,
+     "other": 179,
+     "cos_override": 233,
+     "cos_override_tieband_0.05": 200,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 166,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 166,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 108,
+     "cos_override_tieband_0.05": 89,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 166,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.02,
+   "seed": 1,
+   "final_loss": 0.00013,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 25,
+     "object_now": 31,
+     "destination": 0,
+     "other": 184,
+     "cos_override": 232,
+     "cos_override_tieband_0.05": 185,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 170,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 170,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 170,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 107,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.02,
+   "seed": 2,
+   "final_loss": 0.00024,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 42,
+     "object_now": 15,
+     "destination": 0,
+     "other": 183,
+     "cos_override": 239,
+     "cos_override_tieband_0.05": 185,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 232,
+     "other": 8,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 173,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 173,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 1,
+     "other": 237,
+     "cos_override": 116,
+     "cos_override_tieband_0.05": 93,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 173,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.05,
+   "seed": 0,
+   "final_loss": 3e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 187,
+     "destination": 0,
+     "other": 53,
+     "cos_override": 230,
+     "cos_override_tieband_0.05": 200,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 165,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 114,
+     "cos_override_tieband_0.05": 98,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 165,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 104,
+     "cos_override_tieband_0.05": 88,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 165,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.05,
+   "seed": 1,
+   "final_loss": 4e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 229,
+     "destination": 0,
+     "other": 11,
+     "cos_override": 218,
+     "cos_override_tieband_0.05": 186,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 117,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 109,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.05,
+   "seed": 2,
+   "final_loss": 3e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 230,
+     "destination": 0,
+     "other": 10,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 196,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 162,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 162,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 97,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 162,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.1,
+   "seed": 0,
+   "final_loss": 0.00054,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 205,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 106,
+     "cos_override_tieband_0.05": 89,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 105,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.1,
+   "seed": 1,
+   "final_loss": 5e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 211,
+     "cos_override_tieband_0.05": 188,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 1,
+     "other": 235,
+     "cos_override": 115,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 3,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 110,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.1,
+   "seed": 2,
+   "final_loss": 7e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 211,
+     "cos_override_tieband_0.05": 199,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 1,
+     "other": 239,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 95,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 110,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.2,
+   "seed": 0,
+   "final_loss": 0.0002,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 206,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 117,
+     "cos_override_tieband_0.05": 99,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 103,
+     "cos_override_tieband_0.05": 91,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 2,
+     "object_now": 4,
+     "destination": 0,
+     "other": 234,
+     "cos_override": 111,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.2,
+   "seed": 1,
+   "final_loss": 0.0001,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 210,
+     "cos_override_tieband_0.05": 188,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 1,
+     "other": 235,
+     "cos_override": 113,
+     "cos_override_tieband_0.05": 97,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 0,
+     "destination": 1,
+     "other": 238,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 2,
+     "object_now": 3,
+     "destination": 1,
+     "other": 234,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 112,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.2,
+   "seed": 2,
+   "final_loss": 0.0002,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 212,
+     "cos_override_tieband_0.05": 199,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 2,
+     "object_now": 4,
+     "destination": 1,
+     "other": 233,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 97,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 109,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.4,
+   "seed": 0,
+   "final_loss": 0.00111,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 206,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 2,
+     "object_now": 2,
+     "destination": 3,
+     "other": 233,
+     "cos_override": 113,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 107,
+     "cos_override_tieband_0.05": 96,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 3,
+     "object_now": 0,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 116,
+     "cos_override_tieband_0.05": 105,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.4,
+   "seed": 1,
+   "final_loss": 0.00153,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 210,
+     "cos_override_tieband_0.05": 188,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 2,
+     "object_now": 2,
+     "destination": 4,
+     "other": 232,
+     "cos_override": 109,
+     "cos_override_tieband_0.05": 93,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 107,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 2,
+     "object_now": 2,
+     "destination": 2,
+     "other": 234,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 110,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "bottleneck",
+   "sigma": 0.4,
+   "seed": 2,
+   "final_loss": 0.00122,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 213,
+     "cos_override_tieband_0.05": 200,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 1,
+     "other": 237,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 108,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 2,
+     "object_now": 3,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 2,
+     "object_now": 1,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 109,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.0,
+   "seed": 0,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 124,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 109,
+     "cos_override_tieband_0.05": 87,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 3,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.0,
+   "seed": 1,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 99,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.0,
+   "seed": 2,
+   "final_loss": 0.0,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 1,
+     "other": 238,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 96,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.02,
+   "seed": 0,
+   "final_loss": 0.00011,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 50,
+     "destination": 0,
+     "other": 190,
+     "cos_override": 232,
+     "cos_override_tieband_0.05": 192,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 235,
+     "other": 5,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 107,
+     "cos_override_tieband_0.05": 81,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 179,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 3,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 94,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.02,
+   "seed": 1,
+   "final_loss": 7e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 104,
+     "destination": 0,
+     "other": 136,
+     "cos_override": 229,
+     "cos_override_tieband_0.05": 186,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 234,
+     "other": 6,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 236,
+     "object_now": 0,
+     "destination": 0,
+     "other": 4,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 181,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 4,
+     "destination": 1,
+     "other": 235,
+     "cos_override": 113,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 189,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 184,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.02,
+   "seed": 2,
+   "final_loss": 7e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 73,
+     "destination": 0,
+     "other": 167,
+     "cos_override": 231,
+     "cos_override_tieband_0.05": 193,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 238,
+     "other": 2,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 171,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 97,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 172,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 117,
+     "cos_override_tieband_0.05": 98,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 166,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.05,
+   "seed": 0,
+   "final_loss": 1e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 234,
+     "destination": 0,
+     "other": 6,
+     "cos_override": 223,
+     "cos_override_tieband_0.05": 204,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 205,
+     "object_now": 0,
+     "destination": 0,
+     "other": 35,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 169,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 126,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 168,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 110,
+     "cos_override_tieband_0.05": 86,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 163,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 99,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.05,
+   "seed": 1,
+   "final_loss": 2e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 219,
+     "cos_override_tieband_0.05": 187,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 230,
+     "object_now": 0,
+     "destination": 0,
+     "other": 10,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 166,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 115,
+     "cos_override_tieband_0.05": 95,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 165,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.05,
+   "seed": 2,
+   "final_loss": 2e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 198,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 232,
+     "object_now": 0,
+     "destination": 0,
+     "other": 8,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 177,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 116,
+     "cos_override_tieband_0.05": 97,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 173,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 1,
+     "other": 237,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 162,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.1,
+   "seed": 0,
+   "final_loss": 5e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 207,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 187,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 124,
+     "cos_override_tieband_0.05": 108,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 168,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 0,
+     "other": 239,
+     "cos_override": 108,
+     "cos_override_tieband_0.05": 92,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 100,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.1,
+   "seed": 1,
+   "final_loss": 0.00012,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 211,
+     "cos_override_tieband_0.05": 187,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 220,
+     "object_now": 0,
+     "destination": 0,
+     "other": 20,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 171,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 122,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 167,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 125,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.1,
+   "seed": 2,
+   "final_loss": 5e-05,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 212,
+     "cos_override_tieband_0.05": 199,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 216,
+     "object_now": 0,
+     "destination": 0,
+     "other": 24,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 181,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 1,
+     "other": 238,
+     "cos_override": 116,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 164,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 1,
+     "other": 237,
+     "cos_override": 112,
+     "cos_override_tieband_0.05": 94,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 108,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.2,
+   "seed": 0,
+   "final_loss": 0.00011,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 221,
+     "cos_override_tieband_0.05": 204,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 196,
+     "object_now": 0,
+     "destination": 0,
+     "other": 44,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 189,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 172,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 2,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 113,
+     "cos_override_tieband_0.05": 92,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.2,
+   "seed": 1,
+   "final_loss": 0.00013,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 210,
+     "cos_override_tieband_0.05": 187,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 177,
+     "object_now": 0,
+     "destination": 0,
+     "other": 63,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 178,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 170,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 1,
+     "other": 238,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 117,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.2,
+   "seed": 2,
+   "final_loss": 0.00031,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 212,
+     "cos_override_tieband_0.05": 198,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 212,
+     "object_now": 0,
+     "destination": 0,
+     "other": 28,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 185,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 3,
+     "destination": 2,
+     "other": 235,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 103,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 3,
+     "destination": 0,
+     "other": 236,
+     "cos_override": 116,
+     "cos_override_tieband_0.05": 101,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 0,
+     "other": 238,
+     "cos_override": 121,
+     "cos_override_tieband_0.05": 107,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.4,
+   "seed": 0,
+   "final_loss": 0.00076,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 222,
+     "cos_override_tieband_0.05": 206,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 167,
+     "object_now": 0,
+     "destination": 0,
+     "other": 73,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 192,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 2,
+     "object_now": 0,
+     "destination": 2,
+     "other": 236,
+     "cos_override": 125,
+     "cos_override_tieband_0.05": 105,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 181,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 0,
+     "other": 240,
+     "cos_override": 111,
+     "cos_override_tieband_0.05": 94,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 4,
+     "destination": 0,
+     "other": 235,
+     "cos_override": 120,
+     "cos_override_tieband_0.05": 102,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.4,
+   "seed": 1,
+   "final_loss": 0.00036,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 210,
+     "cos_override_tieband_0.05": 187,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 182,
+     "object_now": 0,
+     "destination": 0,
+     "other": 58,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 176,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 0,
+     "object_now": 1,
+     "destination": 2,
+     "other": 237,
+     "cos_override": 113,
+     "cos_override_tieband_0.05": 98,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 169,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 1,
+     "other": 237,
+     "cos_override": 112,
+     "cos_override_tieband_0.05": 99,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 1,
+     "object_now": 1,
+     "destination": 2,
+     "other": 236,
+     "cos_override": 118,
+     "cos_override_tieband_0.05": 104,
+     "n": 240
+    }
+   }
+  },
+  {
+   "variant": "reentry",
+   "sigma": 0.4,
+   "seed": 2,
+   "final_loss": 0.00094,
+   "eval": {
+    "no_injection_taskA_displaced": {
+     "recorded_coord": 0,
+     "object_now": 240,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 213,
+     "cos_override_tieband_0.05": 200,
+     "n": 240
+    },
+    "no_injection_taskB": {
+     "recorded_coord": 0,
+     "object_now": 0,
+     "destination": 240,
+     "other": 0,
+     "cos_override": 0,
+     "cos_override_tieband_0.05": 0,
+     "n": 240
+    },
+    "inject_L0": {
+     "recorded_coord": 134,
+     "object_now": 0,
+     "destination": 0,
+     "other": 106,
+     "cos_override": 238,
+     "cos_override_tieband_0.05": 191,
+     "n": 240
+    },
+    "random_L0": {
+     "recorded_coord": 2,
+     "object_now": 1,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 106,
+     "cos_override_tieband_0.05": 86,
+     "n": 240
+    },
+    "inject_L1": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 186,
+     "n": 240
+    },
+    "random_L1": {
+     "recorded_coord": 1,
+     "object_now": 2,
+     "destination": 1,
+     "other": 236,
+     "cos_override": 123,
+     "cos_override_tieband_0.05": 110,
+     "n": 240
+    },
+    "inject_L3": {
+     "recorded_coord": 240,
+     "object_now": 0,
+     "destination": 0,
+     "other": 0,
+     "cos_override": 240,
+     "cos_override_tieband_0.05": 160,
+     "n": 240
+    },
+    "random_L3": {
+     "recorded_coord": 2,
+     "object_now": 1,
+     "destination": 0,
+     "other": 237,
+     "cos_override": 119,
+     "cos_override_tieband_0.05": 106,
+     "n": 240
+    }
+   }
+  }
+ ],
+ "runtime_s": 57.0
+}
