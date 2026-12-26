@@ -1,0 +1,1115 @@
+{
+ "source": "arXiv:2605.13778 v1 표 1–4, 6–8, 본문 §4",
+ "assumption_trials": "LIBERO 스위트당 500회(§4.1), 실로봇 조건당 10회(§4.1)",
+ "V1_table1": {
+  "Torch-pi0": {
+   "avg_recomputed": 94.15,
+   "avg_table": 94.1,
+   "speedup_recomputed": 1.0,
+   "speedup_table": 1.0,
+   "dsr_from_table_avg": 0.0,
+   "dsr_from_unrounded": 0.0,
+   "dsr_table": null
+  },
+  "Triton-pi0": {
+   "avg_recomputed": 94.2,
+   "avg_table": 94.2,
+   "speedup_recomputed": 1.461,
+   "speedup_table": 1.46,
+   "dsr_from_table_avg": 0.1,
+   "dsr_from_unrounded": 0.05,
+   "dsr_table": 0.1
+  },
+  "FLASH-pi0": {
+   "avg_recomputed": 93.4,
+   "avg_table": 93.4,
+   "speedup_recomputed": 1.662,
+   "speedup_table": 1.66,
+   "dsr_from_table_avg": -0.7,
+   "dsr_from_unrounded": -0.75,
+   "dsr_table": -0.7
+  },
+  "FLASH+Triton-pi0": {
+   "avg_recomputed": 93.75,
+   "avg_table": 93.8,
+   "speedup_recomputed": 3.037,
+   "speedup_table": 3.04,
+   "dsr_from_table_avg": -0.3,
+   "dsr_from_unrounded": -0.4,
+   "dsr_table": -0.3
+  },
+  "per_action_ratio_torch_over_flash_triton": 2.632,
+  "speculative_gain_on_triton_lat": 2.079,
+  "speculative_gain_on_torch_lat": 1.662,
+  "product_of_separate_gains": 2.428,
+  "note": "3.04배 = 58.0/19.1. 같은 Triton 커널 위에서 추측 추론이 더한 몫은 39.7/19.1 = 2.08배"
+ },
+ "V2_table2_table6": {
+  "FLASH": {
+   "acc": {
+    "mean_of_suites": 79.425,
+    "table_avg": 79.4
+   },
+   "fr": {
+    "mean_of_suites": 66.3,
+    "table_avg": 66.3
+   },
+   "lat": {
+    "mean_of_suites": 34.9,
+    "table_avg": 34.9
+   },
+   "act": {
+    "mean_of_suites": 3.025,
+    "table_avg": 3.0
+   }
+  },
+  "+Tri": {
+   "acc": {
+    "mean_of_suites": 69.725,
+    "table_avg": 69.7
+   },
+   "fr": {
+    "mean_of_suites": 66.825,
+    "table_avg": 66.8
+   },
+   "lat": {
+    "mean_of_suites": 19.1,
+    "table_avg": 19.1
+   },
+   "act": {
+    "mean_of_suites": 1.925,
+    "table_avg": 1.9
+   }
+  },
+  "table1_vs_table2": {
+   "FLASH": [
+    34.9,
+    34.9,
+    3.0,
+    3.0
+   ],
+   "Tri": [
+    19.1,
+    19.1,
+    1.9,
+    1.9
+   ]
+  },
+  "table6_sums": {
+   "Torch-pi0": {
+    "full": 58.0,
+    "full_table": 58.0,
+    "flash": null,
+    "flash_table": null
+   },
+   "Triton-pi0": {
+    "full": 39.7,
+    "full_table": 39.7,
+    "flash": null,
+    "flash_table": null
+   },
+   "FLASH-pi0": {
+    "full": 58.0,
+    "full_table": 58.0,
+    "flash": 17.9,
+    "flash_table": 17.9
+   },
+   "FLASH+Triton-pi0": {
+    "full": 39.7,
+    "full_table": 39.7,
+    "flash": 7.8,
+    "flash_table": 7.8
+   }
+  },
+  "flash_encoder_vs_full_encoder_torch": [
+   11.0,
+   11.3
+  ]
+ },
+ "V3_latency_mixture": {
+  "FLASH": {
+   "flash_ms": 17.9,
+   "full_ms": 58.0,
+   "rows": [
+    {
+     "suite": "Spatial",
+     "FR": 0.716,
+     "lat_table": 34.3,
+     "lat_mix": 29.29,
+     "resid": 5.01,
+     "flash_share_from_lat": 0.591
+    },
+    {
+     "suite": "Object",
+     "FR": 0.7240000000000001,
+     "lat_table": 34.6,
+     "lat_mix": 28.97,
+     "resid": 5.63,
+     "flash_share_from_lat": 0.584
+    },
+    {
+     "suite": "Goal",
+     "FR": 0.637,
+     "lat_table": 37.5,
+     "lat_mix": 32.46,
+     "resid": 5.04,
+     "flash_share_from_lat": 0.511
+    },
+    {
+     "suite": "10",
+     "FR": 0.575,
+     "lat_table": 33.2,
+     "lat_mix": 34.94,
+     "resid": -1.74,
+     "flash_share_from_lat": 0.618
+    },
+    {
+     "suite": "Avg",
+     "FR": 0.6629999999999999,
+     "lat_table": 34.9,
+     "lat_mix": 31.41,
+     "resid": 3.49,
+     "flash_share_from_lat": 0.576
+    }
+   ]
+  },
+  "+Tri": {
+   "flash_ms": 7.8,
+   "full_ms": 39.7,
+   "rows": [
+    {
+     "suite": "Spatial",
+     "FR": 0.6890000000000001,
+     "lat_table": 19.2,
+     "lat_mix": 17.72,
+     "resid": 1.48,
+     "flash_share_from_lat": 0.643
+    },
+    {
+     "suite": "Object",
+     "FR": 0.8640000000000001,
+     "lat_table": 12.6,
+     "lat_mix": 12.14,
+     "resid": 0.46,
+     "flash_share_from_lat": 0.85
+    },
+    {
+     "suite": "Goal",
+     "FR": 0.624,
+     "lat_table": 20.5,
+     "lat_mix": 19.79,
+     "resid": 0.71,
+     "flash_share_from_lat": 0.602
+    },
+    {
+     "suite": "10",
+     "FR": 0.496,
+     "lat_table": 24.1,
+     "lat_mix": 23.88,
+     "resid": 0.22,
+     "flash_share_from_lat": 0.489
+    },
+    {
+     "suite": "Avg",
+     "FR": 0.6679999999999999,
+     "lat_table": 19.1,
+     "lat_mix": 18.39,
+     "resid": 0.71,
+     "flash_share_from_lat": 0.646
+    }
+   ]
+  },
+  "using_58_for_full_with_7p8_flash": {
+   "p": 0.775,
+   "note": "FLASH+Triton의 full 라운드는 표 6에서 39.7 ms이다. 58.0을 쓰면 p = 0.775로 표 2 FR 66.8%와 맞지 않는다"
+  }
+ },
+ "V4_actions_per_round": {
+  "FLASH": [
+   {
+    "suite": "Spatial",
+    "actions_per_round": 11.43,
+    "range_by_rounding": [
+     11.23,
+     11.64
+    ],
+    "pred_if_FR_is_round_share": 9.92,
+    "lat_mix_round_share": 29.29,
+    "B_flash_rounds_per_exec_round": 0.882,
+    "B_accept_share_of_flash_rounds": 0.812,
+    "B_lat_pred": 32.27,
+    "lat_table": 34.3
+   },
+   {
+    "suite": "Object",
+    "actions_per_round": 11.53,
+    "range_by_rounding": [
+     11.33,
+     11.75
+    ],
+    "pred_if_FR_is_round_share": 10.1,
+    "lat_mix_round_share": 28.97,
+    "B_flash_rounds_per_exec_round": 0.877,
+    "B_accept_share_of_flash_rounds": 0.825,
+    "B_lat_pred": 31.71,
+    "lat_table": 34.6
+   },
+   {
+    "suite": "Goal",
+    "actions_per_round": 11.36,
+    "range_by_rounding": [
+     11.18,
+     11.55
+    ],
+    "pred_if_FR_is_round_share": 10.58,
+    "lat_mix_round_share": 32.46,
+    "B_flash_rounds_per_exec_round": 0.717,
+    "B_accept_share_of_flash_rounds": 0.888,
+    "B_lat_pred": 33.9,
+    "lat_table": 37.5
+   },
+   {
+    "suite": "10",
+    "actions_per_round": 11.86,
+    "range_by_rounding": [
+     11.63,
+     12.09
+    ],
+    "pred_if_FR_is_round_share": 10.79,
+    "lat_mix_round_share": 34.94,
+    "B_flash_rounds_per_exec_round": 0.683,
+    "B_accept_share_of_flash_rounds": 0.841,
+    "B_lat_pred": 36.88,
+    "lat_table": 33.2
+   },
+   {
+    "suite": "Avg",
+    "actions_per_round": 11.63,
+    "range_by_rounding": [
+     11.43,
+     11.85
+    ],
+    "pred_if_FR_is_round_share": 10.36,
+    "lat_mix_round_share": 31.41,
+    "B_flash_rounds_per_exec_round": 0.797,
+    "B_accept_share_of_flash_rounds": 0.832,
+    "B_lat_pred": 33.8,
+    "lat_table": 34.9
+   }
+  ],
+  "+Tri": [
+   {
+    "suite": "Spatial",
+    "actions_per_round": 9.14,
+    "range_by_rounding": [
+     8.91,
+     9.39
+    ],
+    "pred_if_FR_is_round_share": 8.71,
+    "lat_mix_round_share": 17.72,
+    "B_flash_rounds_per_exec_round": 0.749,
+    "B_accept_share_of_flash_rounds": 0.92,
+    "B_lat_pred": 18.19,
+    "lat_table": 19.2
+   },
+   {
+    "suite": "Object",
+    "actions_per_round": 10.5,
+    "range_by_rounding": [
+     10.04,
+     11.0
+    ],
+    "pred_if_FR_is_round_share": 10.89,
+    "lat_mix_round_share": 12.14,
+    "B_flash_rounds_per_exec_round": 0.828,
+    "B_accept_share_of_flash_rounds": 1.044,
+    "B_lat_pred": 11.85,
+    "lat_table": 12.6
+   },
+   {
+    "suite": "Goal",
+    "actions_per_round": 9.76,
+    "range_by_rounding": [
+     9.51,
+     10.02
+    ],
+    "pred_if_FR_is_round_share": 9.52,
+    "lat_mix_round_share": 19.79,
+    "B_flash_rounds_per_exec_round": 0.654,
+    "B_accept_share_of_flash_rounds": 0.954,
+    "B_lat_pred": 20.03,
+    "lat_table": 20.5
+   },
+   {
+    "suite": "10",
+    "actions_per_round": 10.48,
+    "range_by_rounding": [
+     10.23,
+     10.73
+    ],
+    "pred_if_FR_is_round_share": 9.77,
+    "lat_mix_round_share": 23.88,
+    "B_flash_rounds_per_exec_round": 0.591,
+    "B_accept_share_of_flash_rounds": 0.84,
+    "B_lat_pred": 24.62,
+    "lat_table": 24.1
+   },
+   {
+    "suite": "Avg",
+    "actions_per_round": 10.05,
+    "range_by_rounding": [
+     9.77,
+     10.35
+    ],
+    "pred_if_FR_is_round_share": 9.57,
+    "lat_mix_round_share": 18.39,
+    "B_flash_rounds_per_exec_round": 0.726,
+    "B_accept_share_of_flash_rounds": 0.921,
+    "B_lat_pred": 18.84,
+    "lat_table": 19.1
+   }
+  ],
+  "baselines": {
+   "Torch-pi0": 11.6,
+   "Triton-pi0": 11.34
+  },
+  "delta0_rows": {
+   "K2": 11.68,
+   "K4": 11.62,
+   "K1": 11.86,
+   "flash_plus_full_triton": 47.5,
+   "with_K4_verifier": 49.6,
+   "with_K1_verifier": 46.7,
+   "note": "δ = 0이면 모든 초안이 거부되어 flash 라운드(행동 0개) 뒤에 full 라운드가 온다. Lat가 7.8 + 39.7 = 47.5 근처이고 FR = 0이면, Lat는 행동을 실행한 라운드당 지연이고 FR은 라운드 비율이 아니다"
+  }
+ },
+ "V5_integer_500": {
+  "infeasible": [
+   [
+    "T7",
+    "K=2",
+    "delta=0.2",
+    54.3
+   ],
+   [
+    "T7",
+    "K=2",
+    "delta=0.05",
+    93.5
+   ],
+   [
+    "T7",
+    "K=1",
+    "delta=0.2",
+    54.9
+   ],
+   [
+    "T8",
+    "delta=0.2",
+    "10",
+    54.3
+   ]
+  ],
+  "note": "스위트당 500회면 성공률은 0.2%p 단위. 54.3, 54.9, 93.5는 500회에서 나올 수 없다"
+ },
+ "V6_table7_vs_table8": {
+  "K2_rows": [
+   {
+    "delta": 0.2,
+    "T7": [
+     54.3,
+     10.3,
+     0.9,
+     91.8,
+     94.3
+    ],
+    "T8_libero10": [
+     54.3,
+     10.3
+    ],
+    "T8_avg": [
+     83.5,
+     11.2,
+     1.0,
+     95.1,
+     90.9
+    ],
+    "sr_match_l10": true,
+    "lat_match_l10": true,
+    "sr_match_avg": false
+   },
+   {
+    "delta": 0.15,
+    "T7": [
+     58.4,
+     13.3,
+     1.5,
+     65.6,
+     83.0
+    ],
+    "T8_libero10": [
+     58.4,
+     13.3
+    ],
+    "T8_avg": [
+     86.1,
+     12.7,
+     1.4,
+     77.5,
+     84.9
+    ],
+    "sr_match_l10": true,
+    "lat_match_l10": true,
+    "sr_match_avg": false
+   },
+   {
+    "delta": 0.1,
+    "T7": [
+     79.4,
+     21.1,
+     3.3,
+     23.3,
+     40.9
+    ],
+    "T8_libero10": [
+     79.4,
+     21.1
+    ],
+    "T8_avg": [
+     92.0,
+     20.4,
+     3.0,
+     30.5,
+     46.6
+    ],
+    "sr_match_l10": true,
+    "lat_match_l10": true,
+    "sr_match_avg": false
+   },
+   {
+    "delta": 0.05,
+    "T7": [
+     93.5,
+     44.9,
+     4.5,
+     2.0,
+     2.5
+    ],
+    "T8_libero10": [
+     87.2,
+     41.6
+    ],
+    "T8_avg": [
+     93.5,
+     41.0,
+     4.1,
+     2.0,
+     2.5
+    ],
+    "sr_match_l10": false,
+    "lat_match_l10": false,
+    "sr_match_avg": true
+   },
+   {
+    "delta": 0.0,
+    "T7": [
+     85.6,
+     47.9,
+     4.1,
+     0.0,
+     0.0
+    ],
+    "T8_libero10": [
+     85.6,
+     47.9
+    ],
+    "T8_avg": [
+     94.1,
+     47.5,
+     4.1,
+     0.0,
+     0.0
+    ],
+    "sr_match_l10": true,
+    "lat_match_l10": true,
+    "sr_match_avg": false
+   }
+  ],
+  "T8_avg_check": [
+   {
+    "delta": 0.3,
+    "sr_mean": 83.85,
+    "sr_table": 83.9,
+    "lat_mean": 11.2,
+    "lat_table": 11.1
+   },
+   {
+    "delta": 0.25,
+    "sr_mean": 83.35,
+    "sr_table": 83.4,
+    "lat_mean": 11.25,
+    "lat_table": 11.1
+   },
+   {
+    "delta": 0.2,
+    "sr_mean": 83.525,
+    "sr_table": 83.5,
+    "lat_mean": 11.325,
+    "lat_table": 11.2
+   },
+   {
+    "delta": 0.15,
+    "sr_mean": 86.1,
+    "sr_table": 86.1,
+    "lat_mean": 12.675,
+    "lat_table": 12.7
+   },
+   {
+    "delta": 0.1,
+    "sr_mean": 92.0,
+    "sr_table": 92.0,
+    "lat_mean": 20.2,
+    "lat_table": 20.4
+   },
+   {
+    "delta": 0.05,
+    "sr_mean": 93.55,
+    "sr_table": 93.5,
+    "lat_mean": 40.925,
+    "lat_table": 41.0
+   },
+   {
+    "delta": 0.0,
+    "sr_mean": 94.1,
+    "sr_table": 94.1,
+    "lat_mean": 47.425,
+    "lat_table": 47.5
+   }
+  ],
+  "cross": {
+   "T3_baseline_vs_T7_K2_d015": [
+    [
+     58.4,
+     13.3
+    ],
+    [
+     58.4,
+     13.3
+    ]
+   ],
+   "T3_FB_PF2_vs_T1_T2_libero10": [
+    [
+     84.6,
+     24.1
+    ],
+    [
+     84.6,
+     24.1
+    ]
+   ],
+   "T1_T2_object_vs_T8_d015_object": [
+    [
+     99.2,
+     12.6
+    ],
+    [
+     99.2,
+     12.6
+    ]
+   ],
+   "T8_d0_avg_vs_T1_torch_avg": [
+    94.1,
+    94.1
+   ]
+  }
+ },
+ "V7_table1_tests": {
+  "Triton-pi0": {
+   "rows": [
+    {
+     "suite": "Spatial",
+     "k_base": 484,
+     "k": 482,
+     "diff_pp": -0.4,
+     "fisher_p": 0.8618,
+     "newcombe95_pp": [
+      -2.76,
+      1.94
+     ]
+    },
+    {
+     "suite": "Object",
+     "k_base": 494,
+     "k": 494,
+     "diff_pp": 0.0,
+     "fisher_p": 1.0,
+     "newcombe95_pp": [
+      -1.54,
+      1.54
+     ]
+    },
+    {
+     "suite": "Goal",
+     "k_base": 479,
+     "k": 475,
+     "diff_pp": -0.8,
+     "fisher_p": 0.6511,
+     "newcombe95_pp": [
+      -3.49,
+      1.86
+     ]
+    },
+    {
+     "suite": "10",
+     "k_base": 426,
+     "k": 433,
+     "diff_pp": 1.4,
+     "fisher_p": 0.5857,
+     "newcombe95_pp": [
+      -2.93,
+      5.73
+     ]
+    }
+   ],
+   "pooled": {
+    "k": 1884,
+    "k_base": 1883,
+    "n": 2000,
+    "diff_pp": 0.05,
+    "fisher_p": 1.0,
+    "newcombe95_pp": [
+     -1.41,
+     1.51
+    ],
+    "mh": {
+     "or_mh": 1.0095798287126627,
+     "chi2": 0.0,
+     "p": 1.0
+    }
+   }
+  },
+  "FLASH-pi0": {
+   "rows": [
+    {
+     "suite": "Spatial",
+     "k_base": 484,
+     "k": 482,
+     "diff_pp": -0.4,
+     "fisher_p": 0.8618,
+     "newcombe95_pp": [
+      -2.76,
+      1.94
+     ]
+    },
+    {
+     "suite": "Object",
+     "k_base": 494,
+     "k": 496,
+     "diff_pp": 0.4,
+     "fisher_p": 0.7527,
+     "newcombe95_pp": [
+      -1.0,
+      1.88
+     ]
+    },
+    {
+     "suite": "Goal",
+     "k_base": 479,
+     "k": 473,
+     "diff_pp": -1.2,
+     "fisher_p": 0.4599,
+     "newcombe95_pp": [
+      -3.95,
+      1.51
+     ]
+    },
+    {
+     "suite": "10",
+     "k_base": 426,
+     "k": 417,
+     "diff_pp": -1.8,
+     "fisher_p": 0.4869,
+     "newcombe95_pp": [
+      -6.32,
+      2.72
+     ]
+    }
+   ],
+   "pooled": {
+    "k": 1868,
+    "k_base": 1883,
+    "n": 2000,
+    "diff_pp": -0.75,
+    "fisher_p": 0.3596,
+    "newcombe95_pp": [
+     -2.26,
+     0.75
+    ],
+    "mh": {
+     "or_mh": 0.8728360942030214,
+     "chi2": 0.8868296262075899,
+     "p": 0.3463378975862458
+    }
+   }
+  },
+  "FLASH+Triton-pi0": {
+   "rows": [
+    {
+     "suite": "Spatial",
+     "k_base": 484,
+     "k": 484,
+     "diff_pp": 0.0,
+     "fisher_p": 1.0,
+     "newcombe95_pp": [
+      -2.29,
+      2.29
+     ]
+    },
+    {
+     "suite": "Object",
+     "k_base": 494,
+     "k": 496,
+     "diff_pp": 0.4,
+     "fisher_p": 0.7527,
+     "newcombe95_pp": [
+      -1.0,
+      1.88
+     ]
+    },
+    {
+     "suite": "Goal",
+     "k_base": 479,
+     "k": 472,
+     "diff_pp": -1.4,
+     "fisher_p": 0.3796,
+     "newcombe95_pp": [
+      -4.18,
+      1.33
+     ]
+    },
+    {
+     "suite": "10",
+     "k_base": 426,
+     "k": 423,
+     "diff_pp": -0.6,
+     "fisher_p": 0.8598,
+     "newcombe95_pp": [
+      -5.05,
+      3.85
+     ]
+    }
+   ],
+   "pooled": {
+    "k": 1875,
+    "k_base": 1883,
+    "n": 2000,
+    "diff_pp": -0.4,
+    "fisher_p": 0.6426,
+    "newcombe95_pp": [
+     -1.89,
+     1.08
+    ],
+    "mh": {
+     "or_mh": 0.9284871455644153,
+     "chi2": 0.22696755288073667,
+     "p": 0.6337815158045872
+    }
+   }
+  },
+  "FLASH+Triton_vs_Triton": {
+   "k": 1875,
+   "k_base": 1884,
+   "diff_pp": -0.45,
+   "fisher_p": 0.5951,
+   "newcombe95_pp": [
+    -1.93,
+    1.03
+   ],
+   "libero10": {
+    "k": 423,
+    "k_base": 433,
+    "fisher_p": 0.4176,
+    "newcombe95_pp": [
+     -6.37,
+     2.37
+    ]
+   }
+  },
+  "n_per_arm_noninferiority_margin_1pp": 8854,
+  "n_per_arm_noninferiority_margin_2pp": 2214
+ },
+ "V8_table3_ablation": {
+  "pairs": [
+   {
+    "a": "FB",
+    "b": "Baseline (flash only)",
+    "ka": 334,
+    "kb": 292,
+    "diff_pp": 8.4,
+    "fisher_p": 0.0073,
+    "holm_p": 0.044
+   },
+   {
+    "a": "PF=2",
+    "b": "Baseline (flash only)",
+    "ka": 403,
+    "kb": 292,
+    "diff_pp": 22.2,
+    "fisher_p": 0.0,
+    "holm_p": 0.0
+   },
+   {
+    "a": "FB&PF=2",
+    "b": "PF=2",
+    "ka": 423,
+    "kb": 403,
+    "diff_pp": 4.0,
+    "fisher_p": 0.1128,
+    "holm_p": 0.5641
+   },
+   {
+    "a": "FB&PF=3",
+    "b": "PF=3",
+    "ka": 408,
+    "kb": 410,
+    "diff_pp": -0.4,
+    "fisher_p": 0.9347,
+    "holm_p": 0.9496
+   },
+   {
+    "a": "FB&PF=4",
+    "b": "PF=4",
+    "ka": 392,
+    "kb": 377,
+    "diff_pp": 3.0,
+    "fisher_p": 0.2935,
+    "holm_p": 0.9496
+   },
+   {
+    "a": "FB&PF=2",
+    "b": "PF=3",
+    "ka": 423,
+    "kb": 410,
+    "diff_pp": 2.6,
+    "fisher_p": 0.3089,
+    "holm_p": 0.9496
+   },
+   {
+    "a": "FB&PF=2",
+    "b": "FB&PF=3",
+    "ka": 423,
+    "kb": 408,
+    "diff_pp": 3.0,
+    "fisher_p": 0.2374,
+    "holm_p": 0.9496
+   }
+  ],
+  "selected_equals_table1": "표 1 LIBERO-10 FLASH+Triton 84.6 / 표 2 24.1 ms는 표 3 'FB & PF = 2' 행과 같은 값"
+ },
+ "V9_table4_realworld": {
+  "cells": [
+   {
+    "speed": "10 m/min",
+    "obj": "toy dog",
+    "k_flash": 8,
+    "k_triton": 8,
+    "k_jax": 2,
+    "wilson_flash": [
+     0.49,
+     0.943
+    ],
+    "wilson_triton": [
+     0.49,
+     0.943
+    ],
+    "fisher_vs_triton": 1.0,
+    "fisher_vs_jax": 0.023,
+    "holm_vs_triton": 1.0,
+    "holm_vs_jax": 0.1381
+   },
+   {
+    "speed": "10 m/min",
+    "obj": "hairbrush",
+    "k_flash": 9,
+    "k_triton": 4,
+    "k_jax": 5,
+    "wilson_flash": [
+     0.596,
+     0.982
+    ],
+    "wilson_triton": [
+     0.168,
+     0.687
+    ],
+    "fisher_vs_triton": 0.0573,
+    "fisher_vs_jax": 0.1409,
+    "holm_vs_triton": 0.3437,
+    "holm_vs_jax": 0.5635
+   },
+   {
+    "speed": "13 m/min",
+    "obj": "toy dog",
+    "k_flash": 5,
+    "k_triton": 3,
+    "k_jax": 0,
+    "wilson_flash": [
+     0.237,
+     0.763
+    ],
+    "wilson_triton": [
+     0.108,
+     0.603
+    ],
+    "fisher_vs_triton": 0.6499,
+    "fisher_vs_jax": 0.0325,
+    "holm_vs_triton": 1.0,
+    "holm_vs_jax": 0.1625
+   },
+   {
+    "speed": "13 m/min",
+    "obj": "hairbrush",
+    "k_flash": 3,
+    "k_triton": 1,
+    "k_jax": 0,
+    "wilson_flash": [
+     0.108,
+     0.603
+    ],
+    "wilson_triton": [
+     0.018,
+     0.404
+    ],
+    "fisher_vs_triton": 0.582,
+    "fisher_vs_jax": 0.2105,
+    "holm_vs_triton": 1.0,
+    "holm_vs_jax": 0.6316
+   },
+   {
+    "speed": "15 m/min",
+    "obj": "toy dog",
+    "k_flash": 2,
+    "k_triton": 0,
+    "k_jax": 0,
+    "wilson_flash": [
+     0.057,
+     0.51
+    ],
+    "wilson_triton": [
+     0.0,
+     0.278
+    ],
+    "fisher_vs_triton": 0.4737,
+    "fisher_vs_jax": 0.4737,
+    "holm_vs_triton": 1.0,
+    "holm_vs_jax": 0.9474
+   },
+   {
+    "speed": "15 m/min",
+    "obj": "hairbrush",
+    "k_flash": 1,
+    "k_triton": 0,
+    "k_jax": 0,
+    "wilson_flash": [
+     0.018,
+     0.404
+    ],
+    "wilson_triton": [
+     0.0,
+     0.278
+    ],
+    "fisher_vs_triton": 1.0,
+    "fisher_vs_jax": 1.0,
+    "holm_vs_triton": 1.0,
+    "holm_vs_jax": 1.0
+   }
+  ],
+  "pooled": {
+   "JAX-pi0": {
+    "k": 7,
+    "n": 60,
+    "wilson": [
+     0.058,
+     0.222
+    ]
+   },
+   "Triton-pi0": {
+    "k": 16,
+    "n": 60,
+    "wilson": [
+     0.171,
+     0.39
+    ]
+   },
+   "FLASH+Triton-pi0": {
+    "k": 28,
+    "n": 60,
+    "wilson": [
+     0.346,
+     0.591
+    ]
+   }
+  },
+  "pooled_fisher_flash_vs_triton": 0.03661,
+  "pooled_fisher_flash_vs_jax": 4e-05,
+  "mh_flash_vs_triton": {
+   "or_mh": 3.8571428571428568,
+   "chi2": 6.213513513513512,
+   "p": 0.012677875862780167
+  },
+  "extra_high_15mmin_pooled": {
+   "k_flash": 3,
+   "k_other": 0,
+   "n": 20,
+   "fisher_p": 0.2308
+  },
+  "hairbrush_10mmin": {
+   "k_flash": 9,
+   "k_triton": 4,
+   "fisher_p": 0.0573
+  },
+  "n_needed_example": {
+   "0.5_vs_0.3": 93,
+   "0.2_vs_0.0(근사 0.01)": 40
+  }
+ },
+ "V10_roofline": {
+  "balanced_intensity_from_147TF_1008GBs": 145.833,
+  "paper": 145.79,
+  "bandwidth_implied_GBs": 1008.3,
+  "full_shares_torch": {
+   "encoder": 0.195,
+   "prefill": 0.46,
+   "denoise": 0.345
+  },
+  "full_shares_triton": {
+   "encoder": 0.118,
+   "prefill": 0.564,
+   "denoise": 0.317
+  },
+  "flash_over_full": {
+   "torch": 0.309,
+   "triton": 0.196
+  },
+  "encoder_share_of_flash": {
+   "torch": 0.615,
+   "triton": 0.603
+  },
+  "note": "flash 라운드에서 가장 큰 몫은 이미지 인코더다(Triton 4.7/7.8 = 60%)"
+ },
+ "V11_draft_params": {
+  "gemma2b_layer": 110104576,
+  "extras": 184327,
+  "total": 110288903,
+  "total_M": 110.29,
+  "fp32_bytes_without_bf16_norm": 441147420,
+  "hf_file_bytes": {
+   "draft_libero_10": 441154745,
+   "draft_libero_goal": 441154745,
+   "draft_libero_object": 441154889,
+   "draft_libero_spatial": 441154813
+  },
+  "ratio_file_over_params": 1.000017,
+  "vlm_layers18_plus_embed_B": 2.509,
+  "note": "논문 '약 110M'과 맞다. 초안 블록은 VLM 첫 층과 같은 크기(MLP 16,384)이고 FP32로 저장되어 파일이 약 441 MB"
+ }
+}
