@@ -1,0 +1,1423 @@
+{
+ "paper": "arXiv:2605.24011 v4 (2026-11-05); v1–v3 표 1·2·5 값은 v4와 같음, 표 3은 v1 10회 → v4 20회",
+ "assumptions": [
+  "표 1: 스위트당 500회(부록 I·L의 2,000회 = 4 스위트 × 10 과제 × 50회). 성공 수 = 비율 × 5를 반올림",
+  "표 5: 시행 수가 표에 없어 스위트당 500회로 가정",
+  "표 6·7·11: 스위트당 200회(과제당 20회 × 10 과제, 부록 F·I)",
+  "표 12: 설정당 1,000회(50 과제 × 20회), 성공 수 = 비율 × 10",
+  "검정은 모두 독립 이항 가정(같은 초기 상태 쌍체 정보 없음)"
+ ],
+ "table1": {
+  "rows": {
+   "OFT|fp16|16.0": {
+    "mean_of_4": 96.975,
+    "reported_avg": 96.9,
+    "delta_recomputed": 0.0,
+    "reported_delta": 0.0,
+    "pooled_k_of_2000": 1940,
+    "wilson95_pooled": [
+     96.16,
+     97.66
+    ],
+    "implied_params_B_from_mem": 7.15
+   },
+   "OFT|AWQ|4.0": {
+    "mean_of_4": 96.1,
+    "reported_avg": 96.1,
+    "delta_recomputed": -0.8,
+    "reported_delta": -0.8,
+    "pooled_k_of_2000": 1922,
+    "wilson95_pooled": [
+     95.16,
+     96.86
+    ],
+    "implied_params_B_from_mem": 7.628
+   },
+   "OFT|AWQ|3.0": {
+    "mean_of_4": 91.5,
+    "reported_avg": 91.5,
+    "delta_recomputed": -5.4,
+    "reported_delta": -5.4,
+    "pooled_k_of_2000": 1830,
+    "wilson95_pooled": [
+     90.2,
+     92.64
+    ],
+    "implied_params_B_from_mem": 7.529
+   },
+   "OFT|AWQ|2.0": {
+    "mean_of_4": 0.0,
+    "reported_avg": 0.0,
+    "delta_recomputed": -96.9,
+    "reported_delta": -96.9,
+    "pooled_k_of_2000": 0,
+    "wilson95_pooled": [
+     0.0,
+     0.19
+    ],
+    "implied_params_B_from_mem": 7.111
+   },
+   "OFT|GPTQ|4.0": {
+    "mean_of_4": 94.65,
+    "reported_avg": 94.6,
+    "delta_recomputed": -2.3,
+    "reported_delta": -2.3,
+    "pooled_k_of_2000": 1893,
+    "wilson95_pooled": [
+     93.58,
+     95.55
+    ],
+    "implied_params_B_from_mem": 7.628
+   },
+   "OFT|GPTQ|3.0": {
+    "mean_of_4": 89.1,
+    "reported_avg": 89.0,
+    "delta_recomputed": -7.9,
+    "reported_delta": -7.9,
+    "pooled_k_of_2000": 1782,
+    "wilson95_pooled": [
+     87.66,
+     90.39
+    ],
+    "implied_params_B_from_mem": 7.529
+   },
+   "OFT|GPTQ|2.0": {
+    "mean_of_4": 0.0,
+    "reported_avg": 0.0,
+    "delta_recomputed": -96.9,
+    "reported_delta": -96.9,
+    "pooled_k_of_2000": 0,
+    "wilson95_pooled": [
+     0.0,
+     0.19
+    ],
+    "implied_params_B_from_mem": 7.111
+   },
+   "OFT|QVLA|4.0": {
+    "mean_of_4": 96.825,
+    "reported_avg": 96.8,
+    "delta_recomputed": -0.1,
+    "reported_delta": -0.1,
+    "pooled_k_of_2000": 1937,
+    "wilson95_pooled": [
+     95.99,
+     97.53
+    ],
+    "implied_params_B_from_mem": 7.5
+   },
+   "OFT|QVLA|3.5": {
+    "mean_of_4": 91.275,
+    "reported_avg": 91.3,
+    "delta_recomputed": -5.6,
+    "reported_delta": -5.6,
+    "pooled_k_of_2000": 1825,
+    "wilson95_pooled": [
+     89.93,
+     92.41
+    ],
+    "implied_params_B_from_mem": 7.628
+   },
+   "OFT|QVLA|3.0": {
+    "mean_of_4": 37.4,
+    "reported_avg": 37.4,
+    "delta_recomputed": -59.5,
+    "reported_delta": -59.5,
+    "pooled_k_of_2000": 748,
+    "wilson95_pooled": [
+     35.31,
+     39.54
+    ],
+    "implied_params_B_from_mem": 7.59
+   },
+   "OFT|QVLA|2.5": {
+    "mean_of_4": 0.05,
+    "reported_avg": 0.0,
+    "delta_recomputed": -96.9,
+    "reported_delta": -96.9,
+    "pooled_k_of_2000": 1,
+    "wilson95_pooled": [
+     0.01,
+     0.28
+    ],
+    "implied_params_B_from_mem": 7.294
+   },
+   "OFT|ActQuant|4.0": {
+    "mean_of_4": 96.6,
+    "reported_avg": 96.6,
+    "delta_recomputed": -0.3,
+    "reported_delta": -0.3,
+    "pooled_k_of_2000": 1932,
+    "wilson95_pooled": [
+     95.71,
+     97.31
+    ],
+    "implied_params_B_from_mem": 7.636
+   },
+   "OFT|ActQuant|3.5": {
+    "mean_of_4": 96.45,
+    "reported_avg": 96.5,
+    "delta_recomputed": -0.4,
+    "reported_delta": -0.4,
+    "pooled_k_of_2000": 1929,
+    "wilson95_pooled": [
+     95.55,
+     97.18
+    ],
+    "implied_params_B_from_mem": 7.158
+   },
+   "OFT|ActQuant|3.0": {
+    "mean_of_4": 94.95,
+    "reported_avg": 95.0,
+    "delta_recomputed": -1.9,
+    "reported_delta": -1.9,
+    "pooled_k_of_2000": 1899,
+    "wilson95_pooled": [
+     93.9,
+     95.83
+    ],
+    "implied_params_B_from_mem": 7.314
+   },
+   "OFT|ActQuant|2.5": {
+    "mean_of_4": 90.1,
+    "reported_avg": 90.1,
+    "delta_recomputed": -6.8,
+    "reported_delta": -6.8,
+    "pooled_k_of_2000": 1802,
+    "wilson95_pooled": [
+     88.71,
+     91.33
+    ],
+    "implied_params_B_from_mem": 7.2
+   },
+   "pi05|fp16|16.0": {
+    "mean_of_4": 97.0,
+    "reported_avg": 97.0,
+    "delta_recomputed": 0.0,
+    "reported_delta": 0.0,
+    "pooled_k_of_2000": 1940,
+    "wilson95_pooled": [
+     96.16,
+     97.66
+    ],
+    "implied_params_B_from_mem": 3.35
+   },
+   "pi05|AWQ|4.0": {
+    "mean_of_4": 96.1,
+    "reported_avg": 96.1,
+    "delta_recomputed": -0.9,
+    "reported_delta": -0.9,
+    "pooled_k_of_2000": 1922,
+    "wilson95_pooled": [
+     95.16,
+     96.86
+    ],
+    "implied_params_B_from_mem": 3.429
+   },
+   "pi05|AWQ|3.0": {
+    "mean_of_4": 93.0,
+    "reported_avg": 93.0,
+    "delta_recomputed": -4.0,
+    "reported_delta": -4.0,
+    "pooled_k_of_2000": 1860,
+    "wilson95_pooled": [
+     91.8,
+     94.04
+    ],
+    "implied_params_B_from_mem": 3.36
+   },
+   "pi05|AWQ|2.0": {
+    "mean_of_4": 0.0,
+    "reported_avg": 0.0,
+    "delta_recomputed": -97.0,
+    "reported_delta": -97.0,
+    "pooled_k_of_2000": 0,
+    "wilson95_pooled": [
+     0.0,
+     0.19
+    ],
+    "implied_params_B_from_mem": 3.317
+   },
+   "pi05|GPTQ|4.0": {
+    "mean_of_4": 95.7,
+    "reported_avg": 95.7,
+    "delta_recomputed": -1.3,
+    "reported_delta": -1.3,
+    "pooled_k_of_2000": 1914,
+    "wilson95_pooled": [
+     94.72,
+     96.5
+    ],
+    "implied_params_B_from_mem": 3.429
+   },
+   "pi05|GPTQ|3.0": {
+    "mean_of_4": 91.3,
+    "reported_avg": 91.3,
+    "delta_recomputed": -5.7,
+    "reported_delta": -5.7,
+    "pooled_k_of_2000": 1826,
+    "wilson95_pooled": [
+     89.98,
+     92.46
+    ],
+    "implied_params_B_from_mem": 3.36
+   },
+   "pi05|GPTQ|2.0": {
+    "mean_of_4": 0.0,
+    "reported_avg": 0.0,
+    "delta_recomputed": -97.0,
+    "reported_delta": -97.0,
+    "pooled_k_of_2000": 0,
+    "wilson95_pooled": [
+     0.0,
+     0.19
+    ],
+    "implied_params_B_from_mem": 3.317
+   },
+   "pi05|QVLA|4.0": {
+    "mean_of_4": 95.85,
+    "reported_avg": 95.8,
+    "delta_recomputed": -1.2,
+    "reported_delta": -1.2,
+    "pooled_k_of_2000": 1917,
+    "wilson95_pooled": [
+     94.88,
+     96.64
+    ],
+    "implied_params_B_from_mem": 3.429
+   },
+   "pi05|QVLA|3.5": {
+    "mean_of_4": 94.5,
+    "reported_avg": 94.5,
+    "delta_recomputed": -2.5,
+    "reported_delta": -2.5,
+    "pooled_k_of_2000": 1890,
+    "wilson95_pooled": [
+     93.41,
+     95.42
+    ],
+    "implied_params_B_from_mem": 3.333
+   },
+   "pi05|QVLA|3.0": {
+    "mean_of_4": 92.45,
+    "reported_avg": 92.5,
+    "delta_recomputed": -4.5,
+    "reported_delta": -4.5,
+    "pooled_k_of_2000": 1849,
+    "wilson95_pooled": [
+     91.21,
+     93.53
+    ],
+    "implied_params_B_from_mem": 3.429
+   },
+   "pi05|QVLA|2.5": {
+    "mean_of_4": 79.15,
+    "reported_avg": 79.2,
+    "delta_recomputed": -17.8,
+    "reported_delta": -17.8,
+    "pooled_k_of_2000": 1583,
+    "wilson95_pooled": [
+     77.31,
+     80.87
+    ],
+    "implied_params_B_from_mem": 3.321
+   },
+   "pi05|QVLA|2.0": {
+    "mean_of_4": 0.0,
+    "reported_avg": 0.0,
+    "delta_recomputed": -97.0,
+    "reported_delta": -97.0,
+    "pooled_k_of_2000": 0,
+    "wilson95_pooled": [
+     0.0,
+     0.19
+    ],
+    "implied_params_B_from_mem": 3.404
+   },
+   "pi05|ActQuant|4.0": {
+    "mean_of_4": 96.6,
+    "reported_avg": 96.6,
+    "delta_recomputed": -0.4,
+    "reported_delta": -0.4,
+    "pooled_k_of_2000": 1932,
+    "wilson95_pooled": [
+     95.71,
+     97.31
+    ],
+    "implied_params_B_from_mem": 3.484
+   },
+   "pi05|ActQuant|3.5": {
+    "mean_of_4": 96.25,
+    "reported_avg": 96.3,
+    "delta_recomputed": -0.7,
+    "reported_delta": -0.7,
+    "pooled_k_of_2000": 1925,
+    "wilson95_pooled": [
+     95.32,
+     97.0
+    ],
+    "implied_params_B_from_mem": 3.448
+   },
+   "pi05|ActQuant|3.0": {
+    "mean_of_4": 94.8,
+    "reported_avg": 94.8,
+    "delta_recomputed": -2.2,
+    "reported_delta": -2.2,
+    "pooled_k_of_2000": 1896,
+    "wilson95_pooled": [
+     93.74,
+     95.69
+    ],
+    "implied_params_B_from_mem": 3.429
+   },
+   "pi05|ActQuant|2.5": {
+    "mean_of_4": 85.65,
+    "reported_avg": 85.7,
+    "delta_recomputed": -11.3,
+    "reported_delta": -11.3,
+    "pooled_k_of_2000": 1713,
+    "wilson95_pooled": [
+     84.05,
+     87.12
+    ],
+    "implied_params_B_from_mem": 3.385
+   },
+   "pi05|ActQuant|2.0": {
+    "mean_of_4": 47.8,
+    "reported_avg": 48.0,
+    "delta_recomputed": -49.0,
+    "reported_delta": -49.0,
+    "pooled_k_of_2000": 956,
+    "wilson95_pooled": [
+     45.62,
+     49.99
+    ],
+    "implied_params_B_from_mem": 3.333
+   }
+  },
+  "grid_off": [
+   {
+    "row": "OFT|fp16|16.0",
+    "cells": [
+     "Long 95.1 = 475.5/500"
+    ]
+   },
+   {
+    "row": "OFT|QVLA|4.0",
+    "cells": [
+     "Object 98.7 = 493.5/500"
+    ]
+   },
+   {
+    "row": "OFT|QVLA|3.5",
+    "cells": [
+     "Spatial 82.9 = 414.5/500"
+    ]
+   }
+  ],
+  "avg_mismatch": [
+   {
+    "row": "OFT|fp16|16.0",
+    "mean_of_4": 96.975,
+    "reported": 96.9
+   },
+   {
+    "row": "OFT|GPTQ|3.0",
+    "mean_of_4": 89.1,
+    "reported": 89.0
+   },
+   {
+    "row": "pi05|ActQuant|2.0",
+    "mean_of_4": 47.8,
+    "reported": 48.0
+   }
+  ],
+  "delta_mismatch": [],
+  "comparisons_pooled": [
+   {
+    "cmp": "OFT ActQuant 4.0 vs fp16",
+    "k1": 1932,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -0.4,
+    "newcombe95": [
+     -1.51,
+     0.7
+    ],
+    "p": 0.53,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "OFT ActQuant 4.0 vs QVLA 4.0",
+    "k1": 1932,
+    "k2": 1937,
+    "n": 2000,
+    "diff_pp": -0.25,
+    "newcombe95": [
+     -1.37,
+     0.87
+    ],
+    "p": 0.722,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "OFT ActQuant 3.5 vs fp16",
+    "k1": 1929,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -0.55,
+    "newcombe95": [
+     -1.67,
+     0.56
+    ],
+    "p": 0.374,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "OFT ActQuant 3.5 vs QVLA 3.5",
+    "k1": 1929,
+    "k2": 1825,
+    "n": 2000,
+    "diff_pp": 5.2,
+    "newcombe95": [
+     3.73,
+     6.71
+    ],
+    "p": 6.15e-12,
+    "p_holm": 8e-11
+   },
+   {
+    "cmp": "OFT ActQuant 3.0 vs fp16",
+    "k1": 1899,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -2.05,
+    "newcombe95": [
+     -3.29,
+     -0.83
+    ],
+    "p": 0.00123,
+    "p_holm": 0.011
+   },
+   {
+    "cmp": "OFT ActQuant 3.0 vs AWQ 3.0",
+    "k1": 1899,
+    "k2": 1830,
+    "n": 2000,
+    "diff_pp": 3.45,
+    "newcombe95": [
+     1.9,
+     5.02
+    ],
+    "p": 1.72e-05,
+    "p_holm": 0.000189
+   },
+   {
+    "cmp": "OFT ActQuant 2.5 vs fp16",
+    "k1": 1802,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -6.9,
+    "newcombe95": [
+     -8.44,
+     -5.41
+    ],
+    "p": 1.67e-19,
+    "p_holm": 2.34e-18
+   },
+   {
+    "cmp": "OFT ActQuant 2.5 vs QVLA 2.5",
+    "k1": 1802,
+    "k2": 1,
+    "n": 2000,
+    "diff_pp": 90.05,
+    "newcombe95": [
+     88.64,
+     91.28
+    ],
+    "p": 0.0,
+    "p_holm": 0.0
+   },
+   {
+    "cmp": "pi05 ActQuant 4.0 vs fp16",
+    "k1": 1932,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -0.4,
+    "newcombe95": [
+     -1.51,
+     0.7
+    ],
+    "p": 0.53,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "pi05 ActQuant 4.0 vs AWQ 4.0",
+    "k1": 1932,
+    "k2": 1922,
+    "n": 2000,
+    "diff_pp": 0.5,
+    "newcombe95": [
+     -0.67,
+     1.68
+    ],
+    "p": 0.448,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "pi05 ActQuant 3.5 vs fp16",
+    "k1": 1925,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -0.75,
+    "newcombe95": [
+     -1.89,
+     0.38
+    ],
+    "p": 0.22,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "pi05 ActQuant 3.5 vs QVLA 3.5",
+    "k1": 1925,
+    "k2": 1890,
+    "n": 2000,
+    "diff_pp": 1.75,
+    "newcombe95": [
+     0.44,
+     3.07
+    ],
+    "p": 0.0103,
+    "p_holm": 0.0824
+   },
+   {
+    "cmp": "pi05 ActQuant 3.0 vs fp16",
+    "k1": 1896,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -2.2,
+    "newcombe95": [
+     -3.45,
+     -0.98
+    ],
+    "p": 0.000568,
+    "p_holm": 0.00568
+   },
+   {
+    "cmp": "pi05 ActQuant 3.0 vs AWQ 3.0",
+    "k1": 1896,
+    "k2": 1860,
+    "n": 2000,
+    "diff_pp": 1.8,
+    "newcombe95": [
+     0.32,
+     3.29
+    ],
+    "p": 0.0206,
+    "p_holm": 0.144
+   },
+   {
+    "cmp": "pi05 ActQuant 2.5 vs fp16",
+    "k1": 1713,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -11.35,
+    "newcombe95": [
+     -13.08,
+     -9.66
+    ],
+    "p": 1.08e-39,
+    "p_holm": 1.62e-38
+   },
+   {
+    "cmp": "pi05 ActQuant 2.5 vs QVLA 2.5",
+    "k1": 1713,
+    "k2": 1583,
+    "n": 2000,
+    "diff_pp": 6.5,
+    "newcombe95": [
+     4.15,
+     8.86
+    ],
+    "p": 7.95e-08,
+    "p_holm": 9.54e-07
+   },
+   {
+    "cmp": "pi05 ActQuant 2.0 vs fp16",
+    "k1": 956,
+    "k2": 1940,
+    "n": 2000,
+    "diff_pp": -49.2,
+    "newcombe95": [
+     -51.48,
+     -46.85
+    ],
+    "p": 9.01e-307,
+    "p_holm": 1.44e-305
+   },
+   {
+    "cmp": "pi05 ActQuant 2.0 vs AWQ 2.0",
+    "k1": 956,
+    "k2": 0,
+    "n": 2000,
+    "diff_pp": 47.8,
+    "newcombe95": [
+     45.61,
+     49.99
+    ],
+    "p": 0.0,
+    "p_holm": 0.0
+   }
+  ],
+  "oft_3bpw_vs_fp16_by_suite": [
+   {
+    "suite": "Spatial",
+    "actquant": 464,
+    "fp16": 488,
+    "diff_pp": -4.8,
+    "newcombe95": [
+     -7.6,
+     -2.18
+    ],
+    "p": 0.000532,
+    "p_holm": 0.00213
+   },
+   {
+    "suite": "Object",
+    "actquant": 487,
+    "fp16": 492,
+    "diff_pp": -1.0,
+    "newcombe95": [
+     -2.97,
+     0.87
+    ],
+    "p": 0.378,
+    "p_holm": 0.756
+   },
+   {
+    "suite": "Goal",
+    "actquant": 470,
+    "fp16": 484,
+    "diff_pp": -2.8,
+    "newcombe95": [
+     -5.53,
+     -0.18
+    ],
+    "p": 0.0486,
+    "p_holm": 0.146
+   },
+   {
+    "suite": "Long",
+    "actquant": 478,
+    "fp16": 476,
+    "diff_pp": 0.4,
+    "newcombe95": [
+     -2.27,
+     3.08
+    ],
+    "p": 0.88,
+    "p_holm": 0.88
+   }
+  ],
+  "retain_reading": {
+   "OFT_3.0_absolute": 95.0,
+   "OFT_3.0_relative_to_fp16": 98.04,
+   "pi05_3.0_absolute": 94.8,
+   "pi05_3.0_relative_to_fp16": 97.73,
+   "OFT_2.5_absolute": 90.1,
+   "OFT_2.5_relative": 92.98
+  },
+  "baselines_at_3bpw": {
+   "OFT|AWQ|3.0": 91.5,
+   "OFT|GPTQ|3.0": 89.0,
+   "OFT|QVLA|3.0": 37.4,
+   "pi05|AWQ|3.0": 93.0,
+   "pi05|GPTQ|3.0": 91.3,
+   "pi05|QVLA|3.0": 92.5
+  }
+ },
+ "memory_bpw": {
+  "gguf_bpw_check": {
+   "IQ2_XXS": {
+    "from_struct": 2.0625,
+    "menu": 2.0625,
+    "match": true
+   },
+   "IQ2_XS": {
+    "from_struct": 2.3125,
+    "menu": 2.3125,
+    "match": true
+   },
+   "IQ2_S": {
+    "from_struct": 2.5625,
+    "menu": 2.5625,
+    "match": true
+   },
+   "Q2_K": {
+    "from_struct": 2.625,
+    "menu": 2.625,
+    "match": true
+   },
+   "IQ3_XXS": {
+    "from_struct": 3.0625,
+    "menu": 3.0625,
+    "match": true
+   },
+   "IQ3_S": {
+    "from_struct": 3.4375,
+    "menu": 3.4375,
+    "match": true
+   },
+   "Q3_K": {
+    "from_struct": 3.4375,
+    "menu": 3.4375,
+    "match": true
+   },
+   "IQ4_XS": {
+    "from_struct": 4.25,
+    "menu": 4.25,
+    "match": true
+   },
+   "Q4_K": {
+    "from_struct": 4.5,
+    "menu": 4.5,
+    "match": true
+   },
+   "Q5_K": {
+    "from_struct": 5.5,
+    "menu": 5.5,
+    "match": true
+   },
+   "Q6_K": {
+    "from_struct": 6.5625,
+    "menu": 6.5625,
+    "match": true
+   }
+  },
+  "k_quant_breakdown_bpw": {
+   "Q2_K": {
+    "codes": 2.0,
+    "scales_mins_4bit": 0.5,
+    "superblock_fp16": 0.125,
+    "total": 2.625
+   },
+   "Q3_K": {
+    "codes": 3.0,
+    "scales_6bit": 0.375,
+    "superblock_fp16": 0.0625,
+    "total": 3.4375
+   },
+   "Q4_K": {
+    "codes": 4.0,
+    "scales_mins_6bit": 0.375,
+    "superblock_fp16": 0.125,
+    "total": 4.5
+   },
+   "Q5_K": {
+    "codes": 5.0,
+    "scales_mins_6bit": 0.375,
+    "superblock_fp16": 0.125,
+    "total": 5.5
+   },
+   "Q6_K": {
+    "codes": 6.0,
+    "scales_8bit": 0.5,
+    "superblock_fp16": 0.0625,
+    "total": 6.5625
+   }
+  },
+  "fp16_OFT": {
+   "reported": 14.3,
+   "as_GiB_to_GB": 15.35,
+   "params_B_if_GB": 7.15,
+   "params_B_if_GiB": 7.677,
+   "bitvla_table2_OFT_fp16_GB": 15.4,
+   "bitvla_table1_OFT_params_B": 7.7
+  },
+  "ratios": {
+   "OFT_14.3_over_2.7": 5.296,
+   "OFT_backbone_only_(14.3-0.4)/(2.7-0.4)": 6.043,
+   "pi05_6.7_over_2.7_(Table3)": 2.481,
+   "pi05_6.7_over_2.4_(Table1_ActQuant_3.0)": 2.792,
+   "peak_vram_15.3_over_3.8_(Table13)": 4.026
+  },
+  "OFT_implied_params_B_by_row": {
+   "OFT|fp16|16.0": 7.15,
+   "OFT|AWQ|4.0": 7.63,
+   "OFT|AWQ|3.0": 7.53,
+   "OFT|AWQ|2.0": 7.11,
+   "OFT|GPTQ|4.0": 7.63,
+   "OFT|GPTQ|3.0": 7.53,
+   "OFT|GPTQ|2.0": 7.11,
+   "OFT|QVLA|4.0": 7.5,
+   "OFT|QVLA|3.5": 7.63,
+   "OFT|QVLA|3.0": 7.59,
+   "OFT|QVLA|2.5": 7.29,
+   "OFT|ActQuant|4.0": 7.64,
+   "OFT|ActQuant|3.5": 7.16,
+   "OFT|ActQuant|3.0": 7.31,
+   "OFT|ActQuant|2.5": 7.2
+  },
+  "OFT_implied_params_range": [
+   7.11,
+   7.64
+  ],
+  "pi05_implied_params_B_by_row": {
+   "pi05|fp16|16.0": 3.35,
+   "pi05|AWQ|4.0": 3.43,
+   "pi05|AWQ|3.0": 3.36,
+   "pi05|AWQ|2.0": 3.32,
+   "pi05|GPTQ|4.0": 3.43,
+   "pi05|GPTQ|3.0": 3.36,
+   "pi05|GPTQ|2.0": 3.32,
+   "pi05|QVLA|4.0": 3.43,
+   "pi05|QVLA|3.5": 3.33,
+   "pi05|QVLA|3.0": 3.43,
+   "pi05|QVLA|2.5": 3.32,
+   "pi05|QVLA|2.0": 3.4,
+   "pi05|ActQuant|4.0": 3.48,
+   "pi05|ActQuant|3.5": 3.45,
+   "pi05|ActQuant|3.0": 3.43,
+   "pi05|ActQuant|2.5": 3.38,
+   "pi05|ActQuant|2.0": 3.33
+  },
+  "quantized_fraction_from_VLA_bpw": {
+   "OFT|AWQ|4.0": 0.975,
+   "OFT|AWQ|3.0": 0.969,
+   "OFT|AWQ|2.0": 0.95,
+   "OFT|GPTQ|4.0": 0.975,
+   "OFT|GPTQ|3.0": 0.969,
+   "OFT|GPTQ|2.0": 0.95,
+   "OFT|QVLA|4.0": 0.933,
+   "OFT|QVLA|3.5": 0.936,
+   "OFT|QVLA|3.0": 0.931,
+   "OFT|QVLA|2.5": 0.933,
+   "OFT|ActQuant|4.0": 0.967,
+   "OFT|ActQuant|3.5": 0.976,
+   "OFT|ActQuant|3.0": 0.962,
+   "OFT|ActQuant|2.5": 0.963,
+   "pi05|AWQ|4.0": 0.867,
+   "pi05|AWQ|3.0": 0.846,
+   "pi05|AWQ|2.0": 0.85,
+   "pi05|GPTQ|4.0": 0.867,
+   "pi05|GPTQ|3.0": 0.846,
+   "pi05|GPTQ|2.0": 0.85,
+   "pi05|QVLA|4.0": 0.808,
+   "pi05|QVLA|3.5": 0.8,
+   "pi05|QVLA|3.0": 0.8,
+   "pi05|QVLA|2.5": 0.793,
+   "pi05|QVLA|2.0": 0.807,
+   "pi05|ActQuant|4.0": 0.817,
+   "pi05|ActQuant|3.5": 0.816,
+   "pi05|ActQuant|3.0": 0.8,
+   "pi05|ActQuant|2.5": 0.8,
+   "pi05|ActQuant|2.0": 0.8
+  },
+  "table13_overhead": {
+   "fp16": 1.0,
+   "4.0": 1.1,
+   "3.5": 1.1,
+   "3.0": 1.1,
+   "2.5": 1.1
+  },
+  "table13_vs_table1_ActQuant_mem": {
+   "4.0": [
+    4.2,
+    4.2
+   ],
+   "3.5": [
+    3.4,
+    3.4
+   ],
+   "3.0": [
+    3.2,
+    3.2
+   ],
+   "2.5": [
+    2.7,
+    2.7
+   ]
+  },
+  "appendixHI_pi05": {
+   "layer_params_M": {
+    "Q": 4.194,
+    "K": 0.524,
+    "V": 0.524,
+    "O": 4.194,
+    "gate": 33.554,
+    "up": 33.554,
+    "down": 33.554
+   },
+   "KV_share_pct": 0.952,
+   "FFN_share_pct": 91.43,
+   "LLM_blocks_params_B_18_layers": 1.982,
+   "implied_QO_avg_bpw_for_2.35": 2.55,
+   "all_at_IQ2_XS_floor_bpw": 2.3125,
+   "if_floor_were_Q2_K_2.625_min_avg": 2.641
+  },
+  "appendixI_combined_bpw": {
+   "vision_0.40B": 2.533,
+   "vision_0.43B": 2.544
+  },
+  "oft_llm_blocks_params_B": 6.476,
+  "oft_224_tensors": 224
+ },
+ "table2": {
+  "F16": {
+   "A6000": 0.896,
+   "M4Pro": 1.039,
+   "AGXThor": 0.896
+  },
+  "Q8_0": {
+   "A6000": 1.233,
+   "M4Pro": 1.254,
+   "AGXThor": 1.131
+  },
+  "Q4_K_M": {
+   "A6000": 1.523,
+   "M4Pro": 1.32,
+   "AGXThor": 1.287
+  },
+  "note": "표 2의 C/C++ 빌드는 F16, Q8_0, Q4_K_M 세 가지이고 ActQuant 4비트 미만 행은 없다",
+  "M4Pro_50_50_F16_cv": 0.519
+ },
+ "table3": {
+  "v1": {
+   "fp16": "31/40",
+   "ActQuant": "30/40",
+   "fp16_pct": 77.5,
+   "act_pct": 75.0,
+   "wilson_fp16": [
+    62.5,
+    87.68
+   ],
+   "wilson_act": [
+    59.81,
+    85.81
+   ],
+   "diff_newcombe95": [
+    -20.79,
+    15.99
+   ],
+   "p_fisher": 1.0,
+   "per_task_p": [
+    0.582,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "v4": {
+   "fp16": "62/80",
+   "ActQuant": "60/80",
+   "fp16_pct": 77.5,
+   "act_pct": 75.0,
+   "wilson_fp16": [
+    67.21,
+    85.27
+   ],
+   "wilson_act": [
+    64.52,
+    83.19
+   ],
+   "diff_newcombe95": [
+    -15.55,
+    10.65
+   ],
+   "p_fisher": 0.8528,
+   "per_task_p": [
+    0.2351,
+    1.0,
+    1.0,
+    0.7164
+   ]
+  },
+  "v4_equals_2x_v1_every_cell": true,
+  "n_total_per_arm_for_halfwidth_5pp": 561
+ },
+ "table4": {
+  "avg_pct": {
+   "fp16": 58.33,
+   "AWQ3.0": 41.67,
+   "ActQuant3.0": 53.33,
+   "ActQuant2.5": 50.0
+  },
+  "tests": [
+   {
+    "cmp": "ActQuant3.0 vs AWQ3.0 place_screwdriver",
+    "k": "17/20 vs 15/20",
+    "p": 0.6948,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs AWQ3.0 disassemble_screwdriver",
+    "k": "7/20 vs 5/20",
+    "p": 0.7311,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs AWQ3.0 screw_handoff",
+    "k": "8/20 vs 5/20",
+    "p": 0.5006,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs AWQ3.0 pooled",
+    "k": "32/60 vs 25/60",
+    "p": 0.2727,
+    "newcombe95": [
+     -6.04,
+     28.39
+    ],
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant2.5 vs AWQ3.0 place_screwdriver",
+    "k": "17/20 vs 15/20",
+    "p": 0.6948,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant2.5 vs AWQ3.0 disassemble_screwdriver",
+    "k": "6/20 vs 5/20",
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant2.5 vs AWQ3.0 screw_handoff",
+    "k": "7/20 vs 5/20",
+    "p": 0.7311,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant2.5 vs AWQ3.0 pooled",
+    "k": "30/60 vs 25/60",
+    "p": 0.4638,
+    "newcombe95": [
+     -9.25,
+     25.22
+    ],
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs fp16 place_screwdriver",
+    "k": "17/20 vs 18/20",
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs fp16 disassemble_screwdriver",
+    "k": "7/20 vs 7/20",
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs fp16 screw_handoff",
+    "k": "8/20 vs 10/20",
+    "p": 0.7512,
+    "p_holm": 1.0
+   },
+   {
+    "cmp": "ActQuant3.0 vs fp16 pooled",
+    "k": "32/60 vs 35/60",
+    "p": 0.7133,
+    "newcombe95": [
+     -22.02,
+     12.43
+    ],
+    "p_holm": 1.0
+   }
+  ],
+  "wilson": {
+   "fp16": [
+    [
+     69.9,
+     97.21
+    ],
+    [
+     18.12,
+     56.71
+    ],
+    [
+     29.93,
+     70.07
+    ]
+   ],
+   "AWQ3.0": [
+    [
+     53.13,
+     88.81
+    ],
+    [
+     11.19,
+     46.87
+    ],
+    [
+     11.19,
+     46.87
+    ]
+   ],
+   "ActQuant3.0": [
+    [
+     63.96,
+     94.76
+    ],
+    [
+     18.12,
+     56.71
+    ],
+    [
+     21.88,
+     61.34
+    ]
+   ],
+   "ActQuant2.5": [
+    [
+     63.96,
+     94.76
+    ],
+    [
+     14.55,
+     51.9
+    ],
+    [
+     18.12,
+     56.71
+    ]
+   ]
+  }
+ },
+ "table5": {
+  "rows": [
+   {
+    "row": "fp16",
+    "bpw": 16.0,
+    "mean_of_4": 96.975,
+    "reported": 96.9,
+    "k_of_2000": 1940
+   },
+   {
+    "row": "RTN",
+    "bpw": 2.6,
+    "mean_of_4": 4.45,
+    "reported": 4.5,
+    "k_of_2000": 89
+   },
+   {
+    "row": "+magnitude",
+    "bpw": 2.6,
+    "mean_of_4": 57.65,
+    "reported": 57.7,
+    "k_of_2000": 1153
+   },
+   {
+    "row": "+ActionOnlyFisher",
+    "bpw": 2.6,
+    "mean_of_4": 88.4,
+    "reported": 88.4,
+    "k_of_2000": 1768
+   },
+   {
+    "row": "+ActionMixedFisher",
+    "bpw": 2.6,
+    "mean_of_4": 89.85,
+    "reported": 89.9,
+    "k_of_2000": 1797
+   },
+   {
+    "row": "+HSIC",
+    "bpw": 2.7,
+    "mean_of_4": 92.1,
+    "reported": 92.1,
+    "k_of_2000": 1842
+   }
+  ],
+  "steps": [
+   {
+    "step": "+magnitude",
+    "gain_pp": 53.2,
+    "newcombe95": [
+     50.81,
+     55.5
+    ],
+    "p": 0.0
+   },
+   {
+    "step": "+ActionOnlyFisher",
+    "gain_pp": 30.75,
+    "newcombe95": [
+     28.14,
+     33.3
+    ],
+    "p": 5.18e-111
+   },
+   {
+    "step": "+ActionMixedFisher",
+    "gain_pp": 1.45,
+    "newcombe95": [
+     -0.48,
+     3.39
+    ],
+    "p": 0.155
+   },
+   {
+    "step": "+HSIC",
+    "gain_pp": 2.25,
+    "newcombe95": [
+     0.48,
+     4.03
+    ],
+    "p": 0.0151
+   }
+  ],
+  "note": "마지막 행만 2.7 bpw(나머지 2.6). HSIC 몫 +2.2%p에는 0.1 bpw 예산 차이가 섞여 있다",
+  "table1_OFT_2.5_vs_table5_full_2.7": [
+   90.1,
+   92.1
+  ]
+ },
+ "appendix": {
+  "table6": {
+   "mean": 86.775,
+   "sd_sample": 1.455,
+   "sd_pop": 1.26,
+   "mean_of_4_each": {
+    "paper": 85.65,
+    "s43": 86.0,
+    "s44": 86.5,
+    "s45": 88.875
+   },
+   "grid_200_per_suite": {
+    "paper": false,
+    "s43": true,
+    "s44": true,
+    "s45": true
+   },
+   "grid_500_per_suite": {
+    "paper": true,
+    "s43": false,
+    "s44": true,
+    "s45": false
+   },
+   "tensors_identical": {
+    "pct": 95.2,
+    "of": 126,
+    "k": 120,
+    "check": 95.24
+   }
+  },
+  "table7": {
+   "diff": 1.3,
+   "mean40": 84.375
+  },
+  "table8": {
+   "binom_sd_pp_at_p0.954_n2000": 0.468,
+   "sd_of_difference_two_runs": 0.662,
+   "range_3.0": 0.9,
+   "range_3.5": 0.5,
+   "best_alpha_3.0": 0.0,
+   "alpha0.5_vs_table1": {
+    "3.0": [
+     95.4,
+     95.0,
+     0.4
+    ],
+    "3.5": [
+     95.7,
+     96.5,
+     -0.8
+    ]
+   },
+   "alpha0_vs_alpha1_3.0_p": 0.1923
+  },
+  "table10": {
+   "reduction_vs_heuristic_pct": 30.84,
+   "reduction_vs_proxy_pct": 20.81
+  },
+  "table11": {
+   "avg_heuristic": 83.125,
+   "avg_hsic": 86.0,
+   "per_suite_p": [
+    0.2726,
+    0.2589,
+    1.0,
+    0.1848
+   ],
+   "per_suite_p_holm": [
+    0.7766,
+    0.7766,
+    1.0,
+    0.7393
+   ],
+   "pooled_p": 0.1278,
+   "pooled_newcombe95": [
+    -0.67,
+    6.42
+   ],
+   "hsic_86.0_vs_table1_85.7": true
+  },
+  "table12": {
+   "avg_check": {
+    "fp16": 49.0,
+    "AWQ3": 37.55,
+    "AWQ2": 10.9,
+    "GPTQ3": 40.35,
+    "GPTQ2": 0.35,
+    "ActQuant3": 41.25,
+    "ActQuant2": 41.55
+   },
+   "ActQuant3_vs_GPTQ3_pooled_p": 0.5844,
+   "ActQuant3_vs_AWQ3_pooled_p": 0.0182,
+   "ActQuant2_vs_ActQuant3_pooled_p": 0.8725,
+   "ActQuant3_vs_fp16_pooled_p": 9.8e-07,
+   "ActQuant3_vs_fp16_diff_pp": -7.75,
+   "paired_gain_randomized_vs_AWQ": 4.8,
+   "note": "1,000회를 50과제 × 20회로 보고 성공 수를 비율 × 10으로 둠(가정)"
+  },
+  "table14": {
+   "gap_3.0_by_suite": {
+    "Spatial": 49.8,
+    "Object": 39.4,
+    "Goal": 71.0,
+    "Long": 59.2
+   },
+   "claim_range": "35–70 points",
+   "mean_512_3.0": 40.1,
+   "mean_512_4.0": 97.0,
+   "mean_512_3.5": 92.4,
+   "ratio_512_over_60": 8.533,
+   "frames_over_128": 663.4,
+   "cells_differing_from_table1": [
+    {
+     "method": "ActQuant",
+     "bpw": 3.5,
+     "suite": "Long",
+     "table14": 95.8,
+     "table1": 95.6
+    }
+   ]
+  },
+  "table15": {
+   "ratios": {
+    "early": 1.132,
+    "mid": 1.441,
+    "late": 1.129
+   },
+   "act_38_50_wilson": [
+    62.59,
+    85.7
+   ],
+   "rtn_6_50_wilson": [
+    5.62,
+    23.8
+   ],
+   "p": 8.14e-11,
+   "table1_goal_2.5": {
+    "OFT": 84.8,
+    "pi05": 74.0
+   },
+   "table5_RTN_goal_2.6": 0.0,
+   "note": "표 15의 모델 이름이 본문·캡션에 없다"
+  },
+  "appendixL_512_of_1700_pct": 30.12
+ }
+}
