@@ -1,0 +1,1946 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "config": {
+    "T": 40,
+    "D": 8,
+    "hidden": 16,
+    "delta": 2.0,
+    "bump": 1.2,
+    "epochs": 120,
+    "batch": 64,
+    "alphas": [
+      0.15,
+      0.2,
+      0.25
+    ],
+    "lambda": 0.1,
+    "m_r": 1.0,
+    "m_o": 0.2,
+    "rollouts_per_task": 50,
+    "tasks_seen_unseen": [
+      7,
+      3
+    ]
+  },
+  "runtime_s": 34.9,
+  "summary": {
+    "uniform": {
+      "seen": {
+        "AUROC": {
+          "mean": 0.8536,
+          "sd": 0.0588
+        },
+        "code_bACC": {
+          "mean": 0.6615,
+          "sd": 0.1494
+        },
+        "code_TWA": {
+          "mean": 0.5295,
+          "sd": 0.0326
+        },
+        "code_FA": {
+          "mean": 0.3319,
+          "sd": 0.1522
+        },
+        "conformal_FA": {
+          "mean": 0.2496,
+          "sd": 0.1523
+        },
+        "conformal_bACC": {
+          "mean": 0.6561,
+          "sd": 0.1536
+        },
+        "lag_mean": {
+          "mean": 0.2422,
+          "sd": 0.2566
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.6507,
+          "sd": 0.3673
+        },
+        "onset_abs_err": {
+          "mean": 0.2084,
+          "sd": 0.0332
+        },
+        "onset_signed_err": {
+          "mean": -0.0534,
+          "sd": 0.0586
+        },
+        "peak_minus_tau": {
+          "mean": 0.2782,
+          "sd": 0.0392
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5601,
+          "sd": 0.0755
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.8844,
+          "sd": 0.0269
+        },
+        "mean_score_success": {
+          "mean": 0.4376,
+          "sd": 0.0911
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.4953,
+          "sd": 0.0395
+        },
+        "mean_score_post_onset": {
+          "mean": 0.8958,
+          "sd": 0.0202
+        },
+        "n_cal_success": {
+          "mean": 12.4,
+          "sd": 4.0373
+        }
+      },
+      "unseen": {
+        "AUROC": {
+          "mean": 0.8427,
+          "sd": 0.1148
+        },
+        "code_bACC": {
+          "mean": 0.6295,
+          "sd": 0.1797
+        },
+        "code_TWA": {
+          "mean": 0.4851,
+          "sd": 0.0932
+        },
+        "code_FA": {
+          "mean": 0.3479,
+          "sd": 0.2046
+        },
+        "conformal_FA": {
+          "mean": 0.3066,
+          "sd": 0.1827
+        },
+        "conformal_bACC": {
+          "mean": 0.6378,
+          "sd": 0.1836
+        },
+        "lag_mean": {
+          "mean": 0.1971,
+          "sd": 0.2422
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.5885,
+          "sd": 0.3274
+        },
+        "onset_abs_err": {
+          "mean": 0.2239,
+          "sd": 0.0215
+        },
+        "onset_signed_err": {
+          "mean": -0.0483,
+          "sd": 0.0611
+        },
+        "peak_minus_tau": {
+          "mean": 0.2656,
+          "sd": 0.0365
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5273,
+          "sd": 0.094
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.8626,
+          "sd": 0.0736
+        },
+        "mean_score_success": {
+          "mean": 0.4672,
+          "sd": 0.108
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.4806,
+          "sd": 0.109
+        },
+        "mean_score_post_onset": {
+          "mean": 0.8788,
+          "sd": 0.0519
+        },
+        "n_cal_success": {
+          "mean": 48.0,
+          "sd": 4.3012
+        }
+      }
+    },
+    "mil_max": {
+      "seen": {
+        "AUROC": {
+          "mean": 0.9741,
+          "sd": 0.0171
+        },
+        "code_bACC": {
+          "mean": 0.8686,
+          "sd": 0.0447
+        },
+        "code_TWA": {
+          "mean": 0.5649,
+          "sd": 0.0426
+        },
+        "code_FA": {
+          "mean": 0.2344,
+          "sd": 0.0951
+        },
+        "conformal_FA": {
+          "mean": 0.1723,
+          "sd": 0.0677
+        },
+        "conformal_bACC": {
+          "mean": 0.8939,
+          "sd": 0.0386
+        },
+        "lag_mean": {
+          "mean": -0.0836,
+          "sd": 0.0389
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.1107,
+          "sd": 0.0756
+        },
+        "onset_abs_err": {
+          "mean": 0.1714,
+          "sd": 0.0168
+        },
+        "onset_signed_err": {
+          "mean": 0.1567,
+          "sd": 0.0194
+        },
+        "peak_minus_tau": {
+          "mean": 0.3281,
+          "sd": 0.0167
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.52,
+          "sd": 0.0478
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9773,
+          "sd": 0.0126
+        },
+        "mean_score_success": {
+          "mean": 0.0185,
+          "sd": 0.0163
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0093,
+          "sd": 0.0086
+        },
+        "mean_score_post_onset": {
+          "mean": 0.7934,
+          "sd": 0.0564
+        },
+        "n_cal_success": {
+          "mean": 12.4,
+          "sd": 4.0373
+        }
+      },
+      "unseen": {
+        "AUROC": {
+          "mean": 0.9575,
+          "sd": 0.0343
+        },
+        "code_bACC": {
+          "mean": 0.7401,
+          "sd": 0.1083
+        },
+        "code_TWA": {
+          "mean": 0.4943,
+          "sd": 0.0662
+        },
+        "code_FA": {
+          "mean": 0.4563,
+          "sd": 0.1524
+        },
+        "conformal_FA": {
+          "mean": 0.4059,
+          "sd": 0.1446
+        },
+        "conformal_bACC": {
+          "mean": 0.7622,
+          "sd": 0.1134
+        },
+        "lag_mean": {
+          "mean": 0.0612,
+          "sd": 0.1363
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.3266,
+          "sd": 0.1694
+        },
+        "onset_abs_err": {
+          "mean": 0.1596,
+          "sd": 0.0084
+        },
+        "onset_signed_err": {
+          "mean": 0.129,
+          "sd": 0.0343
+        },
+        "peak_minus_tau": {
+          "mean": 0.3331,
+          "sd": 0.0185
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.4999,
+          "sd": 0.0781
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.964,
+          "sd": 0.0193
+        },
+        "mean_score_success": {
+          "mean": 0.0578,
+          "sd": 0.058
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0348,
+          "sd": 0.0356
+        },
+        "mean_score_post_onset": {
+          "mean": 0.8419,
+          "sd": 0.0336
+        },
+        "n_cal_success": {
+          "mean": 48.0,
+          "sd": 4.3012
+        }
+      }
+    },
+    "inter": {
+      "seen": {
+        "AUROC": {
+          "mean": 0.9804,
+          "sd": 0.0106
+        },
+        "code_bACC": {
+          "mean": 0.8331,
+          "sd": 0.0916
+        },
+        "code_TWA": {
+          "mean": 0.5557,
+          "sd": 0.0515
+        },
+        "code_FA": {
+          "mean": 0.3132,
+          "sd": 0.1915
+        },
+        "conformal_FA": {
+          "mean": 0.1889,
+          "sd": 0.1369
+        },
+        "conformal_bACC": {
+          "mean": 0.8898,
+          "sd": 0.0586
+        },
+        "lag_mean": {
+          "mean": -0.0238,
+          "sd": 0.1107
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.225,
+          "sd": 0.256
+        },
+        "onset_abs_err": {
+          "mean": 0.1739,
+          "sd": 0.0132
+        },
+        "onset_signed_err": {
+          "mean": 0.1646,
+          "sd": 0.0054
+        },
+        "peak_minus_tau": {
+          "mean": 0.3353,
+          "sd": 0.0215
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5287,
+          "sd": 0.071
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9792,
+          "sd": 0.0036
+        },
+        "mean_score_success": {
+          "mean": 0.0104,
+          "sd": 0.0047
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0034,
+          "sd": 0.0028
+        },
+        "mean_score_post_onset": {
+          "mean": 0.7871,
+          "sd": 0.0335
+        },
+        "n_cal_success": {
+          "mean": 12.4,
+          "sd": 4.0373
+        }
+      },
+      "unseen": {
+        "AUROC": {
+          "mean": 0.9656,
+          "sd": 0.0245
+        },
+        "code_bACC": {
+          "mean": 0.8303,
+          "sd": 0.0716
+        },
+        "code_TWA": {
+          "mean": 0.5405,
+          "sd": 0.0564
+        },
+        "code_FA": {
+          "mean": 0.3224,
+          "sd": 0.1317
+        },
+        "conformal_FA": {
+          "mean": 0.2959,
+          "sd": 0.1127
+        },
+        "conformal_bACC": {
+          "mean": 0.843,
+          "sd": 0.0607
+        },
+        "lag_mean": {
+          "mean": -0.0339,
+          "sd": 0.0665
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.1905,
+          "sd": 0.1033
+        },
+        "onset_abs_err": {
+          "mean": 0.1735,
+          "sd": 0.014
+        },
+        "onset_signed_err": {
+          "mean": 0.152,
+          "sd": 0.0335
+        },
+        "peak_minus_tau": {
+          "mean": 0.3454,
+          "sd": 0.0197
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5195,
+          "sd": 0.0608
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9661,
+          "sd": 0.0154
+        },
+        "mean_score_success": {
+          "mean": 0.0368,
+          "sd": 0.0336
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0199,
+          "sd": 0.0228
+        },
+        "mean_score_post_onset": {
+          "mean": 0.796,
+          "sd": 0.0532
+        },
+        "n_cal_success": {
+          "mean": 48.0,
+          "sd": 4.3012
+        }
+      }
+    },
+    "inter_intra": {
+      "seen": {
+        "AUROC": {
+          "mean": 0.9788,
+          "sd": 0.0167
+        },
+        "code_bACC": {
+          "mean": 0.8558,
+          "sd": 0.0577
+        },
+        "code_TWA": {
+          "mean": 0.571,
+          "sd": 0.0543
+        },
+        "code_FA": {
+          "mean": 0.2666,
+          "sd": 0.1207
+        },
+        "conformal_FA": {
+          "mean": 0.1862,
+          "sd": 0.1242
+        },
+        "conformal_bACC": {
+          "mean": 0.8899,
+          "sd": 0.0594
+        },
+        "lag_mean": {
+          "mean": -0.0398,
+          "sd": 0.0805
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.1962,
+          "sd": 0.2015
+        },
+        "onset_abs_err": {
+          "mean": 0.1755,
+          "sd": 0.0123
+        },
+        "onset_signed_err": {
+          "mean": 0.1662,
+          "sd": 0.0057
+        },
+        "peak_minus_tau": {
+          "mean": 0.3365,
+          "sd": 0.03
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5258,
+          "sd": 0.0732
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9772,
+          "sd": 0.009
+        },
+        "mean_score_success": {
+          "mean": 0.0085,
+          "sd": 0.0046
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0021,
+          "sd": 0.0014
+        },
+        "mean_score_post_onset": {
+          "mean": 0.7812,
+          "sd": 0.0396
+        },
+        "n_cal_success": {
+          "mean": 12.4,
+          "sd": 4.0373
+        }
+      },
+      "unseen": {
+        "AUROC": {
+          "mean": 0.9763,
+          "sd": 0.0115
+        },
+        "code_bACC": {
+          "mean": 0.8336,
+          "sd": 0.0696
+        },
+        "code_TWA": {
+          "mean": 0.5451,
+          "sd": 0.05
+        },
+        "code_FA": {
+          "mean": 0.3165,
+          "sd": 0.127
+        },
+        "conformal_FA": {
+          "mean": 0.2881,
+          "sd": 0.1277
+        },
+        "conformal_bACC": {
+          "mean": 0.8478,
+          "sd": 0.0691
+        },
+        "lag_mean": {
+          "mean": -0.0307,
+          "sd": 0.0608
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.1931,
+          "sd": 0.1019
+        },
+        "onset_abs_err": {
+          "mean": 0.171,
+          "sd": 0.0178
+        },
+        "onset_signed_err": {
+          "mean": 0.1513,
+          "sd": 0.0286
+        },
+        "peak_minus_tau": {
+          "mean": 0.3404,
+          "sd": 0.0149
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.5292,
+          "sd": 0.0591
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9701,
+          "sd": 0.01
+        },
+        "mean_score_success": {
+          "mean": 0.0323,
+          "sd": 0.034
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0169,
+          "sd": 0.0199
+        },
+        "mean_score_post_onset": {
+          "mean": 0.7961,
+          "sd": 0.054
+        },
+        "n_cal_success": {
+          "mean": 48.0,
+          "sd": 4.3012
+        }
+      }
+    },
+    "oracle_step": {
+      "seen": {
+        "AUROC": {
+          "mean": 0.9764,
+          "sd": 0.0121
+        },
+        "code_bACC": {
+          "mean": 0.7363,
+          "sd": 0.124
+        },
+        "code_TWA": {
+          "mean": 0.5255,
+          "sd": 0.0292
+        },
+        "code_FA": {
+          "mean": 0.261,
+          "sd": 0.1037
+        },
+        "conformal_FA": {
+          "mean": 0.1807,
+          "sd": 0.0872
+        },
+        "conformal_bACC": {
+          "mean": 0.7391,
+          "sd": 0.1385
+        },
+        "lag_mean": {
+          "mean": -0.0531,
+          "sd": 0.1537
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.2495,
+          "sd": 0.1642
+        },
+        "onset_abs_err": {
+          "mean": 0.0957,
+          "sd": 0.0125
+        },
+        "onset_signed_err": {
+          "mean": 0.0581,
+          "sd": 0.0188
+        },
+        "peak_minus_tau": {
+          "mean": 0.32,
+          "sd": 0.0213
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.4293,
+          "sd": 0.0131
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.978,
+          "sd": 0.0106
+        },
+        "mean_score_success": {
+          "mean": 0.0683,
+          "sd": 0.0159
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0417,
+          "sd": 0.0155
+        },
+        "mean_score_post_onset": {
+          "mean": 0.9137,
+          "sd": 0.0421
+        },
+        "n_cal_success": {
+          "mean": 12.4,
+          "sd": 4.0373
+        }
+      },
+      "unseen": {
+        "AUROC": {
+          "mean": 0.9578,
+          "sd": 0.0184
+        },
+        "code_bACC": {
+          "mean": 0.7738,
+          "sd": 0.103
+        },
+        "code_TWA": {
+          "mean": 0.5174,
+          "sd": 0.0409
+        },
+        "code_FA": {
+          "mean": 0.2679,
+          "sd": 0.1332
+        },
+        "conformal_FA": {
+          "mean": 0.2339,
+          "sd": 0.1127
+        },
+        "conformal_bACC": {
+          "mean": 0.7703,
+          "sd": 0.0995
+        },
+        "lag_mean": {
+          "mean": -0.0876,
+          "sd": 0.1075
+        },
+        "alarm_before_onset_frac": {
+          "mean": 0.2038,
+          "sd": 0.1571
+        },
+        "onset_abs_err": {
+          "mean": 0.1058,
+          "sd": 0.0118
+        },
+        "onset_signed_err": {
+          "mean": 0.0574,
+          "sd": 0.0183
+        },
+        "peak_minus_tau": {
+          "mean": 0.3159,
+          "sd": 0.0217
+        },
+        "pre_onset_vs_success_step_AUROC": {
+          "mean": 0.4473,
+          "sd": 0.0375
+        },
+        "post_onset_vs_success_step_AUROC": {
+          "mean": 0.9703,
+          "sd": 0.008
+        },
+        "mean_score_success": {
+          "mean": 0.0844,
+          "sd": 0.0211
+        },
+        "mean_score_pre_onset": {
+          "mean": 0.0527,
+          "sd": 0.0122
+        },
+        "mean_score_post_onset": {
+          "mean": 0.8931,
+          "sd": 0.0204
+        },
+        "n_cal_success": {
+          "mean": 48.0,
+          "sd": 4.3012
+        }
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "counts": {
+        "train": 210,
+        "calibration": 35,
+        "seen": 105,
+        "unseen": 150
+      },
+      "train_failures": 123,
+      "uniform": {
+        "seen": {
+          "n_cal_success": 11,
+          "n_test_success": 41,
+          "n_test_failure": 64,
+          "AUROC": 0.7801067073170732,
+          "code_bACC": 0.48373983739837395,
+          "conformal_bACC": 0.48824949186991873,
+          "code_FA": 0.3658536585365854,
+          "conformal_FA": 0.26829268292682923,
+          "code_TWA": 0.47879192073170734,
+          "conformal_TWA": 0.48434324186991873,
+          "lag_mean": 0.512914862914863,
+          "alarm_before_onset_frac": 1.0,
+          "onset_abs_err": 0.259765625,
+          "onset_signed_err": -0.141015625,
+          "peak_minus_tau": 0.257421875,
+          "pre_onset_vs_success_step_AUROC": 0.44719450603596944,
+          "post_onset_vs_success_step_AUROC": 0.8595837318667304,
+          "mean_score_success": 0.5921109914779663,
+          "mean_score_pre_onset": 0.5300936102867126,
+          "mean_score_post_onset": 0.9141029715538025
+        },
+        "unseen": {
+          "n_cal_success": 41,
+          "n_test_success": 77,
+          "n_test_failure": 73,
+          "AUROC": 0.6509517879380893,
+          "code_bACC": 0.4065112969222558,
+          "conformal_bACC": 0.40820138765344244,
+          "code_FA": 0.3376623376623377,
+          "conformal_FA": 0.31601731601731603,
+          "code_TWA": 0.40297248413686776,
+          "conformal_TWA": 0.40717399039316854,
+          "lag_mean": 0.5475,
+          "alarm_before_onset_frac": 0.9777777777777779,
+          "onset_abs_err": 0.23972602739726026,
+          "onset_signed_err": -0.021917808219178082,
+          "peak_minus_tau": 0.20753424657534247,
+          "pre_onset_vs_success_step_AUROC": 0.3692809510848433,
+          "post_onset_vs_success_step_AUROC": 0.7420829040479353,
+          "mean_score_success": 0.5711837410926819,
+          "mean_score_pre_onset": 0.3844097852706909,
+          "mean_score_post_onset": 0.8265542387962341
+        }
+      },
+      "mil_max": {
+        "seen": {
+          "n_cal_success": 11,
+          "n_test_success": 41,
+          "n_test_failure": 64,
+          "AUROC": 0.9542682926829268,
+          "code_bACC": 0.8347942073170733,
+          "conformal_bACC": 0.8528328252032521,
+          "code_FA": 0.32520325203252026,
+          "conformal_FA": 0.26829268292682923,
+          "code_TWA": 0.5550416031504065,
+          "conformal_TWA": 0.5637703252032521,
+          "lag_mean": -0.022488839285714282,
+          "alarm_before_onset_frac": 0.23015873015873015,
+          "onset_abs_err": 0.178125,
+          "onset_signed_err": 0.14296875,
+          "peak_minus_tau": 0.328515625,
+          "pre_onset_vs_success_step_AUROC": 0.516272040967163,
+          "post_onset_vs_success_step_AUROC": 0.958270232212126,
+          "mean_score_success": 0.045854467898607254,
+          "mean_score_pre_onset": 0.02046068012714386,
+          "mean_score_post_onset": 0.8141331076622009
+        },
+        "unseen": {
+          "n_cal_success": 41,
+          "n_test_success": 77,
+          "n_test_failure": 73,
+          "AUROC": 0.9079345312222025,
+          "code_bACC": 0.6015833481586905,
+          "conformal_bACC": 0.6031548360315484,
+          "code_FA": 0.5411255411255411,
+          "conformal_FA": 0.5151515151515151,
+          "code_TWA": 0.4459326632271838,
+          "conformal_TWA": 0.44407949356579496,
+          "lag_mean": 0.2777899610136452,
+          "alarm_before_onset_frac": 0.5833333333333334,
+          "onset_abs_err": 0.16164383561643836,
+          "onset_signed_err": 0.07465753424657534,
+          "peak_minus_tau": 0.3068493150684931,
+          "pre_onset_vs_success_step_AUROC": 0.42887238509993003,
+          "post_onset_vs_success_step_AUROC": 0.9355777051758263,
+          "mean_score_success": 0.1582850068807602,
+          "mean_score_pre_onset": 0.0930410623550415,
+          "mean_score_post_onset": 0.8817837834358215
+        }
+      },
+      "inter": {
+        "seen": {
+          "n_cal_success": 11,
+          "n_test_success": 41,
+          "n_test_failure": 64,
+          "AUROC": 0.9778963414634146,
+          "code_bACC": 0.7886178861788619,
+          "conformal_bACC": 0.7926829268292682,
+          "code_FA": 0.42276422764227645,
+          "conformal_FA": 0.4146341463414635,
+          "code_TWA": 0.5000111153455284,
+          "conformal_TWA": 0.501927718495935,
+          "lag_mean": -0.03580729166666666,
+          "alarm_before_onset_frac": 0.17708333333333334,
+          "onset_abs_err": 0.164453125,
+          "onset_signed_err": 0.164453125,
+          "peak_minus_tau": 0.3421875,
+          "pre_onset_vs_success_step_AUROC": 0.4820841252243691,
+          "post_onset_vs_success_step_AUROC": 0.9791895823369998,
+          "mean_score_success": 0.006536602042615414,
+          "mean_score_pre_onset": 0.006838350556790829,
+          "mean_score_post_onset": 0.811618447303772
+        },
+        "unseen": {
+          "n_cal_success": 41,
+          "n_test_success": 77,
+          "n_test_failure": 73,
+          "AUROC": 0.9683330368261875,
+          "code_bACC": 0.7835497835497836,
+          "conformal_bACC": 0.7922077922077922,
+          "code_FA": 0.4329004329004329,
+          "conformal_FA": 0.41558441558441556,
+          "code_TWA": 0.4852621123169068,
+          "conformal_TWA": 0.48672834015299765,
+          "lag_mean": -0.02465753424657534,
+          "alarm_before_onset_frac": 0.2100456621004566,
+          "onset_abs_err": 0.1523972602739726,
+          "onset_signed_err": 0.09897260273972602,
+          "peak_minus_tau": 0.3243150684931507,
+          "pre_onset_vs_success_step_AUROC": 0.47655766389299326,
+          "post_onset_vs_success_step_AUROC": 0.967722256866307,
+          "mean_score_success": 0.09036943316459656,
+          "mean_score_pre_onset": 0.04837096109986305,
+          "mean_score_post_onset": 0.873647153377533
+        }
+      },
+      "inter_intra": {
+        "seen": {
+          "n_cal_success": 11,
+          "n_test_success": 41,
+          "n_test_failure": 64,
+          "AUROC": 0.977515243902439,
+          "code_bACC": 0.7845528455284553,
+          "conformal_bACC": 0.8008130081300813,
+          "code_FA": 0.4308943089430894,
+          "conformal_FA": 0.39837398373983746,
+          "code_TWA": 0.499266387195122,
+          "conformal_TWA": 0.510057799796748,
+          "lag_mean": -0.02916666666666666,
+          "alarm_before_onset_frac": 0.19270833333333334,
+          "onset_abs_err": 0.164453125,
+          "onset_signed_err": 0.164453125,
+          "peak_minus_tau": 0.3453125,
+          "pre_onset_vs_success_step_AUROC": 0.4808892496392496,
+          "post_onset_vs_success_step_AUROC": 0.9796488920771561,
+          "mean_score_success": 0.006664944812655449,
+          "mean_score_pre_onset": 0.004163817968219519,
+          "mean_score_post_onset": 0.8121084570884705
+        },
+        "unseen": {
+          "n_cal_success": 41,
+          "n_test_success": 77,
+          "n_test_failure": 73,
+          "AUROC": 0.9681551325386942,
+          "code_bACC": 0.787878787878788,
+          "conformal_bACC": 0.7900432900432901,
+          "code_FA": 0.4242424242424243,
+          "conformal_FA": 0.41991341991341996,
+          "code_TWA": 0.4894769613947696,
+          "conformal_TWA": 0.4855341576231987,
+          "lag_mean": -0.024885844748858448,
+          "alarm_before_onset_frac": 0.2100456621004566,
+          "onset_abs_err": 0.1452054794520548,
+          "onset_signed_err": 0.10410958904109588,
+          "peak_minus_tau": 0.3219178082191781,
+          "pre_onset_vs_success_step_AUROC": 0.47799702542966016,
+          "post_onset_vs_success_step_AUROC": 0.9686727286283654,
+          "mean_score_success": 0.08783342689275742,
+          "mean_score_pre_onset": 0.047552336007356644,
+          "mean_score_post_onset": 0.8745229244232178
+        }
+      },
+      "oracle_step": {
+        "seen": {
+          "n_cal_success": 11,
+          "n_test_success": 41,
+          "n_test_failure": 64,
+          "AUROC": 0.9649390243902439,
+          "code_bACC": 0.7183053861788619,
+          "conformal_bACC": 0.7540650406504065,
+          "code_FA": 0.42276422764227645,
+          "conformal_FA": 0.3252032520325204,
+          "code_TWA": 0.5594512195121951,
+          "conformal_TWA": 0.5769817073170732,
+          "lag_mean": 0.14964225589225588,
+          "alarm_before_onset_frac": 0.5085417668751002,
+          "onset_abs_err": 0.094140625,
+          "onset_signed_err": 0.067578125,
+          "peak_minus_tau": 0.327734375,
+          "pre_onset_vs_success_step_AUROC": 0.4256321930102418,
+          "post_onset_vs_success_step_AUROC": 0.9675507465858972,
+          "mean_score_success": 0.05770348384976387,
+          "mean_score_pre_onset": 0.0379333421587944,
+          "mean_score_post_onset": 0.9041943550109863
+        },
+        "unseen": {
+          "n_cal_success": 41,
+          "n_test_success": 77,
+          "n_test_failure": 73,
+          "AUROC": 0.9325742750400284,
+          "code_bACC": 0.6068315246397439,
+          "conformal_bACC": 0.605526893198126,
+          "code_FA": 0.31601731601731603,
+          "conformal_FA": 0.26839826839826836,
+          "code_TWA": 0.4976991045484196,
+          "conformal_TWA": 0.49759310324378814,
+          "lag_mean": 0.06937594025359982,
+          "alarm_before_onset_frac": 0.43441507271294505,
+          "onset_abs_err": 0.0976027397260274,
+          "onset_signed_err": 0.03801369863013699,
+          "peak_minus_tau": 0.3164383561643836,
+          "pre_onset_vs_success_step_AUROC": 0.4608147989734816,
+          "post_onset_vs_success_step_AUROC": 0.9621112707751539,
+          "mean_score_success": 0.11653575301170349,
+          "mean_score_pre_onset": 0.07119728624820709,
+          "mean_score_post_onset": 0.8976524472236633
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "counts": {
+        "train": 210,
+        "calibration": 35,
+        "seen": 105,
+        "unseen": 150
+      },
+      "train_failures": 115,
+      "uniform": {
+        "seen": {
+          "n_cal_success": 19,
+          "n_test_success": 52,
+          "n_test_failure": 53,
+          "AUROC": 0.9147314949201741,
+          "code_bACC": 0.5242501209482342,
+          "conformal_bACC": 0.5121552975326561,
+          "code_FA": 0.09615384615384615,
+          "conformal_FA": 0.0448717948717949,
+          "code_TWA": 0.5229136429608128,
+          "conformal_TWA": 0.5115263667150459,
+          "lag_mean": 0.49484126984126986,
+          "alarm_before_onset_frac": 1.0,
+          "onset_abs_err": 0.2018867924528302,
+          "onset_signed_err": -0.04528301886792453,
+          "peak_minus_tau": 0.3287735849056604,
+          "pre_onset_vs_success_step_AUROC": 0.6423629021858276,
+          "post_onset_vs_success_step_AUROC": 0.9110250806885423,
+          "mean_score_success": 0.3679946959018707,
+          "mean_score_pre_onset": 0.5117324590682983,
+          "mean_score_post_onset": 0.9059851169586182
+        },
+        "unseen": {
+          "n_cal_success": 52,
+          "n_test_success": 84,
+          "n_test_failure": 66,
+          "AUROC": 0.9034992784992785,
+          "code_bACC": 0.7824675324675324,
+          "conformal_bACC": 0.794011544011544,
+          "code_FA": 0.29365079365079366,
+          "conformal_FA": 0.23015873015873015,
+          "code_TWA": 0.5882756132756133,
+          "conformal_TWA": 0.5914862914862916,
+          "lag_mean": 0.0641954142616575,
+          "alarm_before_onset_frac": 0.44521079694409127,
+          "onset_abs_err": 0.23446969696969697,
+          "onset_signed_err": -0.05946969696969697,
+          "peak_minus_tau": 0.25643939393939397,
+          "pre_onset_vs_success_step_AUROC": 0.6187604780532412,
+          "post_onset_vs_success_step_AUROC": 0.8833647827687776,
+          "mean_score_success": 0.42451217770576477,
+          "mean_score_pre_onset": 0.5484899282455444,
+          "mean_score_post_onset": 0.8850491642951965
+        }
+      },
+      "mil_max": {
+        "seen": {
+          "n_cal_success": 19,
+          "n_test_success": 52,
+          "n_test_failure": 53,
+          "AUROC": 0.9916545718432511,
+          "code_bACC": 0.942489114658926,
+          "conformal_bACC": 0.9362602805999033,
+          "code_FA": 0.09615384615384615,
+          "conformal_FA": 0.08974358974358972,
+          "code_TWA": 0.6292029511369135,
+          "conformal_TWA": 0.6248609095307209,
+          "lag_mean": -0.07996794871794871,
+          "alarm_before_onset_frac": 0.08333333333333333,
+          "onset_abs_err": 0.169811320754717,
+          "onset_signed_err": 0.15377358490566037,
+          "peak_minus_tau": 0.3424528301886792,
+          "pre_onset_vs_success_step_AUROC": 0.591183546650332,
+          "post_onset_vs_success_step_AUROC": 0.9902313071543841,
+          "mean_score_success": 0.009205713868141174,
+          "mean_score_pre_onset": 0.015819212421774864,
+          "mean_score_post_onset": 0.8062281608581543
+        },
+        "unseen": {
+          "n_cal_success": 52,
+          "n_test_success": 84,
+          "n_test_failure": 66,
+          "AUROC": 0.935064935064935,
+          "code_bACC": 0.8035714285714285,
+          "conformal_bACC": 0.8293650793650794,
+          "code_FA": 0.39285714285714285,
+          "conformal_FA": 0.3412698412698412,
+          "code_TWA": 0.5386093073593073,
+          "conformal_TWA": 0.5608044733044732,
+          "lag_mean": 0.0026515151515151543,
+          "alarm_before_onset_frac": 0.23737373737373738,
+          "onset_abs_err": 0.1640151515151515,
+          "onset_signed_err": 0.1253787878787879,
+          "peak_minus_tau": 0.35643939393939394,
+          "pre_onset_vs_success_step_AUROC": 0.5017080285172391,
+          "post_onset_vs_success_step_AUROC": 0.9637584376534118,
+          "mean_score_success": 0.04851187393069267,
+          "mean_score_pre_onset": 0.04156019166111946,
+          "mean_score_post_onset": 0.8466421961784363
+        }
+      },
+      "inter": {
+        "seen": {
+          "n_cal_success": 19,
+          "n_test_success": 52,
+          "n_test_failure": 53,
+          "AUROC": 0.9811320754716981,
+          "code_bACC": 0.9169085631349784,
+          "conformal_bACC": 0.9426705370101597,
+          "code_FA": 0.141025641025641,
+          "conformal_FA": 0.07692307692307687,
+          "code_TWA": 0.6273645379777455,
+          "conformal_TWA": 0.6226233671988388,
+          "lag_mean": -0.037273399926008144,
+          "alarm_before_onset_frac": 0.16598840794179306,
+          "onset_abs_err": 0.17028301886792452,
+          "onset_signed_err": 0.15990566037735848,
+          "peak_minus_tau": 0.3160377358490566,
+          "pre_onset_vs_success_step_AUROC": 0.6101868270036753,
+          "post_onset_vs_success_step_AUROC": 0.983528442711135,
+          "mean_score_success": 0.011546156369149685,
+          "mean_score_pre_onset": 0.005779600702226162,
+          "mean_score_post_onset": 0.7866584658622742
+        },
+        "unseen": {
+          "n_cal_success": 52,
+          "n_test_success": 84,
+          "n_test_failure": 66,
+          "AUROC": 0.9232503607503607,
+          "code_bACC": 0.8908730158730158,
+          "conformal_bACC": 0.8928571428571428,
+          "code_FA": 0.21825396825396826,
+          "conformal_FA": 0.21428571428571427,
+          "code_TWA": 0.6020472582972584,
+          "conformal_TWA": 0.6019480519480519,
+          "lag_mean": -0.045075757575757575,
+          "alarm_before_onset_frac": 0.1717171717171717,
+          "onset_abs_err": 0.17878787878787877,
+          "onset_signed_err": 0.14090909090909093,
+          "peak_minus_tau": 0.36704545454545456,
+          "pre_onset_vs_success_step_AUROC": 0.5214832901510533,
+          "post_onset_vs_success_step_AUROC": 0.9557058480608739,
+          "mean_score_success": 0.04901207610964775,
+          "mean_score_pre_onset": 0.040818024426698685,
+          "mean_score_post_onset": 0.8143143057823181
+        }
+      },
+      "inter_intra": {
+        "seen": {
+          "n_cal_success": 19,
+          "n_test_success": 52,
+          "n_test_failure": 53,
+          "AUROC": 0.9840348330914369,
+          "code_bACC": 0.9297290759554909,
+          "conformal_bACC": 0.9458756652152879,
+          "code_FA": 0.11538461538461538,
+          "conformal_FA": 0.07051282051282048,
+          "code_TWA": 0.6340529753265602,
+          "conformal_TWA": 0.6304668601838413,
+          "lag_mean": -0.049574546799852015,
+          "alarm_before_onset_frac": 0.14058453570107288,
+          "onset_abs_err": 0.16886792452830188,
+          "onset_signed_err": 0.16886792452830188,
+          "peak_minus_tau": 0.32264150943396225,
+          "pre_onset_vs_success_step_AUROC": 0.6187391192210975,
+          "post_onset_vs_success_step_AUROC": 0.985556414739107,
+          "mean_score_success": 0.0072257122956216335,
+          "mean_score_pre_onset": 0.002285218797624111,
+          "mean_score_post_onset": 0.7839556336402893
+        },
+        "unseen": {
+          "n_cal_success": 52,
+          "n_test_success": 84,
+          "n_test_failure": 66,
+          "AUROC": 0.9621212121212122,
+          "code_bACC": 0.8492063492063493,
+          "conformal_bACC": 0.8650793650793651,
+          "code_FA": 0.30158730158730157,
+          "conformal_FA": 0.2698412698412698,
+          "code_TWA": 0.5665043290043291,
+          "conformal_TWA": 0.5777056277056277,
+          "lag_mean": -0.03282828282828283,
+          "alarm_before_onset_frac": 0.18686868686868685,
+          "onset_abs_err": 0.1803030303030303,
+          "onset_signed_err": 0.15606060606060607,
+          "peak_minus_tau": 0.3496212121212121,
+          "pre_onset_vs_success_step_AUROC": 0.5096982320666531,
+          "post_onset_vs_success_step_AUROC": 0.96072441089838,
+          "mean_score_success": 0.040751200169324875,
+          "mean_score_pre_onset": 0.026521090418100357,
+          "mean_score_post_onset": 0.780680775642395
+        }
+      },
+      "oracle_step": {
+        "seen": {
+          "n_cal_success": 19,
+          "n_test_success": 52,
+          "n_test_failure": 53,
+          "AUROC": 0.9724238026124818,
+          "code_bACC": 0.9136429608127722,
+          "conformal_bACC": 0.9235607160135463,
+          "code_FA": 0.15384615384615385,
+          "conformal_FA": 0.10256410256410253,
+          "code_TWA": 0.507196419932269,
+          "conformal_TWA": 0.518607885824867,
+          "lag_mean": -0.2689102564102564,
+          "alarm_before_onset_frac": 0.05769230769230769,
+          "onset_abs_err": 0.11132075471698114,
+          "onset_signed_err": 0.07264150943396226,
+          "peak_minus_tau": 0.33679245283018866,
+          "pre_onset_vs_success_step_AUROC": 0.42718945451028434,
+          "post_onset_vs_success_step_AUROC": 0.9671537116729424,
+          "mean_score_success": 0.05273035541176796,
+          "mean_score_pre_onset": 0.031217103824019432,
+          "mean_score_post_onset": 0.8490937948226929
+        },
+        "unseen": {
+          "n_cal_success": 52,
+          "n_test_success": 84,
+          "n_test_failure": 66,
+          "AUROC": 0.9727633477633477,
+          "code_bACC": 0.8216089466089467,
+          "conformal_bACC": 0.829004329004329,
+          "code_FA": 0.32142857142857145,
+          "conformal_FA": 0.30158730158730157,
+          "code_TWA": 0.5293109668109669,
+          "conformal_TWA": 0.5351911976911977,
+          "lag_mean": -0.07859829695767195,
+          "alarm_before_onset_frac": 0.20378637566137567,
+          "onset_abs_err": 0.11212121212121211,
+          "onset_signed_err": 0.08333333333333334,
+          "peak_minus_tau": 0.3496212121212121,
+          "pre_onset_vs_success_step_AUROC": 0.45461574121113596,
+          "post_onset_vs_success_step_AUROC": 0.9788135125184094,
+          "mean_score_success": 0.057729076594114304,
+          "mean_score_pre_onset": 0.04131130874156952,
+          "mean_score_post_onset": 0.892327606678009
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "counts": {
+        "train": 210,
+        "calibration": 35,
+        "seen": 105,
+        "unseen": 150
+      },
+      "train_failures": 99,
+      "uniform": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.8952727272727272,
+          "code_bACC": 0.8257575757575757,
+          "conformal_bACC": 0.8515151515151516,
+          "code_FA": 0.3,
+          "conformal_FA": 0.19999999999999998,
+          "code_TWA": 0.5306818181818181,
+          "conformal_TWA": 0.5330303030303031,
+          "lag_mean": -0.06781354051054383,
+          "alarm_before_onset_frac": 0.16500184979652238,
+          "onset_abs_err": 0.1690909090909091,
+          "onset_signed_err": 0.02,
+          "peak_minus_tau": 0.2722727272727273,
+          "pre_onset_vs_success_step_AUROC": 0.5581312346688471,
+          "post_onset_vs_success_step_AUROC": 0.8939385733157199,
+          "mean_score_success": 0.3784142732620239,
+          "mean_score_pre_onset": 0.43124666810035706,
+          "mean_score_post_onset": 0.8635190725326538
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 62,
+          "n_test_failure": 88,
+          "AUROC": 0.9147727272727273,
+          "code_bACC": 0.634286412512219,
+          "conformal_bACC": 0.6754032258064516,
+          "code_FA": 0.6935483870967741,
+          "conformal_FA": 0.6075268817204301,
+          "code_TWA": 0.3845231549364614,
+          "conformal_TWA": 0.4093994379276637,
+          "lag_mean": 0.057756664775950074,
+          "alarm_before_onset_frac": 0.3651919077330308,
+          "onset_abs_err": 0.21818181818181817,
+          "onset_signed_err": -0.11136363636363636,
+          "peak_minus_tau": 0.27755681818181815,
+          "pre_onset_vs_success_step_AUROC": 0.5341168371361132,
+          "post_onset_vs_success_step_AUROC": 0.9238920306999827,
+          "mean_score_success": 0.583886444568634,
+          "mean_score_pre_onset": 0.6163663268089294,
+          "mean_score_post_onset": 0.9418851137161255
+        }
+      },
+      "mil_max": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9918181818181818,
+          "code_bACC": 0.8533333333333334,
+          "conformal_bACC": 0.9333333333333332,
+          "code_FA": 0.29333333333333333,
+          "conformal_FA": 0.13333333333333333,
+          "code_TWA": 0.5349242424242425,
+          "conformal_TWA": 0.6026515151515152,
+          "lag_mean": -0.0809090909090909,
+          "alarm_before_onset_frac": 0.0909090909090909,
+          "onset_abs_err": 0.18045454545454545,
+          "onset_signed_err": 0.16499999999999998,
+          "peak_minus_tau": 0.33999999999999997,
+          "pre_onset_vs_success_step_AUROC": 0.4566085445625511,
+          "post_onset_vs_success_step_AUROC": 0.9821918758256275,
+          "mean_score_success": 0.006990682799369097,
+          "mean_score_pre_onset": 0.0008872799226082861,
+          "mean_score_post_onset": 0.7764273285865784
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 62,
+          "n_test_failure": 88,
+          "AUROC": 0.9824046920821115,
+          "code_bACC": 0.7030791788856305,
+          "conformal_bACC": 0.7272727272727272,
+          "code_FA": 0.5483870967741935,
+          "conformal_FA": 0.5,
+          "code_TWA": 0.4792155425219941,
+          "conformal_TWA": 0.4856534090909091,
+          "lag_mean": 0.10357142857142858,
+          "alarm_before_onset_frac": 0.4087301587301588,
+          "onset_abs_err": 0.1627840909090909,
+          "onset_signed_err": 0.1627840909090909,
+          "peak_minus_tau": 0.325,
+          "pre_onset_vs_success_step_AUROC": 0.507843627065303,
+          "post_onset_vs_success_step_AUROC": 0.9810830111373997,
+          "mean_score_success": 0.023162836208939552,
+          "mean_score_pre_onset": 0.0048978207632899284,
+          "mean_score_post_onset": 0.7967032790184021
+        }
+      },
+      "inter": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9930909090909091,
+          "code_bACC": 0.8866666666666667,
+          "conformal_bACC": 0.9266666666666666,
+          "code_FA": 0.22666666666666668,
+          "conformal_FA": 0.1466666666666667,
+          "code_TWA": 0.5743181818181818,
+          "conformal_TWA": 0.6043939393939395,
+          "lag_mean": -0.0687878787878788,
+          "alarm_before_onset_frac": 0.10909090909090909,
+          "onset_abs_err": 0.17863636363636365,
+          "onset_signed_err": 0.16318181818181818,
+          "peak_minus_tau": 0.34909090909090906,
+          "pre_onset_vs_success_step_AUROC": 0.45541843826655765,
+          "post_onset_vs_success_step_AUROC": 0.9797826948480846,
+          "mean_score_success": 0.018076051026582718,
+          "mean_score_pre_onset": 0.0016225561266764998,
+          "mean_score_post_onset": 0.7859966158866882
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 62,
+          "n_test_failure": 88,
+          "AUROC": 0.9745234604105572,
+          "code_bACC": 0.7457844574780058,
+          "conformal_bACC": 0.7807306940371457,
+          "code_FA": 0.4516129032258065,
+          "conformal_FA": 0.3817204301075268,
+          "code_TWA": 0.5113621089931574,
+          "conformal_TWA": 0.5304466031280547,
+          "lag_mean": 0.07339357429718875,
+          "alarm_before_onset_frac": 0.357429718875502,
+          "onset_abs_err": 0.1690340909090909,
+          "onset_signed_err": 0.16221590909090908,
+          "peak_minus_tau": 0.3247159090909091,
+          "pre_onset_vs_success_step_AUROC": 0.5238366443745083,
+          "post_onset_vs_success_step_AUROC": 0.9779800118298806,
+          "mean_score_success": 0.019907228648662567,
+          "mean_score_pre_onset": 0.006730488035827875,
+          "mean_score_post_onset": 0.785108745098114
+        }
+      },
+      "inter_intra": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9941818181818182,
+          "code_bACC": 0.8966666666666666,
+          "conformal_bACC": 0.9266666666666666,
+          "code_FA": 0.20666666666666667,
+          "conformal_FA": 0.1466666666666667,
+          "code_TWA": 0.5792424242424242,
+          "conformal_TWA": 0.6007575757575758,
+          "lag_mean": -0.07893939393939393,
+          "alarm_before_onset_frac": 0.0909090909090909,
+          "onset_abs_err": 0.1790909090909091,
+          "onset_signed_err": 0.16363636363636364,
+          "peak_minus_tau": 0.35090909090909095,
+          "pre_onset_vs_success_step_AUROC": 0.4557203597710548,
+          "post_onset_vs_success_step_AUROC": 0.9812628797886394,
+          "mean_score_success": 0.013568172231316566,
+          "mean_score_pre_onset": 0.002363726031035185,
+          "mean_score_post_onset": 0.7834205031394958
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 62,
+          "n_test_failure": 88,
+          "AUROC": 0.9765395894428153,
+          "code_bACC": 0.7404081133919845,
+          "conformal_bACC": 0.7619134897360705,
+          "code_FA": 0.4623655913978495,
+          "conformal_FA": 0.41935483870967744,
+          "code_TWA": 0.5027187194525905,
+          "conformal_TWA": 0.5139494745845553,
+          "lag_mean": 0.06646586345381526,
+          "alarm_before_onset_frac": 0.34939759036144574,
+          "onset_abs_err": 0.16846590909090908,
+          "onset_signed_err": 0.16221590909090908,
+          "peak_minus_tau": 0.32670454545454547,
+          "pre_onset_vs_success_step_AUROC": 0.5216105428796224,
+          "post_onset_vs_success_step_AUROC": 0.9781114749841306,
+          "mean_score_success": 0.019883237779140472,
+          "mean_score_pre_onset": 0.006661023013293743,
+          "mean_score_post_onset": 0.783551037311554
+        }
+      },
+      "oracle_step": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9843636363636363,
+          "code_bACC": 0.6760606060606061,
+          "conformal_bACC": 0.6666666666666666,
+          "code_FA": 0.19333333333333333,
+          "conformal_FA": 0.1333333333333334,
+          "code_TWA": 0.528030303030303,
+          "conformal_TWA": 0.5383333333333333,
+          "lag_mean": -0.06944444444444446,
+          "alarm_before_onset_frac": 0.20000000000000004,
+          "onset_abs_err": 0.09727272727272727,
+          "onset_signed_err": 0.025454545454545452,
+          "peak_minus_tau": 0.3068181818181818,
+          "pre_onset_vs_success_step_AUROC": 0.4451234668847097,
+          "post_onset_vs_success_step_AUROC": 0.9838094451783356,
+          "mean_score_success": 0.09381617605686188,
+          "mean_score_pre_onset": 0.06740398705005646,
+          "mean_score_post_onset": 0.9448856711387634
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 62,
+          "n_test_failure": 88,
+          "AUROC": 0.9521627565982405,
+          "code_bACC": 0.8269183773216032,
+          "conformal_bACC": 0.7892228739002934,
+          "code_FA": 0.10752688172043012,
+          "conformal_FA": 0.08064516129032258,
+          "code_TWA": 0.567922165200391,
+          "conformal_TWA": 0.5680581011730205,
+          "lag_mean": -0.1391769949989128,
+          "alarm_before_onset_frac": 0.050010871928680145,
+          "onset_abs_err": 0.11846590909090908,
+          "onset_signed_err": 0.04403409090909091,
+          "peak_minus_tau": 0.29261363636363635,
+          "pre_onset_vs_success_step_AUROC": 0.45170889063729347,
+          "post_onset_vs_success_step_AUROC": 0.9620653961567315,
+          "mean_score_success": 0.08060047775506973,
+          "mean_score_pre_onset": 0.049673717468976974,
+          "mean_score_post_onset": 0.8596087694168091
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "counts": {
+        "train": 210,
+        "calibration": 35,
+        "seen": 105,
+        "unseen": 150
+      },
+      "train_failures": 116,
+      "uniform": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.8745454545454545,
+          "code_bACC": 0.752121212121212,
+          "conformal_bACC": 0.6969696969696969,
+          "code_FA": 0.3866666666666667,
+          "conformal_FA": 0.26666666666666666,
+          "code_TWA": 0.5518181818181819,
+          "conformal_TWA": 0.5610606060606061,
+          "lag_mean": 0.0748299319727891,
+          "alarm_before_onset_frac": 0.40816326530612246,
+          "onset_abs_err": 0.215,
+          "onset_signed_err": -0.06772727272727272,
+          "peak_minus_tau": 0.2286363636363636,
+          "pre_onset_vs_success_step_AUROC": 0.5393530629139073,
+          "post_onset_vs_success_step_AUROC": 0.9053808290155441,
+          "mean_score_success": 0.4428369700908661,
+          "mean_score_pre_onset": 0.484770268201828,
+          "mean_score_post_onset": 0.8891043663024902
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 63,
+          "n_test_failure": 87,
+          "AUROC": 0.9235540959678891,
+          "code_bACC": 0.8263090676883781,
+          "conformal_bACC": 0.8224776500638571,
+          "code_FA": 0.25925925925925924,
+          "conformal_FA": 0.25925925925925924,
+          "code_TWA": 0.5701787994891444,
+          "conformal_TWA": 0.5632343550447,
+          "lag_mean": -0.031428732086626825,
+          "alarm_before_onset_frac": 0.2556872951609794,
+          "onset_abs_err": 0.23850574712643677,
+          "onset_signed_err": -0.09137931034482759,
+          "peak_minus_tau": 0.2836206896551724,
+          "pre_onset_vs_success_step_AUROC": 0.5655827688471,
+          "post_onset_vs_success_step_AUROC": 0.9148971688034188,
+          "mean_score_success": 0.42602208256721497,
+          "mean_score_pre_onset": 0.495769202709198,
+          "mean_score_post_onset": 0.9141039848327637
+        }
+      },
+      "mil_max": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9625454545454546,
+          "code_bACC": 0.8357575757575758,
+          "conformal_bACC": 0.8666666666666667,
+          "code_FA": 0.27999999999999997,
+          "conformal_FA": 0.19999999999999998,
+          "code_TWA": 0.5224242424242423,
+          "conformal_TWA": 0.5509090909090909,
+          "lag_mean": -0.12043722786647315,
+          "alarm_before_onset_frac": 0.025399129172714075,
+          "onset_abs_err": 0.18545454545454546,
+          "onset_signed_err": 0.18545454545454546,
+          "peak_minus_tau": 0.3004545454545454,
+          "pre_onset_vs_success_step_AUROC": 0.5140434602649007,
+          "post_onset_vs_success_step_AUROC": 0.9715077720207254,
+          "mean_score_success": 0.009346641600131989,
+          "mean_score_pre_onset": 0.001684168353676796,
+          "mean_score_post_onset": 0.7086808681488037
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 63,
+          "n_test_failure": 87,
+          "AUROC": 0.983032293377121,
+          "code_bACC": 0.8857872650976099,
+          "conformal_bACC": 0.9043057836161283,
+          "code_FA": 0.21693121693121695,
+          "conformal_FA": 0.1798941798941799,
+          "code_TWA": 0.5840152344462689,
+          "conformal_TWA": 0.588405400474366,
+          "lag_mean": -0.07102713178294573,
+          "alarm_before_onset_frac": 0.16279069767441862,
+          "onset_abs_err": 0.1646551724137931,
+          "onset_signed_err": 0.15373563218390804,
+          "peak_minus_tau": 0.33936781609195404,
+          "pre_onset_vs_success_step_AUROC": 0.62385954824251,
+          "post_onset_vs_success_step_AUROC": 0.9823455624236874,
+          "mean_score_success": 0.014268354512751102,
+          "mean_score_pre_onset": 0.00971983652561903,
+          "mean_score_post_onset": 0.8212925791740417
+        }
+      },
+      "inter": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9643636363636363,
+          "code_bACC": 0.8796969696969695,
+          "conformal_bACC": 0.9018181818181817,
+          "code_FA": 0.18000000000000002,
+          "conformal_FA": 0.09333333333333331,
+          "code_TWA": 0.5648484848484848,
+          "conformal_TWA": 0.5965151515151516,
+          "lag_mean": -0.13735355777531139,
+          "alarm_before_onset_frac": 0.006289308176100628,
+          "onset_abs_err": 0.19454545454545455,
+          "onset_signed_err": 0.17363636363636364,
+          "peak_minus_tau": 0.3095454545454545,
+          "pre_onset_vs_success_step_AUROC": 0.49669764072847683,
+          "post_onset_vs_success_step_AUROC": 0.9735012953367875,
+          "mean_score_success": 0.007847552187740803,
+          "mean_score_pre_onset": 0.0003656563931144774,
+          "mean_score_post_onset": 0.7329854965209961
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 63,
+          "n_test_failure": 87,
+          "AUROC": 0.9852216748768473,
+          "code_bACC": 0.9156175880313812,
+          "conformal_bACC": 0.9182630906768838,
+          "code_FA": 0.15343915343915346,
+          "conformal_FA": 0.14814814814814814,
+          "code_TWA": 0.600866630176975,
+          "conformal_TWA": 0.5934067688378033,
+          "lag_mean": -0.1009906520747834,
+          "alarm_before_onset_frac": 0.10086639306885543,
+          "onset_abs_err": 0.17672413793103448,
+          "onset_signed_err": 0.17672413793103448,
+          "peak_minus_tau": 0.35545977011494256,
+          "pre_onset_vs_success_step_AUROC": 0.6160892267381121,
+          "post_onset_vs_success_step_AUROC": 0.9831919960826211,
+          "mean_score_success": 0.009496585465967655,
+          "mean_score_pre_onset": 0.0006709308945573866,
+          "mean_score_post_onset": 0.7780627012252808
+        }
+      },
+      "inter_intra": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9509090909090909,
+          "code_bACC": 0.8433333333333333,
+          "conformal_bACC": 0.859090909090909,
+          "code_FA": 0.24666666666666667,
+          "conformal_FA": 0.1666666666666667,
+          "code_TWA": 0.535,
+          "conformal_TWA": 0.5628030303030304,
+          "lag_mean": -0.12905555555555556,
+          "alarm_before_onset_frac": 0.018867924528301886,
+          "onset_abs_err": 0.19545454545454546,
+          "onset_signed_err": 0.17454545454545453,
+          "peak_minus_tau": 0.2927272727272727,
+          "pre_onset_vs_success_step_AUROC": 0.4839586092715232,
+          "post_onset_vs_success_step_AUROC": 0.9619281088082902,
+          "mean_score_success": 0.012676162645220757,
+          "mean_score_pre_onset": 0.0003937113215215504,
+          "mean_score_post_onset": 0.7150050401687622
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 63,
+          "n_test_failure": 87,
+          "AUROC": 0.9844918810436052,
+          "code_bACC": 0.914887794198139,
+          "conformal_bACC": 0.9175332968436417,
+          "code_FA": 0.15873015873015872,
+          "conformal_FA": 0.15343915343915346,
+          "code_TWA": 0.612732621784346,
+          "conformal_TWA": 0.6111635650428754,
+          "lag_mean": -0.07180232558139535,
+          "alarm_before_onset_frac": 0.14728682170542637,
+          "onset_abs_err": 0.16781609195402297,
+          "onset_signed_err": 0.1528735632183908,
+          "peak_minus_tau": 0.3543103448275862,
+          "pre_onset_vs_success_step_AUROC": 0.6309582785697435,
+          "post_onset_vs_success_step_AUROC": 0.9824476304945055,
+          "mean_score_success": 0.007937002927064896,
+          "mean_score_pre_onset": 0.0027383272536098957,
+          "mean_score_post_onset": 0.8148608803749084
+        }
+      },
+      "oracle_step": {
+        "seen": {
+          "n_cal_success": 12,
+          "n_test_success": 50,
+          "n_test_failure": 55,
+          "AUROC": 0.9669090909090909,
+          "code_bACC": 0.583939393939394,
+          "conformal_bACC": 0.5548484848484848,
+          "code_FA": 0.2866666666666667,
+          "conformal_FA": 0.19333333333333336,
+          "code_TWA": 0.4868939393939394,
+          "conformal_TWA": 0.48954545454545456,
+          "lag_mean": 0.017158119658119652,
+          "alarm_before_onset_frac": 0.2658974358974359,
+          "onset_abs_err": 0.09909090909090909,
+          "onset_signed_err": 0.06363636363636363,
+          "peak_minus_tau": 0.28954545454545455,
+          "pre_onset_vs_success_step_AUROC": 0.4376992963576159,
+          "post_onset_vs_success_step_AUROC": 0.9797454663212435,
+          "mean_score_success": 0.06931307911872864,
+          "mean_score_pre_onset": 0.028438327834010124,
+          "mean_score_post_onset": 0.9136852025985718
+        },
+        "unseen": {
+          "n_cal_success": 50,
+          "n_test_success": 63,
+          "n_test_failure": 87,
+          "AUROC": 0.9786535303776683,
+          "code_bACC": 0.8669950738916258,
+          "conformal_bACC": 0.8631636562671047,
+          "code_FA": 0.15873015873015875,
+          "conformal_FA": 0.15873015873015875,
+          "code_TWA": 0.5327996715927751,
+          "conformal_TWA": 0.5312671045429666,
+          "lag_mean": -0.2231280616313511,
+          "alarm_before_onset_frac": 0.06807928913192071,
+          "onset_abs_err": 0.11091954022988507,
+          "onset_signed_err": 0.06724137931034482,
+          "peak_minus_tau": 0.31896551724137934,
+          "pre_onset_vs_success_step_AUROC": 0.48499151164358173,
+          "post_onset_vs_success_step_AUROC": 0.9774232422669923,
+          "mean_score_success": 0.07976940274238586,
+          "mean_score_pre_onset": 0.05794338881969452,
+          "mean_score_post_onset": 0.9141230583190918
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "counts": {
+        "train": 210,
+        "calibration": 35,
+        "seen": 105,
+        "unseen": 150
+      },
+      "train_failures": 112,
+      "uniform": {
+        "seen": {
+          "n_cal_success": 8,
+          "n_test_success": 47,
+          "n_test_failure": 58,
+          "AUROC": 0.8033749082905356,
+          "code_bACC": 0.7216923453167033,
+          "conformal_bACC": 0.7314746881878209,
+          "code_FA": 0.5106382978723404,
+          "conformal_FA": 0.46808510638297873,
+          "code_TWA": 0.5631434947419908,
+          "conformal_TWA": 0.5487160674981658,
+          "lag_mean": 0.19632575757575757,
+          "alarm_before_onset_frac": 0.6804112554112555,
+          "onset_abs_err": 0.19612068965517243,
+          "onset_signed_err": -0.0331896551724138,
+          "peak_minus_tau": 0.30387931034482757,
+          "pre_onset_vs_success_step_AUROC": 0.613704441080858,
+          "post_onset_vs_success_step_AUROC": 0.8520642173162988,
+          "mean_score_success": 0.40684276819229126,
+          "mean_score_pre_onset": 0.5184821486473083,
+          "mean_score_post_onset": 0.9063123464584351
+        },
+        "unseen": {
+          "n_cal_success": 47,
+          "n_test_success": 75,
+          "n_test_failure": 75,
+          "AUROC": 0.8208,
+          "code_bACC": 0.4977777777777778,
+          "conformal_bACC": 0.48888888888888893,
+          "code_FA": 0.15555555555555553,
+          "conformal_FA": 0.12,
+          "code_TWA": 0.4797777777777778,
+          "conformal_TWA": 0.47988888888888886,
+          "lag_mean": 0.3475931677018633,
+          "alarm_before_onset_frac": 0.8985507246376812,
+          "onset_abs_err": 0.18866666666666668,
+          "onset_signed_err": 0.04266666666666667,
+          "peak_minus_tau": 0.303,
+          "pre_onset_vs_success_step_AUROC": 0.5488214497920381,
+          "post_onset_vs_success_step_AUROC": 0.848605703048181,
+          "mean_score_success": 0.3305659294128418,
+          "mean_score_pre_onset": 0.3581383526325226,
+          "mean_score_post_onset": 0.8261640071868896
+        }
+      },
+      "mil_max": {
+        "seen": {
+          "n_cal_success": 8,
+          "n_test_success": 47,
+          "n_test_failure": 58,
+          "AUROC": 0.9702861335289802,
+          "code_bACC": 0.8768647591098068,
+          "conformal_bACC": 0.880410858400587,
+          "code_FA": 0.17730496453900713,
+          "conformal_FA": 0.17021276595744683,
+          "code_TWA": 0.5828274027879677,
+          "conformal_TWA": 0.5836436170212765,
+          "lag_mean": -0.11404320987654319,
+          "alarm_before_onset_frac": 0.12345679012345678,
+          "onset_abs_err": 0.14310344827586208,
+          "onset_signed_err": 0.13620689655172413,
+          "peak_minus_tau": 0.3288793103448276,
+          "pre_onset_vs_success_step_AUROC": 0.5218184007292868,
+          "post_onset_vs_success_step_AUROC": 0.9840875565667425,
+          "mean_score_success": 0.0208878293633461,
+          "mean_score_pre_onset": 0.007878659293055534,
+          "mean_score_post_onset": 0.8616143465042114
+        },
+        "unseen": {
+          "n_cal_success": 47,
+          "n_test_success": 75,
+          "n_test_failure": 75,
+          "AUROC": 0.9792,
+          "code_bACC": 0.7066666666666666,
+          "conformal_bACC": 0.7466666666666666,
+          "code_FA": 0.5822222222222223,
+          "conformal_FA": 0.49333333333333335,
+          "code_TWA": 0.42394444444444446,
+          "conformal_TWA": 0.44733333333333336,
+          "lag_mean": -0.007094594594594592,
+          "alarm_before_onset_frac": 0.2406606606606607,
+          "onset_abs_err": 0.14466666666666667,
+          "onset_signed_err": 0.12866666666666665,
+          "peak_minus_tau": 0.33799999999999997,
+          "pre_onset_vs_success_step_AUROC": 0.43746514161220046,
+          "post_onset_vs_success_step_AUROC": 0.9570412979351033,
+          "mean_score_success": 0.04499444738030434,
+          "mean_score_pre_onset": 0.024588361382484436,
+          "mean_score_post_onset": 0.8629067540168762
+        }
+      },
+      "inter": {
+        "seen": {
+          "n_cal_success": 8,
+          "n_test_success": 47,
+          "n_test_failure": 58,
+          "AUROC": 0.9853264856933236,
+          "code_bACC": 0.6935069699192956,
+          "conformal_bACC": 0.8849963316214233,
+          "code_FA": 0.5957446808510638,
+          "conformal_FA": 0.21276595744680848,
+          "code_TWA": 0.5118259354365371,
+          "conformal_TWA": 0.5977118488628027,
+          "lag_mean": 0.1600877192982456,
+          "alarm_before_onset_frac": 0.6666666666666666,
+          "onset_abs_err": 0.16163793103448276,
+          "onset_signed_err": 0.16163793103448276,
+          "peak_minus_tau": 0.3594827586206896,
+          "pre_onset_vs_success_step_AUROC": 0.5989430502760625,
+          "post_onset_vs_success_step_AUROC": 0.9800116258719404,
+          "mean_score_success": 0.008180743083357811,
+          "mean_score_pre_onset": 0.002190033672377467,
+          "mean_score_post_onset": 0.8180189728736877
+        },
+        "unseen": {
+          "n_cal_success": 47,
+          "n_test_success": 75,
+          "n_test_failure": 75,
+          "AUROC": 0.9768888888888889,
+          "code_bACC": 0.8155555555555556,
+          "conformal_bACC": 0.8311111111111112,
+          "code_FA": 0.35555555555555557,
+          "conformal_FA": 0.32,
+          "code_TWA": 0.5030555555555556,
+          "conformal_TWA": 0.5159444444444444,
+          "lag_mean": -0.07195945945945946,
+          "alarm_before_onset_frac": 0.11261261261261261,
+          "onset_abs_err": 0.19033333333333333,
+          "onset_signed_err": 0.181,
+          "peak_minus_tau": 0.3556666666666667,
+          "pre_onset_vs_success_step_AUROC": 0.4595087145969499,
+          "post_onset_vs_success_step_AUROC": 0.9460573582431989,
+          "mean_score_success": 0.015022093430161476,
+          "mean_score_pre_onset": 0.0027886941097676754,
+          "mean_score_post_onset": 0.7287527322769165
+        }
+      },
+      "inter_intra": {
+        "seen": {
+          "n_cal_success": 8,
+          "n_test_success": 47,
+          "n_test_failure": 58,
+          "AUROC": 0.9871606749816582,
+          "code_bACC": 0.8247126436781609,
+          "conformal_bACC": 0.9169112252384446,
+          "code_FA": 0.3333333333333333,
+          "conformal_FA": 0.14893617021276595,
+          "code_TWA": 0.6073994252873564,
+          "conformal_TWA": 0.6194974321349963,
+          "lag_mean": 0.08757309941520468,
+          "alarm_before_onset_frac": 0.5380116959064327,
+          "onset_abs_err": 0.16982758620689656,
+          "onset_signed_err": 0.15948275862068967,
+          "peak_minus_tau": 0.3711206896551724,
+          "pre_onset_vs_success_step_AUROC": 0.5898411565386401,
+          "post_onset_vs_success_step_AUROC": 0.977753956546741,
+          "mean_score_success": 0.002603667788207531,
+          "mean_score_pre_onset": 0.0011462545953691006,
+          "mean_score_post_onset": 0.8114578723907471
+        },
+        "unseen": {
+          "n_cal_success": 47,
+          "n_test_success": 75,
+          "n_test_failure": 75,
+          "AUROC": 0.9904,
+          "code_bACC": 0.8755555555555556,
+          "conformal_bACC": 0.9044444444444445,
+          "code_FA": 0.23555555555555555,
+          "conformal_FA": 0.17777777777777778,
+          "code_TWA": 0.5538333333333333,
+          "conformal_TWA": 0.574,
+          "lag_mean": -0.09065315315315316,
+          "alarm_before_onset_frac": 0.07207207207207207,
+          "onset_abs_err": 0.19333333333333333,
+          "onset_signed_err": 0.18133333333333332,
+          "peak_minus_tau": 0.3496666666666667,
+          "pre_onset_vs_success_step_AUROC": 0.5057781738958209,
+          "post_onset_vs_success_step_AUROC": 0.9605004916420845,
+          "mean_score_success": 0.005259635392576456,
+          "mean_score_pre_onset": 0.0010737464763224125,
+          "mean_score_post_onset": 0.7270233035087585
+        }
+      },
+      "oracle_step": {
+        "seen": {
+          "n_cal_success": 8,
+          "n_test_success": 47,
+          "n_test_failure": 58,
+          "AUROC": 0.9933969185619956,
+          "code_bACC": 0.7896796282709708,
+          "conformal_bACC": 0.7962215700660309,
+          "code_FA": 0.24822695035460995,
+          "conformal_FA": 0.14893617021276595,
+          "code_TWA": 0.5458577891905111,
+          "conformal_TWA": 0.573376742479824,
+          "lag_mean": -0.09392361111111112,
+          "alarm_before_onset_frac": 0.2152777777777778,
+          "onset_abs_err": 0.07672413793103448,
+          "onset_signed_err": 0.061206896551724135,
+          "peak_minus_tau": 0.33922413793103445,
+          "pre_onset_vs_success_step_AUROC": 0.41061163762706615,
+          "post_onset_vs_success_step_AUROC": 0.991541865639923,
+          "mean_score_success": 0.06796963512897491,
+          "mean_score_pre_onset": 0.0435672365128994,
+          "mean_score_post_onset": 0.9567853808403015
+        },
+        "unseen": {
+          "n_cal_success": 47,
+          "n_test_success": 75,
+          "n_test_failure": 75,
+          "AUROC": 0.9527111111111111,
+          "code_bACC": 0.7466666666666667,
+          "conformal_bACC": 0.7644444444444445,
+          "code_FA": 0.43555555555555553,
+          "conformal_FA": 0.36000000000000004,
+          "code_TWA": 0.4592222222222222,
+          "conformal_TWA": 0.47766666666666663,
+          "lag_mean": -0.06640096618357487,
+          "alarm_before_onset_frac": 0.2628709454796411,
+          "onset_abs_err": 0.08966666666666666,
+          "onset_signed_err": 0.05433333333333333,
+          "peak_minus_tau": 0.30166666666666664,
+          "pre_onset_vs_success_step_AUROC": 0.384571202218261,
+          "post_onset_vs_success_step_AUROC": 0.9712667977712226,
+          "mean_score_success": 0.08720888197422028,
+          "mean_score_pre_onset": 0.043620601296424866,
+          "mean_score_post_onset": 0.901982307434082
+        }
+      }
+    }
+  ]
+}

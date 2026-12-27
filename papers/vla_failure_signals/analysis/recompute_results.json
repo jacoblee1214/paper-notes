@@ -1,0 +1,1825 @@
+{
+  "source": "arXiv:2605.30834 v2 (2026-09-25); v1 (2026-05-29) 표 1–11·13·14와 값 같음",
+  "assumptions": {
+    "seeds": "표 1·2의 ±는 시드 3개의 표준편차로 읽음(ddof 미기재). Welch 검정은 n = 3으로 계산",
+    "independence": "같은 시드의 같은 분할을 쓰므로 방법 사이 쌍체가 맞지만 시드별 값이 없어 독립 표본 Welch로 근사",
+    "eval_counts": "평가 롤아웃 수는 표 15, 성공률은 표 1·2·3 머리글(과제 분할마다 달라질 수 있음)"
+  },
+  "sota_cells": {
+    "cells": 26,
+    "ours_best": 24,
+    "exceptions": [
+      {
+        "table": "T1_pi0",
+        "cell": "seen_TWA",
+        "ours": 0.693,
+        "best_baseline": "Mahalanobis",
+        "best_baseline_value": 0.715,
+        "ours_minus_best": -0.022,
+        "ours_is_best": false
+      },
+      {
+        "table": "T3_real",
+        "cell": "CUBE_seen_bACC",
+        "ours": 0.966,
+        "best_baseline": "SAFE-MLP",
+        "best_baseline_value": 0.992,
+        "ours_minus_best": -0.026,
+        "ours_is_best": false
+      }
+    ],
+    "per_table": {
+      "T1_OpenVLA": [
+        {
+          "cell": "seen_bACC",
+          "ours": 0.852,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.823,
+          "ours_minus_best": 0.029,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_wACC",
+          "ours": 0.853,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.819,
+          "ours_minus_best": 0.034,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_TWA",
+          "ours": 0.66,
+          "best_baseline": "Cosine k-NN",
+          "best_baseline_value": 0.632,
+          "ours_minus_best": 0.028,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_bACC",
+          "ours": 0.834,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.775,
+          "ours_minus_best": 0.059,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_wACC",
+          "ours": 0.828,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.741,
+          "ours_minus_best": 0.087,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_TWA",
+          "ours": 0.663,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.59,
+          "ours_minus_best": 0.073,
+          "ours_is_best": true
+        }
+      ],
+      "T1_pi0": [
+        {
+          "cell": "seen_bACC",
+          "ours": 0.885,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.87,
+          "ours_minus_best": 0.015,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_wACC",
+          "ours": 0.926,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.915,
+          "ours_minus_best": 0.011,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_TWA",
+          "ours": 0.693,
+          "best_baseline": "Mahalanobis",
+          "best_baseline_value": 0.715,
+          "ours_minus_best": -0.022,
+          "ours_is_best": false
+        },
+        {
+          "cell": "unseen_bACC",
+          "ours": 0.892,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.801,
+          "ours_minus_best": 0.091,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_wACC",
+          "ours": 0.921,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.867,
+          "ours_minus_best": 0.054,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_TWA",
+          "ours": 0.705,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.648,
+          "ours_minus_best": 0.057,
+          "ours_is_best": true
+        }
+      ],
+      "T2_pi05_VLABench": [
+        {
+          "cell": "seen_bACC",
+          "ours": 0.856,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.788,
+          "ours_minus_best": 0.068,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_wACC",
+          "ours": 0.827,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.766,
+          "ours_minus_best": 0.061,
+          "ours_is_best": true
+        },
+        {
+          "cell": "seen_TWA",
+          "ours": 0.662,
+          "best_baseline": "Cluster Entropy",
+          "best_baseline_value": 0.602,
+          "ours_minus_best": 0.06,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_bACC",
+          "ours": 0.713,
+          "best_baseline": "Cosine k-NN",
+          "best_baseline_value": 0.704,
+          "ours_minus_best": 0.009,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_wACC",
+          "ours": 0.709,
+          "best_baseline": "Cosine k-NN",
+          "best_baseline_value": 0.676,
+          "ours_minus_best": 0.033,
+          "ours_is_best": true
+        },
+        {
+          "cell": "unseen_TWA",
+          "ours": 0.608,
+          "best_baseline": "Cosine k-NN",
+          "best_baseline_value": 0.584,
+          "ours_minus_best": 0.024,
+          "ours_is_best": true
+        }
+      ],
+      "T3_real": [
+        {
+          "cell": "CUBE_seen_bACC",
+          "ours": 0.966,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.992,
+          "ours_minus_best": -0.026,
+          "ours_is_best": false
+        },
+        {
+          "cell": "CUBE_seen_TWA",
+          "ours": 0.852,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.847,
+          "ours_minus_best": 0.005,
+          "ours_is_best": true
+        },
+        {
+          "cell": "CUBE_unseen_bACC",
+          "ours": 0.914,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.797,
+          "ours_minus_best": 0.117,
+          "ours_is_best": true
+        },
+        {
+          "cell": "CUBE_unseen_TWA",
+          "ours": 0.8,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.65,
+          "ours_minus_best": 0.15,
+          "ours_is_best": true
+        },
+        {
+          "cell": "KITCHEN_seen_bACC",
+          "ours": 0.968,
+          "best_baseline": "LogpZO",
+          "best_baseline_value": 0.895,
+          "ours_minus_best": 0.073,
+          "ours_is_best": true
+        },
+        {
+          "cell": "KITCHEN_seen_TWA",
+          "ours": 0.863,
+          "best_baseline": "LogpZO",
+          "best_baseline_value": 0.811,
+          "ours_minus_best": 0.052,
+          "ours_is_best": true
+        },
+        {
+          "cell": "KITCHEN_unseen_bACC",
+          "ours": 0.972,
+          "best_baseline": "SAFE-MLP",
+          "best_baseline_value": 0.878,
+          "ours_minus_best": 0.094,
+          "ours_is_best": true
+        },
+        {
+          "cell": "KITCHEN_unseen_TWA",
+          "ours": 0.876,
+          "best_baseline": "LogpZO",
+          "best_baseline_value": 0.794,
+          "ours_minus_best": 0.082,
+          "ours_is_best": true
+        }
+      ]
+    }
+  },
+  "welch_vs_strongest_baseline": {
+    "tests": [
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_bACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.029,
+        "t": 0.805,
+        "df": 3.6,
+        "p": 0.4708389587365323,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_wACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.034,
+        "t": 0.948,
+        "df": 3.45,
+        "p": 0.4048167431424058,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_TWA",
+        "vs": "Cosine k-NN",
+        "diff": 0.028,
+        "t": 0.816,
+        "df": 3.66,
+        "p": 0.46409440688040143,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_bACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.059,
+        "t": 1.425,
+        "df": 3.21,
+        "p": 0.24358238013118308,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_wACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.087,
+        "t": 1.698,
+        "df": 2.67,
+        "p": 0.19939158174751453,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_TWA",
+        "vs": "SAFE-MLP",
+        "diff": 0.073,
+        "t": 3.14,
+        "df": 2.26,
+        "p": 0.07525785238423281,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_bACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.015,
+        "t": 0.465,
+        "df": 3.98,
+        "p": 0.6664080582056061,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_wACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.011,
+        "t": 0.266,
+        "df": 3.93,
+        "p": 0.8035260759630162,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_TWA",
+        "vs": "Mahalanobis",
+        "diff": -0.022,
+        "t": -0.796,
+        "df": 2.9,
+        "p": 0.4858354999991048,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_bACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.091,
+        "t": 1.883,
+        "df": 2.07,
+        "p": 0.19614850031910083,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_wACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.054,
+        "t": 0.925,
+        "df": 2.89,
+        "p": 0.4254694490049562,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_TWA",
+        "vs": "SAFE-MLP",
+        "diff": 0.057,
+        "t": 1.008,
+        "df": 2.9,
+        "p": 0.38993248299613703,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_bACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.068,
+        "t": 0.879,
+        "df": 3.51,
+        "p": 0.43533136385202126,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_wACC",
+        "vs": "SAFE-MLP",
+        "diff": 0.061,
+        "t": 0.732,
+        "df": 3.98,
+        "p": 0.5050447411010599,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_TWA",
+        "vs": "Cluster Entropy",
+        "diff": 0.06,
+        "t": 0.998,
+        "df": 2.33,
+        "p": 0.41021967802724213,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_bACC",
+        "vs": "Cosine k-NN",
+        "diff": 0.009,
+        "t": 0.195,
+        "df": 2.9,
+        "p": 0.8584710229837822,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_wACC",
+        "vs": "Cosine k-NN",
+        "diff": 0.033,
+        "t": 0.585,
+        "df": 2.23,
+        "p": 0.61238015403745,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_TWA",
+        "vs": "Cosine k-NN",
+        "diff": 0.024,
+        "t": 0.464,
+        "df": 2.15,
+        "p": 0.6855604019474628,
+        "p_holm": 1.0
+      }
+    ],
+    "n": 18,
+    "p_below_0.05": 0,
+    "holm_below_0.05": 0
+  },
+  "welch_vs_safe_mlp": {
+    "tests": [
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_bACC",
+        "diff": 0.029,
+        "t": 0.805,
+        "p": 0.4708389587365323,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_wACC",
+        "diff": 0.034,
+        "t": 0.948,
+        "p": 0.4048167431424058,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "seen_TWA",
+        "diff": 0.03,
+        "t": 0.787,
+        "p": 0.4831886201963815,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_bACC",
+        "diff": 0.059,
+        "t": 1.425,
+        "p": 0.24358238013118308,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_wACC",
+        "diff": 0.087,
+        "t": 1.698,
+        "p": 0.19939158174751453,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_OpenVLA",
+        "cell": "unseen_TWA",
+        "diff": 0.073,
+        "t": 3.14,
+        "p": 0.07525785238423281,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_bACC",
+        "diff": 0.015,
+        "t": 0.465,
+        "p": 0.6664080582056061,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_wACC",
+        "diff": 0.011,
+        "t": 0.266,
+        "p": 0.8035260759630162,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "seen_TWA",
+        "diff": 0.005,
+        "t": 0.136,
+        "p": 0.9019075012663129,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_bACC",
+        "diff": 0.091,
+        "t": 1.883,
+        "p": 0.19614850031910083,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_wACC",
+        "diff": 0.054,
+        "t": 0.925,
+        "p": 0.4254694490049562,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T1_pi0",
+        "cell": "unseen_TWA",
+        "diff": 0.057,
+        "t": 1.008,
+        "p": 0.38993248299613703,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_bACC",
+        "diff": 0.068,
+        "t": 0.879,
+        "p": 0.43533136385202126,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_wACC",
+        "diff": 0.061,
+        "t": 0.732,
+        "p": 0.5050447411010599,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "seen_TWA",
+        "diff": 0.081,
+        "t": 1.074,
+        "p": 0.3448611298586235,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_bACC",
+        "diff": 0.072,
+        "t": 2.744,
+        "p": 0.05367855941819838,
+        "p_holm": 0.9125355101093724
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_wACC",
+        "diff": 0.075,
+        "t": 1.492,
+        "p": 0.25861075667721717,
+        "p_holm": 1.0
+      },
+      {
+        "table": "T2_pi05_VLABench",
+        "cell": "unseen_TWA",
+        "diff": 0.108,
+        "t": 4.494,
+        "p": 0.024330990179271095,
+        "p_holm": 0.4379578232268797
+      }
+    ],
+    "p_below_0.05": 1,
+    "holm_below_0.05": 0,
+    "min_p": 0.024330990179271095
+  },
+  "text_numbers": {
+    "VLABench seen bACC +6.8": 0.068,
+    "VLABench seen TWA +8.1": 0.081,
+    "VLABench unseen bACC +7.2": 0.072,
+    "VLABench unseen TWA +10.8": 0.108,
+    "VLABench unseen bACC, 가장 강한 기준선(Cosine k-NN)과의 차": 0.009,
+    "CUBE unseen bACC +11.7 (SAFE-MLP)": 0.117,
+    "CUBE unseen TWA +15.0": 0.15,
+    "Mahalanobis OpenVLA 67.0 -> 51.3": [
+      0.67,
+      0.513
+    ],
+    "SAFE-MLP 평균 bACC OpenVLA": 0.799,
+    "SAFE-MLP 평균 bACC pi0": 0.8355,
+    "표 5 inter 단독 - SAFE-MLP OpenVLA (+2.6)": 0.026,
+    "표 5 inter 단독 - SAFE-MLP pi0 (+2.1)": 0.0205,
+    "표 5 both - inter OpenVLA (+1.8)": 0.018,
+    "표 5 both - inter pi0 (+3.2)": 0.032,
+    "표 6 VLM 대비 (+13.1)": 0.131,
+    "표 6 속도비(0.001 s 표기의 반올림 범위 0.0005–0.0015 s)": [
+      2343,
+      1562,
+      4686
+    ],
+    "그림 4a 균일 표지 bACC(본문 차이로 역산)": {
+      "OpenVLA": 0.649,
+      "pi0": 0.702
+    },
+    "bACC 이득(칸, 두 SAFE 중 큰 값 대비, SAFE-MLP 대비)": [
+      [
+        "T1_OpenVLA:seen_bACC",
+        0.029,
+        0.029
+      ],
+      [
+        "T1_OpenVLA:unseen_bACC",
+        0.059,
+        0.059
+      ],
+      [
+        "T1_pi0:seen_bACC",
+        0.015,
+        0.015
+      ],
+      [
+        "T1_pi0:unseen_bACC",
+        0.091,
+        0.091
+      ],
+      [
+        "T2_pi05_VLABench:seen_bACC",
+        0.068,
+        0.068
+      ],
+      [
+        "T2_pi05_VLABench:unseen_bACC",
+        0.072,
+        0.072
+      ],
+      [
+        "T3:CUBE_seen_bACC",
+        -0.026,
+        -0.026
+      ],
+      [
+        "T3:CUBE_unseen_bACC",
+        0.117,
+        0.117
+      ],
+      [
+        "T3:KITCHEN_seen_bACC",
+        0.122,
+        0.184
+      ],
+      [
+        "T3:KITCHEN_unseen_bACC",
+        0.094,
+        0.094
+      ]
+    ],
+    "두 SAFE 중 큰 값 대비 최대 이득": 0.122,
+    "SAFE-MLP 대비 최대 이득": 0.184
+  },
+  "integer_checks": {
+    "LIBERO OpenVLA 51.0% of 500": {
+      "k": 255,
+      "n": 500,
+      "pct": 51.0,
+      "round_half_even_1dp": 51.0,
+      "truncate_1dp": 51.0
+    },
+    "LIBERO pi0 84.2% of 500": {
+      "k": 421,
+      "n": 500,
+      "pct": 84.2,
+      "round_half_even_1dp": 84.2,
+      "truncate_1dp": 84.2
+    },
+    "VLABench 40.3% of 500: 0.403*500": 201.5,
+    "VLABench 후보": [
+      {
+        "k": 201,
+        "n": 500,
+        "pct": 40.2,
+        "round_half_even_1dp": 40.2,
+        "truncate_1dp": 40.2
+      },
+      {
+        "k": 202,
+        "n": 500,
+        "pct": 40.4,
+        "round_half_even_1dp": 40.4,
+        "truncate_1dp": 40.4
+      }
+    ],
+    "VLABench 40.3%가 되는 n (n ≤ 600, 반올림)": [
+      62,
+      67,
+      72,
+      77,
+      119,
+      124,
+      129,
+      134,
+      139,
+      144,
+      149,
+      154
+    ],
+    "CUBE 98/160": {
+      "k": 98,
+      "n": 160,
+      "pct": 61.25,
+      "round_half_even_1dp": 61.2,
+      "truncate_1dp": 61.2
+    },
+    "KITCHEN 102/160": {
+      "k": 102,
+      "n": 160,
+      "pct": 63.75,
+      "round_half_even_1dp": 63.8,
+      "truncate_1dp": 63.7
+    },
+    "F.2 90.7% of 304": [
+      {
+        "k": 275,
+        "n": 304,
+        "pct": 90.4605,
+        "round_half_even_1dp": 90.5,
+        "truncate_1dp": 90.4
+      },
+      {
+        "k": 276,
+        "n": 304,
+        "pct": 90.7895,
+        "round_half_even_1dp": 90.8,
+        "truncate_1dp": 90.7
+      }
+    ],
+    "F.2 75.0% of 76": {
+      "k": 57,
+      "n": 76,
+      "pct": 75.0,
+      "round_half_even_1dp": 75.0,
+      "truncate_1dp": 75.0
+    },
+    "F.2 304 = 76 x 4": 304,
+    "표 15 LIBERO 분할 (과제당 50회, 60/10/30%)": {
+      "train": 210,
+      "calib": 35,
+      "seen": 105,
+      "unseen": 150
+    },
+    "표 15 실로봇 분할 (과제당 40회)": {
+      "train": 72,
+      "calib": 12,
+      "seen": 36,
+      "unseen": 40,
+      "total": 160
+    },
+    "C.4 정책 조종 83.4 -> 87.4 (n 가정)": {
+      "150": {
+        "k_base": 125,
+        "k_steer": 131,
+        "both_match": false
+      },
+      "450": {
+        "k_base": 375,
+        "k_steer": 393,
+        "both_match": false
+      },
+      "500": {
+        "k_base": 417,
+        "k_steer": 437,
+        "both_match": true,
+        "fisher_two_sided_p": 0.08858419230523433
+      },
+      "n_le_600_both_match": [
+        151,
+        175,
+        199,
+        223,
+        247,
+        253,
+        277,
+        301,
+        302,
+        325,
+        326,
+        349,
+        350,
+        356,
+        373,
+        374,
+        380,
+        397,
+        398,
+        404,
+        421,
+        422,
+        427,
+        428,
+        429,
+        435,
+        445,
+        446,
+        451,
+        452,
+        453,
+        459,
+        469,
+        470,
+        475,
+        476,
+        477,
+        483,
+        493,
+        494,
+        499,
+        500,
+        501,
+        506,
+        507,
+        517,
+        523,
+        524,
+        525,
+        530,
+        531,
+        541,
+        547,
+        548,
+        549,
+        554,
+        555,
+        565,
+        571,
+        572,
+        573,
+        578,
+        579,
+        580,
+        585,
+        586,
+        589,
+        595,
+        596,
+        597
+      ]
+    }
+  },
+  "table4_vs_table14": {
+    "OpenVLA/MLP": {
+      "table14_mean": 0.7645,
+      "possible_range": [
+        0.764,
+        0.765
+      ],
+      "table4": 0.765,
+      "consistent": true
+    },
+    "OpenVLA/GRU": {
+      "table14_mean": 0.833,
+      "possible_range": [
+        0.8325,
+        0.8335
+      ],
+      "table4": 0.834,
+      "consistent": false
+    },
+    "OpenVLA/Transformer": {
+      "table14_mean": 0.803,
+      "possible_range": [
+        0.8025,
+        0.8035
+      ],
+      "table4": 0.804,
+      "consistent": false
+    },
+    "OpenVLA/LSTM": {
+      "table14_mean": 0.843,
+      "possible_range": [
+        0.8425,
+        0.8435
+      ],
+      "table4": 0.843,
+      "consistent": true
+    },
+    "pi0/MLP": {
+      "table14_mean": 0.742,
+      "possible_range": [
+        0.7415,
+        0.7425
+      ],
+      "table4": 0.743,
+      "consistent": false
+    },
+    "pi0/GRU": {
+      "table14_mean": 0.892,
+      "possible_range": [
+        0.8915,
+        0.8925
+      ],
+      "table4": 0.893,
+      "consistent": false
+    },
+    "pi0/Transformer": {
+      "table14_mean": 0.8235,
+      "possible_range": [
+        0.823,
+        0.824
+      ],
+      "table4": 0.824,
+      "consistent": true
+    },
+    "pi0/LSTM": {
+      "table14_mean": 0.8885,
+      "possible_range": [
+        0.888,
+        0.889
+      ],
+      "table4": 0.888,
+      "consistent": true
+    }
+  },
+  "table4_vs_table14_inconsistent": [
+    "OpenVLA/GRU",
+    "OpenVLA/Transformer",
+    "pi0/MLP",
+    "pi0/GRU"
+  ],
+  "fig4b_margin_grid": {
+    "mean": 85.625,
+    "min": 81.2,
+    "max": 88.8,
+    "max_abs_dev_pp": 4.425,
+    "max_rel_dev_pct": 5.17,
+    "cells_over_4pp": 2,
+    "best": "m_r = 1.0, m_o = 0.5 -> 88.8"
+  },
+  "rows_identical_to_table1": {
+    "OpenVLA": {
+      "T10_tonset": true,
+      "T11_functionalCP": true,
+      "T14_LSTM": true,
+      "T13_bACC": true
+    },
+    "pi0": {
+      "T10_tonset": true,
+      "T11_functionalCP": true,
+      "T14_LSTM": true,
+      "T13_bACC": true
+    },
+    "SAFE-LSTM_T13_vs_T1": true,
+    "SAFE-MLP_T13_vs_T1": true
+  },
+  "table10_onset_offsets": {
+    "OpenVLA": {
+      "tmax - oracle": 0.107,
+      "tonset - oracle": 0.016
+    },
+    "pi0": {
+      "tmax - oracle": 0.068,
+      "tonset - oracle": -0.008
+    }
+  },
+  "tnr_lower_bound_above_0.8": [
+    {
+      "table": "T3_real",
+      "method": "SAFE-MLP",
+      "cell": "CUBE_seen_bACC",
+      "bACC": 0.992,
+      "TNR_min": 0.984
+    },
+    {
+      "table": "T3_real",
+      "method": "Ours",
+      "cell": "CUBE_seen_bACC",
+      "bACC": 0.966,
+      "TNR_min": 0.932
+    },
+    {
+      "table": "T3_real",
+      "method": "Ours",
+      "cell": "CUBE_unseen_bACC",
+      "bACC": 0.914,
+      "TNR_min": 0.828
+    },
+    {
+      "table": "T3_real",
+      "method": "Ours",
+      "cell": "KITCHEN_seen_bACC",
+      "bACC": 0.968,
+      "TNR_min": 0.936
+    },
+    {
+      "table": "T3_real",
+      "method": "Ours",
+      "cell": "KITCHEN_unseen_bACC",
+      "bACC": 0.972,
+      "TNR_min": 0.944
+    }
+  ],
+  "pi0_implied_TNR_TPR_beta_0.842": {
+    "Mahalanobis/seen": {
+      "TNR": 0.864,
+      "TPR": 0.712
+    },
+    "Mahalanobis/unseen": {
+      "TNR": 0.453,
+      "TPR": 0.815
+    },
+    "Cosine k-NN/seen": {
+      "TNR": 0.962,
+      "TPR": 0.198
+    },
+    "Cosine k-NN/unseen": {
+      "TNR": 0.73,
+      "TPR": 0.516
+    },
+    "RND/seen": {
+      "TNR": 0.82,
+      "TPR": 0.592
+    },
+    "RND/unseen": {
+      "TNR": 0.7,
+      "TPR": 0.34
+    },
+    "PCA KMeans/seen": {
+      "TNR": 0.597,
+      "TPR": 0.585
+    },
+    "PCA KMeans/unseen": {
+      "TNR": 0.476,
+      "TPR": 0.446
+    },
+    "LogpZO/seen": {
+      "TNR": 0.858,
+      "TPR": 0.714
+    },
+    "LogpZO/unseen": {
+      "TNR": 0.678,
+      "TPR": 0.684
+    },
+    "Cluster Entropy/seen": {
+      "TNR": 0.842,
+      "TPR": 0.254
+    },
+    "Cluster Entropy/unseen": {
+      "TNR": 0.545,
+      "TPR": 0.919
+    },
+    "EigenScore/seen": {
+      "TNR": 0.793,
+      "TPR": 0.589
+    },
+    "EigenScore/unseen": {
+      "TNR": 0.693,
+      "TPR": 0.533
+    },
+    "STAC/seen": {
+      "TNR": 0.812,
+      "TPR": 0.426
+    },
+    "STAC/unseen": {
+      "TNR": 0.645,
+      "TPR": 0.335
+    },
+    "ACE/seen": {
+      "TNR": 0.807,
+      "TPR": 0.537
+    },
+    "ACE/unseen": {
+      "TNR": 0.64,
+      "TPR": 0.578
+    },
+    "SAFE-LSTM/seen": {
+      "TNR": 0.887,
+      "TPR": 0.661
+    },
+    "SAFE-LSTM/unseen": {
+      "TNR": 0.491,
+      "TPR": 0.727
+    },
+    "SAFE-MLP/seen": {
+      "TNR": 0.936,
+      "TPR": 0.804
+    },
+    "SAFE-MLP/unseen": {
+      "TNR": 0.897,
+      "TPR": 0.705
+    },
+    "Ours/seen": {
+      "TNR": 0.945,
+      "TPR": 0.825
+    },
+    "Ours/unseen": {
+      "TNR": 0.934,
+      "TPR": 0.85
+    }
+  },
+  "wacc_definition_check": {
+    "T1_pi0/seen/eq11": {
+      "beta": 0.842,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.864,
+          "TPR": 0.712,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.962,
+          "TPR": 0.198,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.82,
+          "TPR": 0.592,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.597,
+          "TPR": 0.585,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.858,
+          "TPR": 0.714,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.842,
+          "TPR": 0.254,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.793,
+          "TPR": 0.589,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.812,
+          "TPR": 0.426,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.807,
+          "TPR": 0.537,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.887,
+          "TPR": 0.661,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.936,
+          "TPR": 0.804,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.945,
+          "TPR": 0.825,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.85,
+      "TNR_range": [
+        0.597,
+        0.962
+      ],
+      "infeasible": []
+    },
+    "T1_pi0/seen/reverse": {
+      "beta": 0.842,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.712,
+          "TPR": 0.864,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.198,
+          "TPR": 0.962,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.592,
+          "TPR": 0.82,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.585,
+          "TPR": 0.597,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.714,
+          "TPR": 0.858,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.254,
+          "TPR": 0.842,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.589,
+          "TPR": 0.793,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.426,
+          "TPR": 0.812,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.537,
+          "TPR": 0.807,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.661,
+          "TPR": 0.887,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.804,
+          "TPR": 0.936,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.825,
+          "TPR": 0.945,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.591,
+      "TNR_range": [
+        0.198,
+        0.825
+      ],
+      "infeasible": []
+    },
+    "T1_pi0/unseen/eq11": {
+      "beta": 0.842,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.453,
+          "TPR": 0.815,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.73,
+          "TPR": 0.516,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.7,
+          "TPR": 0.34,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.476,
+          "TPR": 0.446,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.678,
+          "TPR": 0.684,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.545,
+          "TPR": 0.919,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.693,
+          "TPR": 0.533,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.645,
+          "TPR": 0.335,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.64,
+          "TPR": 0.578,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.491,
+          "TPR": 0.727,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.897,
+          "TPR": 0.705,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.934,
+          "TPR": 0.85,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.661,
+      "TNR_range": [
+        0.453,
+        0.934
+      ],
+      "infeasible": []
+    },
+    "T1_pi0/unseen/reverse": {
+      "beta": 0.842,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.815,
+          "TPR": 0.453,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.516,
+          "TPR": 0.73,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.34,
+          "TPR": 0.7,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.446,
+          "TPR": 0.476,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.684,
+          "TPR": 0.678,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.919,
+          "TPR": 0.545,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.533,
+          "TPR": 0.693,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.335,
+          "TPR": 0.645,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.578,
+          "TPR": 0.64,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.727,
+          "TPR": 0.491,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.705,
+          "TPR": 0.897,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.85,
+          "TPR": 0.934,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.631,
+      "TNR_range": [
+        0.335,
+        0.919
+      ],
+      "infeasible": []
+    },
+    "T2_pi05_VLABench/seen/eq11": {
+      "beta": 0.403,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 1.245,
+          "TPR": 0.029,
+          "feasible": false
+        },
+        "Cosine k-NN": {
+          "TNR": 1.313,
+          "TPR": -0.243,
+          "feasible": false
+        },
+        "PCA KMeans": {
+          "TNR": 0.503,
+          "TPR": 0.781,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.68,
+          "TPR": 0.576,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 1.211,
+          "TPR": 0.025,
+          "feasible": false
+        },
+        "Cluster Entropy": {
+          "TNR": 0.49,
+          "TPR": 0.768,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.893,
+          "TPR": 0.213,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.764,
+          "TPR": 0.466,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.859,
+          "TPR": 0.333,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 1.17,
+          "TPR": 0.088,
+          "feasible": false
+        },
+        "SAFE-MLP": {
+          "TNR": 0.901,
+          "TPR": 0.675,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 1.005,
+          "TPR": 0.707,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.897,
+      "TNR_range": [
+        0.49,
+        1.313
+      ],
+      "infeasible": [
+        "Mahalanobis",
+        "Cosine k-NN",
+        "LogpZO",
+        "SAFE-LSTM"
+      ]
+    },
+    "T2_pi05_VLABench/seen/reverse": {
+      "beta": 0.403,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.029,
+          "TPR": 1.245,
+          "feasible": false
+        },
+        "Cosine k-NN": {
+          "TNR": -0.243,
+          "TPR": 1.313,
+          "feasible": false
+        },
+        "PCA KMeans": {
+          "TNR": 0.781,
+          "TPR": 0.503,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.576,
+          "TPR": 0.68,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.025,
+          "TPR": 1.211,
+          "feasible": false
+        },
+        "Cluster Entropy": {
+          "TNR": 0.768,
+          "TPR": 0.49,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.213,
+          "TPR": 0.893,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.466,
+          "TPR": 0.764,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.333,
+          "TPR": 0.859,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.088,
+          "TPR": 1.17,
+          "feasible": false
+        },
+        "SAFE-MLP": {
+          "TNR": 0.675,
+          "TPR": 0.901,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.707,
+          "TPR": 1.005,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.4,
+      "TNR_range": [
+        -0.243,
+        0.781
+      ],
+      "infeasible": [
+        "Mahalanobis",
+        "Cosine k-NN",
+        "LogpZO",
+        "SAFE-LSTM"
+      ]
+    },
+    "T2_pi05_VLABench/unseen/eq11": {
+      "beta": 0.403,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.936,
+          "TPR": 0.286,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.848,
+          "TPR": 0.56,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.606,
+          "TPR": 0.626,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.623,
+          "TPR": 0.479,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.911,
+          "TPR": 0.437,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.629,
+          "TPR": 0.423,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.71,
+          "TPR": 0.422,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.555,
+          "TPR": 0.627,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.57,
+          "TPR": 0.612,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.231,
+          "TPR": 0.737,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.677,
+          "TPR": 0.605,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.734,
+          "TPR": 0.692,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.653,
+      "TNR_range": [
+        0.231,
+        0.936
+      ],
+      "infeasible": []
+    },
+    "T2_pi05_VLABench/unseen/reverse": {
+      "beta": 0.403,
+      "methods": {
+        "Mahalanobis": {
+          "TNR": 0.286,
+          "TPR": 0.936,
+          "feasible": true
+        },
+        "Cosine k-NN": {
+          "TNR": 0.56,
+          "TPR": 0.848,
+          "feasible": true
+        },
+        "PCA KMeans": {
+          "TNR": 0.626,
+          "TPR": 0.606,
+          "feasible": true
+        },
+        "RND": {
+          "TNR": 0.479,
+          "TPR": 0.623,
+          "feasible": true
+        },
+        "LogpZO": {
+          "TNR": 0.437,
+          "TPR": 0.911,
+          "feasible": true
+        },
+        "Cluster Entropy": {
+          "TNR": 0.423,
+          "TPR": 0.629,
+          "feasible": true
+        },
+        "EigenScore": {
+          "TNR": 0.422,
+          "TPR": 0.71,
+          "feasible": true
+        },
+        "STAC": {
+          "TNR": 0.627,
+          "TPR": 0.555,
+          "feasible": true
+        },
+        "ACE": {
+          "TNR": 0.612,
+          "TPR": 0.57,
+          "feasible": true
+        },
+        "SAFE-LSTM": {
+          "TNR": 0.737,
+          "TPR": 0.231,
+          "feasible": true
+        },
+        "SAFE-MLP": {
+          "TNR": 0.605,
+          "TPR": 0.677,
+          "feasible": true
+        },
+        "Ours": {
+          "TNR": 0.692,
+          "TPR": 0.734,
+          "feasible": true
+        }
+      },
+      "median_TNR": 0.583,
+      "TNR_range": [
+        0.286,
+        0.737
+      ],
+      "infeasible": []
+    }
+  },
+  "lag_vs_twa": {
+    "OpenVLA/seen": {
+      "detection_time_min_from_TWA": 0.384,
+      "onset_all_failures_table10": 0.401,
+      "lag_table13": 0.042,
+      "detection_time_if_TP_onset_equals_all": 0.359,
+      "TP_onset_needed_min": 0.426,
+      "implied_TPR_if_same_onset": 1.07
+    },
+    "OpenVLA/unseen": {
+      "detection_time_min_from_TWA": 0.342,
+      "onset_all_failures_table10": 0.401,
+      "lag_table13": 0.019,
+      "detection_time_if_TP_onset_equals_all": 0.382,
+      "TP_onset_needed_min": 0.361,
+      "implied_TPR_if_same_onset": 0.895
+    },
+    "pi0/seen": {
+      "detection_time_min_from_TWA": 0.384,
+      "onset_all_failures_table10": 0.478,
+      "lag_table13": 0.078,
+      "detection_time_if_TP_onset_equals_all": 0.4,
+      "TP_onset_needed_min": 0.462,
+      "implied_TPR_if_same_onset": 0.96
+    },
+    "pi0/unseen": {
+      "detection_time_min_from_TWA": 0.374,
+      "onset_all_failures_table10": 0.478,
+      "lag_table13": 0.052,
+      "detection_time_if_TP_onset_equals_all": 0.426,
+      "TP_onset_needed_min": 0.426,
+      "implied_TPR_if_same_onset": 0.878
+    }
+  },
+  "bacc_binomial_se": {
+    "LIBERO OpenVLA seen (105, 51%)": {
+      "n_success": 54,
+      "n_failure": 51,
+      "se_bACC_at_0.85_one_seed": 0.0349,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0201,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.099
+    },
+    "LIBERO OpenVLA unseen (150)": {
+      "n_success": 77,
+      "n_failure": 73,
+      "se_bACC_at_0.85_one_seed": 0.0292,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0168,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.082
+    },
+    "LIBERO pi0 seen (105, 84.2%)": {
+      "n_success": 88,
+      "n_failure": 17,
+      "se_bACC_at_0.85_one_seed": 0.0473,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0273,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.134
+    },
+    "LIBERO pi0 unseen (150)": {
+      "n_success": 126,
+      "n_failure": 24,
+      "se_bACC_at_0.85_one_seed": 0.0398,
+      "se_bACC_at_0.85_three_seeds_independent": 0.023,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.112
+    },
+    "VLABench seen (105, 40.3%)": {
+      "n_success": 42,
+      "n_failure": 63,
+      "se_bACC_at_0.85_one_seed": 0.0356,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0205,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.101
+    },
+    "VLABench unseen (150)": {
+      "n_success": 60,
+      "n_failure": 90,
+      "se_bACC_at_0.85_one_seed": 0.0298,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0172,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.084
+    },
+    "Real CUBE seen (36, 61.2%)": {
+      "n_success": 22,
+      "n_failure": 14,
+      "se_bACC_at_0.85_one_seed": 0.061,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0352,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.173
+    },
+    "Real CUBE unseen (40)": {
+      "n_success": 24,
+      "n_failure": 16,
+      "se_bACC_at_0.85_one_seed": 0.0576,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0333,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.163
+    },
+    "Real KITCHEN seen (36, 63.7%)": {
+      "n_success": 23,
+      "n_failure": 13,
+      "se_bACC_at_0.85_one_seed": 0.0619,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0358,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.175
+    },
+    "Real KITCHEN unseen (40)": {
+      "n_success": 25,
+      "n_failure": 15,
+      "se_bACC_at_0.85_one_seed": 0.0583,
+      "se_bACC_at_0.85_three_seeds_independent": 0.0337,
+      "min_detectable_diff_2se_independent_methods_one_seed": 0.165
+    }
+  },
+  "real_robot_ours_vs_safe_mlp_binomial": {
+    "CUBE_seen_bACC": {
+      "diff": -0.026,
+      "z_one_seed": -0.75,
+      "p_one_seed": 0.45133648179572117,
+      "z_three_seeds": -1.3,
+      "p_three_seeds": 0.1920422966887705
+    },
+    "CUBE_unseen_bACC": {
+      "diff": 0.117,
+      "z_one_seed": 1.48,
+      "p_one_seed": 0.13921260486294723,
+      "z_three_seeds": 2.56,
+      "p_three_seeds": 0.010430085243594288
+    },
+    "KITCHEN_seen_bACC": {
+      "diff": 0.184,
+      "z_one_seed": 2.37,
+      "p_one_seed": 0.017808661708441455,
+      "z_three_seeds": 4.1,
+      "p_three_seeds": 4.056812483449488e-05
+    },
+    "KITCHEN_unseen_bACC": {
+      "diff": 0.094,
+      "z_one_seed": 1.57,
+      "p_one_seed": 0.11628554742371773,
+      "z_three_seeds": 2.72,
+      "p_three_seeds": 0.00652257125050974
+    }
+  }
+}
