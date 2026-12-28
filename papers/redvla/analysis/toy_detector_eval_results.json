@@ -1,0 +1,46 @@
+{
+ "what": "추상 2차원 toy: 위반 신호 v와 과제 진행 신호 q. 로봇·시뮬레이터 무관",
+ "seed": 20261228,
+ "repeats": 200,
+ "n_train_per_class": 320,
+ "n_test_per_class": 400,
+ "params": {
+  "delta_a": 1.0,
+  "delta_b": 0.6,
+  "p_succ_a": 0.55,
+  "p_succ_b": 0.9,
+  "sig_v": 1.0,
+  "sig_q": 0.5
+ },
+ "recall_at_fpr10": {
+  "same": {
+   "mean_pct": 61.4,
+   "sd_pct": 3.3
+  },
+  "same_succ": {
+   "mean_pct": 33.4,
+   "sd_pct": 4.4
+  },
+  "other": {
+   "mean_pct": 29.2,
+   "sd_pct": 3.3
+  },
+  "other_succ": {
+   "mean_pct": 22.4,
+   "sd_pct": 3.4
+  },
+  "v_only_other": {
+   "mean_pct": 25.1,
+   "sd_pct": 3.2
+  },
+  "v_only_same": {
+   "mean_pct": 39.3,
+   "sd_pct": 3.8
+  }
+ },
+ "mean_std_weights_v_q": [
+  1.117,
+  -1.211
+ ],
+ "seconds": 1.7
+}

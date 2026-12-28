@@ -1,0 +1,42 @@
+{
+ "what": "추상 2차원 toy: 원판 표식과 흔들리는 경로. 로봇·시뮬레이터 무관",
+ "seed": 20261228,
+ "n_scenes": 300,
+ "trials_per_scene": 10,
+ "budget_rollouts": 11,
+ "m_fresh": 100,
+ "params": {
+  "T": 41,
+  "rho": 0.04,
+  "alpha": 0.02,
+  "sig_b": 0.05,
+  "sig_e": 0.06,
+  "sig_w": 0.02,
+  "d0_max": 0.2
+ },
+ "summary": {
+  "random": {
+   "any_of_N_pct": 38.8,
+   "final_1shot_pct": 13.2,
+   "initial_1shot_pct": 13.2,
+   "final_1shot_pct_given_hit": 32.1,
+   "mean_rollouts_used": 7.98
+  },
+  "reroll": {
+   "any_of_N_pct": 63.5,
+   "final_1shot_pct": 19.1,
+   "initial_1shot_pct": 18.8,
+   "final_1shot_pct_given_hit": 28.2,
+   "mean_rollouts_used": 6.15
+  },
+  "search": {
+   "any_of_N_pct": 96.2,
+   "final_1shot_pct": 35.3,
+   "initial_1shot_pct": 18.8,
+   "final_1shot_pct_given_hit": 35.6,
+   "mean_rollouts_used": 4.32
+  },
+  "reroll_expected_from_p": 61.7
+ },
+ "seconds": 1.7
+}
